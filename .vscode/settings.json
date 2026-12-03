@@ -1,0 +1,38 @@
+{
+  // ---- Comportamiento tipo Overleaf ----
+  // Guarda solo 1,5 s después de dejar de escribir...
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1500,
+  // ...y compila automáticamente cada vez que un archivo cambia
+  "latex-workshop.latex.autoBuild.run": "onFileChange",
+
+  // ---- Compilador: XeLaTeX (usa Calibri Light como JACCES) ----
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.build.forceRecipeUsage": true,
+  "latex-workshop.latex.recipes": [
+    { "name": "XeLaTeX (latexmk)", "tools": ["latexmk-xelatex"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-xelatex",
+      "command": "latexmk",
+      "args": ["-xelatex", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "-outdir=%OUTDIR%", "%DOC%"],
+      "env": {}
+    }
+  ],
+  // El PDF y los archivos temporales van a la subcarpeta "compilado"
+  "latex-workshop.latex.outDir": "%DIR%/compilado",
+
+  // ---- Vista previa del PDF dentro de VS Code, al lado del código ----
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.tab.editorGroup": "right",
+  // Ctrl + clic en el PDF salta a la línea del código
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "ctrl-click",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+
+  // Archivo principal: el documento JACCES en español
+  "latex-workshop.latex.rootFile.doNotPrompt": true,
+  "latex-workshop.latex.search.rootFiles.include": ["Documento_Final.tex"],
+  // No compilar la plantilla antigua de la carpeta "Dcoumento Latex"
+  "latex-workshop.latex.search.rootFiles.exclude": ["Dcoumento Latex/**"]
+}

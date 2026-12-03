@@ -1,0 +1,137 @@
+%% =====================================================================
+%% TRABAJO DE GRADO - Plantilla en LaTeX
+%% Estilo visual inspirado en la plantilla JACCES v1.6:
+%%   - A4, márgenes 3 cm (laterales) / 2,5 cm (sup. e inf.)
+%%   - Fuente tipo Calibri Light (Carlito) 11 pt, interlineado ~1,08
+%%   - Solo dos colores: rojo (148,54,52) y negro
+%%   - Subtítulos en rojo, tablas con filas impares sombreadas
+%%   - Citas y bibliografía en APA 7 (biblatex-apa + biber)
+%%
+%% COMPILAR CON:  XeLaTeX (o LuaLaTeX)  ->  Biber  ->  XeLaTeX x2
+%% En Overleaf: Menú > Compiler > XeLaTeX  (Biber se ejecuta solo)
+%% =====================================================================
+\documentclass[11pt,a4paper,oneside]{report}
+
+%% ---------- Metadatos (EDITA metadatos.tex) ----------
+\input{metadatos}
+
+%% ---------- Idioma y fuentes ----------
+\usepackage{fontspec}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\setmainfont{Carlito}   % Equivalente libre de Calibri. Si no lo tienes, usa: Calibri o Latin Modern Roman
+\usepackage{microtype}
+\usepackage{csquotes}
+
+%% ---------- Página ----------
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=3cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.08}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*,itemsep=2pt}
+
+%% ---------- Colores (solo dos, como la plantilla) ----------
+\usepackage[table]{xcolor}
+\definecolor{jaccesred}{RGB}{148,54,52}
+\definecolor{jaccesrow}{RGB}{238,203,206}
+
+%% ---------- Títulos ----------
+\usepackage{titlesec}
+\titleformat{\chapter}[hang]{\Large\color{jaccesred}\bfseries}{\thechapter.}{0.6em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{16pt}
+\titleformat{\section}{\large\color{jaccesred}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\color{jaccesred}\itshape}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\normalsize\color{jaccesred}}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+
+%% ---------- Encabezado y pie de página ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[C]{\small\color{jaccesred}\textbf{\titulotrabajo}}
+\fancyfoot[C]{\small\color{jaccesred}\textbf{$\blacksquare$ \thepage\ $\blacksquare$}}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\small\color{jaccesred}\textbf{$\blacksquare$ \thepage\ $\blacksquare$}}}
+
+%% ---------- Figuras, tablas y leyendas ----------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{caption}
+\usepackage{subcaption}
+\captionsetup{font={small,it,color=jaccesred},labelfont={it,color=jaccesred},
+  labelsep=period,justification=centering,skip=6pt}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=top}   % la plantilla recomienda la leyenda ARRIBA
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{6pt}
+\newcommand{\notafigura}[1]{{\small\itshape\color{jaccesred}Nota: #1\par}}
+\newcommand{\fuente}[1]{{\small\itshape\color{jaccesred}Fuente: #1\par}}
+
+%% ---------- Matemáticas y código ----------
+\usepackage{amsmath,amssymb}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,
+  rulecolor=\color{jaccesred},numbers=left,numberstyle=\tiny\color{jaccesred},
+  keywordstyle=\color{jaccesred}\bfseries,commentstyle=\itshape\color{black!70}}
+
+%% ---------- Bibliografía APA 7 ----------
+\usepackage[backend=biber,style=apa]{biblatex}
+\DeclareLanguageMapping{spanish}{spanish-apa}
+\addbibresource{referencias.bib}
+
+%% ---------- Hipervínculos y accesibilidad ----------
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=jaccesred,citecolor=jaccesred,urlcolor=jaccesred,
+  pdftitle={\titulotrabajo},pdfauthor={\autorprincipal},pdflang={es-CO},
+  pdfsubject={Trabajo de grado},pdfkeywords={palabra1, palabra2, palabra3}}
+\usepackage[spanish,capitalise,noabbrev]{cleveref}
+\crefname{table}{tabla}{tablas}\Crefname{table}{Tabla}{Tablas}
+\crefname{figure}{figura}{figuras}\Crefname{figure}{Figura}{Figuras}
+
+\begin{document}
+
+\input{portada}
+
+%% ---------- Preliminares (numeración romana) ----------
+\pagenumbering{roman}
+\input{capitulos/00_preliminares}      % dedicatoria, agradecimientos, resumen, abstract
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+\input{capitulos/00b_siglas}
+\clearpage
+
+%% ---------- Cuerpo (numeración arábiga) ----------
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\input{capitulos/01_introduccion}
+\input{capitulos/02_marco_referencia}
+\input{capitulos/03_metodologia}
+\input{capitulos/04_desarrollo}
+\input{capitulos/05_resultados}
+\input{capitulos/06_discusion}
+\input{capitulos/07_conclusiones}
+
+%% ---------- Bibliografía ----------
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Referencias}
+\printbibliography[heading=none]
+
+%% ---------- Anexos ----------
+\appendix
+\renewcommand{\thechapter}{\Alph{chapter}}
+\input{capitulos/08_anexos}
+
+\end{document}

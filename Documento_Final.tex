@@ -1,0 +1,692 @@
+%% =====================================================================
+%% DOCUMENTO FINAL — Clasificación de sitios web por accesibilidad
+%% mediante clustering multidimensional
+%%
+%% Formato copiado de la plantilla JACCES v1.6 (Journal of Accessibility and
+%% Design for All) y de sus artículos publicados (vol. 16, n.º 2, 2026).
+%%
+%% UN SOLO ARCHIVO: formato, contenido, bibliografía y apéndices.
+%% Compila con pdfLaTeX (por defecto en VS Code y Overleaf) o con XeLaTeX.
+%%   - pdfLaTeX: usa Carlito (misma forma y medidas que Calibri).
+%%   - XeLaTeX:  usa Calibri Light si está instalada (idéntico a JACCES).
+%% No necesita Biber ni BibTeX: la bibliografía (APA 7) está al final.
+%%
+%% Cómo citar:  \citep{clave} -> (Autor, 2020)    \citet{clave} -> Autor (2020)
+%% Texto en gris entre corchetes = \pendiente{...}: complétalo y bórralo.
+%%
+%% NORMAS DE JACCES (plantilla v1.6 y https://www.jacces.org/index.php/jacces/about/submissions)
+%%  - Extensión: unas 15 páginas sin apéndices; máximo 20 páginas.
+%%  - Idioma de publicación: inglés británico. Lectura fácil: frases cortas y claras.
+%%  - Envío en Word (.docx) con la plantilla oficial; este archivo sirve como borrador
+%%    y como versión de tesis.
+%%  - Revisión doble ciega: compila el envío con \anonimotrue.
+%%  - Autoría: nombre completo, afiliación, correo y ORCID.
+%%  - Solo dos colores: rojo RGB(148,54,52) y negro; figuras con contraste >= 4,5:1.
+%%  - Leyenda ENCIMA de cada tabla y figura, y referencia cruzada en el texto.
+%%  - Tablas: sin celdas combinadas, sin filas ni columnas vacías, encabezado repetido
+%%    si ocupan más de una página, y una explicación de la tabla en el texto.
+%%  - Imágenes: alta resolución, centradas, máximo 12 cm de ancho, con texto alternativo.
+%%  - Gráficos simples, sin color semántico, con leyenda y datos.
+%%  - Enlaces activos y con texto descriptivo (no solo la URL).
+%%  - Citas textuales con estilo Quote (entorno quote). Sin cuadros de texto.
+%%  - Bibliografía en APA, con DOI o URL. Declaración de uso de IA si se usó.
+%%  - Evitar títulos huérfanos al final de página.
+%% =====================================================================
+\documentclass[11pt,a4paper,oneside]{article}
+
+%% ---------- Versión del documento ----------
+%% \versiontesisfalse -> artículo exactamente como JACCES (para enviar a la revista)
+%% \versiontesistrue  -> agrega portada, contraportada, nota de aceptación e índices
+\newif\ifversiontesis
+\versiontesisfalse
+
+%% \anonimotrue -> oculta la autoría para la revisión doble ciega de JACCES
+%% (la revista exige enviar el artículo sin datos que identifiquen a los autores)
+\newif\ifanonimo
+\anonimofalse
+
+%% ---------- Datos del trabajo ----------
+\newcommand{\titulotrabajo}{Clasificación de sitios web por accesibilidad mediante clustering}
+\newcommand{\autornombre}{Juan Felipe Jiménez Pacheco}
+\newcommand{\fecharecibido}{xx-xx-xx}     % las fechas las llena la revista
+\newcommand{\fechaaceptado}{xx-xx-xx}
+\newcommand{\fechapublicacion}{xx-xx-xx}
+\newcommand{\encabezadolineauno}{© Journal of Accessibility and Design for All (JACCES), Volume --, Issue --, 20--, ISSN: 2013-7087}
+\newcommand{\encabezadolineados}{DOI: https://doi.org/10.17411/jacces...}
+%% Solo para la versión de tesis:
+\newcommand{\universidad}{Universidad de Bogotá Jorge Tadeo Lozano}
+\newcommand{\facultad}{Facultad de Ciencias Naturales e Ingeniería}
+\newcommand{\programa}{Maestría en Ingeniería y Analítica de Datos}
+\newcommand{\titulogrado}{Magíster en Ingeniería y Analítica de Datos}
+\newcommand{\directora}{Cecilia Ávila Garzón}
+\newcommand{\codirector}{Ixent Galpin}
+\newcommand{\ciudadfecha}{Bogotá D.C., Colombia, 2026}
+
+%% =====================================================================
+%% FORMATO JACCES (medido sobre los artículos publicados, en puntos)
+%% =====================================================================
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage[sfdefault,lining]{carlito}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Calibri Light}{%
+    \setmainfont{Calibri Light}[BoldFont=Calibri, BoldItalicFont=Calibri Italic,
+                                ItalicFont=Calibri Light Italic]%
+  }{\setmainfont{Carlito}}
+\fi
+\usepackage{textcomp}
+\usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\usepackage{csquotes}
+\usepackage{microtype}
+
+%% Página: A4, márgenes 3 cm; texto de x = 85 a 513 pt
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=2.91cm,
+            headheight=24pt,headsep=14.5pt,footskip=32.7pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.066}                % Calibri 11 pt -> paso de línea de 14,5 pt
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt plus 1pt minus 1pt}
+\hyphenpenalty=5000 \exhyphenpenalty=5000 \emergencystretch=3em
+\clubpenalty=10000 \widowpenalty=10000
+\raggedbottom
+
+%% Colores: solo rojo RGB(148,54,52) y negro
+\usepackage[table]{xcolor}
+\definecolor{jaccesred}{RGB}{148,54,52}
+\definecolor{jaccesrow}{RGB}{238,203,206}
+\definecolor{jaccesquote}{RGB}{64,64,64}
+
+%% Encabezado 9 pt rojo (2 líneas) y pie "■ n ■"
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[C]{\fontsize{9}{11}\selectfont\color{jaccesred}\encabezadolineauno\\ \encabezadolineados}
+%% Pie como en JACCES: cuadro de 4,2 pt, a 4,4 pt del número, base del cuadro 1,9 pt sobre la línea base
+\newcommand{\cuadrorojo}{\raisebox{1.9pt}{\rule{4.2pt}{4.2pt}}}
+\fancyfoot[C]{\fontsize{11}{13}\selectfont\color{jaccesred}\cuadrorojo\hspace{3.9pt}\thepage\hspace{3.9pt}\cuadrorojo\hspace{2.6pt}}
+\fancypagestyle{plain}{}
+\fancypagestyle{tesis}{\fancyhf{}}
+
+%% Títulos: H1 16 pt, H2 14 pt, H3 12 pt, rojos y sin negrita
+\usepackage{titlesec}
+\usepackage{needspace}
+\titleformat{\section}{\needspace{6\baselineskip}\fontsize{16}{19.5}\selectfont\color{jaccesred}}{\thesection.}{0.3em}{}
+\titlespacing*{\section}{0pt}{6.3pt}{2.7pt}
+\titleformat{\subsection}{\needspace{4\baselineskip}\fontsize{14}{17}\selectfont\color{jaccesred}}{\thesubsection.}{0.3em}{}
+\titlespacing*{\subsection}{0pt}{1.6pt}{1pt}
+\titleformat{\subsubsection}{\needspace{3\baselineskip}\fontsize{12}{14.5}\selectfont\color{jaccesred}}{\thesubsubsection.}{0.3em}{}
+\titlespacing*{\subsubsection}{0pt}{0pt}{0pt}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+%% Listas
+\usepackage{enumitem}
+\setlist{itemsep=6pt,topsep=2pt,parsep=0pt,leftmargin=0.95cm,labelsep=0.4cm}
+\setlist[itemize,1]{label={\color{jaccesred}\raisebox{0.18ex}{\rule{3.6pt}{3.6pt}}}}
+\setlist[itemize,2]{label={\color{jaccesred}\textbullet}}
+\setlist[itemize,3]{label={\color{jaccesred}--}}
+\setlist[enumerate,1]{label=\arabic*.}
+\setlist[enumerate,2]{label=\alph*.}
+
+%% Figuras, tablas y leyendas: leyenda ARRIBA, cursiva 9 pt roja centrada
+\usepackage{graphicx,float,array,tabularx,longtable}
+\usepackage{caption}
+\DeclareCaptionFont{jacces}{\fontsize{9}{11}\selectfont\itshape\color{jaccesred}}
+\captionsetup{font=jacces,labelfont=jacces,labelsep=period,justification=centering,
+  singlelinecheck=false,skip=8pt,position=top}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+\newcommand{\nota}[1]{\par\vspace{4pt}{\centering\fontsize{9}{13.5}\selectfont\itshape\color{jaccesred}Nota: #1\par}}
+%% Tablas: filetes rojos de 1,5 pt y filas alternas sombreadas
+\setlength{\arrayrulewidth}{1.5pt}
+\arrayrulecolor{jaccesred}
+\renewcommand{\arraystretch}{1.35}
+\newcommand{\filasjacces}{\rowcolors{1}{jaccesrow}{white}}     % tablas normales
+\newcommand{\filasjaccesLT}{\rowcolors{2}{white}{jaccesrow}}   % tablas largas (longtable)
+\newcommand{\figurapendiente}[1]{{\fboxsep=0pt\fcolorbox{black!30}{black!4}{\parbox[c][4.5cm][c]{11cm}{\centering\itshape\color{black!55}[Figura pendiente: #1]}}}}
+
+%% Texto
+\usepackage[normalem]{ulem}
+\newcommand{\enfasis}[1]{\textcolor{jaccesred}{#1}}
+\newcommand{\pendiente}[1]{{\itshape\color{black!55}[#1]}}
+\renewenvironment{quote}{\par\begin{list}{}{\leftmargin=1.52cm\rightmargin=1.52cm\topsep=6pt}\centering\itshape\color{jaccesquote}\item\relax}{\end{list}}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+%% Citas APA (autor, año) sin programas externos
+\usepackage[authoryear,round]{natbib}
+\setcitestyle{aysep={,},citesep={;}}
+\setlength{\bibhang}{1.27cm}
+\setlength{\bibsep}{6pt}
+\renewcommand{\bibsection}{\section{Bibliografía}}
+\renewcommand{\bibfont}{\normalsize}
+
+%% Enlaces rojos; ORCID y correo subrayados
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=jaccesred,citecolor=black,urlcolor=jaccesred,
+  pdftitle={\titulotrabajo},pdfauthor={\ifanonimo\else\autornombre\fi},pdflang={es-CO},pdfdisplaydoctitle=true}
+\urlstyle{same}
+\newcommand{\enlace}[2]{\href{#1}{\uline{#2}}}
+\usepackage[spanish,capitalise,noabbrev]{cleveref}
+\crefname{table}{tabla}{tablas}\Crefname{table}{Tabla}{Tablas}
+\crefname{figure}{figura}{figuras}\Crefname{figure}{Figura}{Figuras}
+\crefname{equation}{ecuación}{ecuaciones}\Crefname{equation}{Ecuación}{Ecuaciones}
+\crefname{section}{sección}{secciones}\Crefname{section}{Sección}{Secciones}
+\crefname{subsection}{sección}{secciones}\Crefname{subsection}{Sección}{Secciones}
+
+%% Autoría: \autor{Apellido, I.}{Institución, País}{ORCID}{correo}
+\newcommand{\autor}[4]{#1, #2\par
+  \textcolor{jaccesred}{\enlace{https://orcid.org/#3}{ORCID #3}}, \textcolor{jaccesred}{\enlace{mailto:#4}{#4}}\par}
+\newenvironment{resumen}[1][Resumen]{\par\noindent\textcolor{jaccesred}{#1:}\ \ignorespaces}{\par}
+\newenvironment{palabrasclave}[1][Palabras clave]{\par\vspace{10pt}\noindent\textcolor{jaccesred}{#1:}\ \ignorespaces}
+  {\par\vspace{4.6pt}{\color{jaccesred}\hrule height 1.5pt}\vspace{0.7pt}}
+\newcommand{\lineafirma}[1]{\vspace{1.6cm}\rule{7cm}{0.5pt}\par #1\par}
+
+\begin{document}
+
+%% =====================================================================
+%% PÁGINAS PREVIAS (solo en la versión de tesis)
+%% =====================================================================
+\ifversiontesis
+\pagestyle{tesis}\pagenumbering{roman}
+
+%% ---------- Portada ----------
+\begin{titlepage}
+\centering\setstretch{1.1}
+\vspace*{1cm}
+%% Logo opcional: \includegraphics[width=3.5cm]{logoTadeo.png}\par\vspace{1cm}
+{\fontsize{18}{22}\selectfont \titulotrabajo\par}
+\vfill
+{\large \autornombre\par}
+\vfill
+\textcolor{jaccesred}{\universidad}\par
+\facultad\par
+\programa\par
+\ciudadfecha\par
+\end{titlepage}
+
+%% ---------- Contraportada ----------
+\begin{titlepage}
+\centering\setstretch{1.1}
+\vspace*{1cm}
+{\fontsize{18}{22}\selectfont \titulotrabajo\par}
+\vspace{1.5cm}
+{\large \autornombre\par}
+\vspace{1.5cm}
+Trabajo de grado presentado como requisito parcial para optar al título de\par
+\textcolor{jaccesred}{\titulogrado}\par
+\vspace{1.5cm}
+\textcolor{jaccesred}{Directora:} \directora\par
+\textcolor{jaccesred}{Codirector:} \codirector\par
+\vfill
+\universidad\par
+\facultad\par
+\programa\par
+\ciudadfecha\par
+\end{titlepage}
+
+%% ---------- Nota de aceptacion ----------
+\thispagestyle{tesis}
+\vspace*{1cm}
+{\fontsize{16}{19.5}\selectfont\color{jaccesred}Nota de aceptación\par}
+\vspace{1cm}
+\rule{\linewidth}{0.5pt}\par\vspace{0.6cm}
+\rule{\linewidth}{0.5pt}\par\vspace{0.6cm}
+\rule{\linewidth}{0.5pt}\par
+\begin{flushright}
+\lineafirma{\directora\\ Directora}
+\lineafirma{\codirector\\ Codirector}
+\lineafirma{Jurado}
+\lineafirma{Jurado}
+\end{flushright}
+\vfill
+\ciudadfecha
+\clearpage
+
+%% ---------- Indices ----------
+\pagestyle{tesis}
+\renewcommand{\contentsname}{Índice general}
+\tableofcontents\clearpage
+\listoftables\clearpage
+\listoffigures\clearpage
+\pagestyle{fancy}
+
+\fi
+
+%% =====================================================================
+%% PRIMERA PÁGINA: título, autoría, fechas, resumen, palabras clave
+%% =====================================================================
+\clearpage\pagenumbering{arabic}\thispagestyle{fancy}
+\begin{center}\setstretch{1}
+\vspace*{3pt}
+{\fontsize{18}{22}\selectfont \titulotrabajo\par}
+\vspace{12pt}
+{\setlength{\parskip}{0pt}\setstretch{0.985}%
+\ifanonimo
+[Autoría oculta para la revisión doble ciega]\par
+\else
+\autor{Jiménez Pacheco, J.F.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\autor{Ávila Garzón, C.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\autor{Galpin, I.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\fi
+}
+\vspace{11pt}
+Recibido: \fecharecibido{} \textbar{} Aceptado: \fechaaceptado{} \textbar{} Publicación: \fechapublicacion\par
+\end{center}
+\vspace{-1pt}
+
+%% =====================================================================
+%% RESUMEN Y PALABRAS CLAVE
+%% =====================================================================
+%% Estilos "Abstract" y "Keywords" de JACCES: un solo bloque, sin citas.
+\begin{resumen}
+La accesibilidad web es una condición para que las personas con discapacidad accedan a servicios esenciales, pero la evaluación manual no escala al tamaño de los ecosistemas digitales y las herramientas automáticas producen resultados parciales y divergentes. Este trabajo propone un enfoque de ingeniería de datos y aprendizaje no supervisado para agrupar sitios web según sus patrones de accesibilidad. Se evaluaron 250 sitios web colombianos de cinco sectores (salud, comercio electrónico, financiero, tecnología y educación; 50 por sector) con tres herramientas automáticas: Google Lighthouse, Pa11y y Axe. Sus reportes se limpiaron, se consolidaron en variables con definición operacional asociadas a criterios de las WCAG y se analizaron mediante análisis de componentes principales, K-Means, DBSCAN y clustering jerárquico, cuya calidad se valoró con los índices Silhouette, Davies-Bouldin y Calinski-Harabasz. De forma complementaria, se extrajeron reglas de asociación entre fallos con el algoritmo Apriori. \pendiente{Hallazgo principal: número de perfiles encontrados, qué los caracteriza y cómo se distribuyen los sectores.}
+\end{resumen}
+
+\begin{palabrasclave}
+accesibilidad web, WCAG 2.2, evaluación automática, aprendizaje no supervisado, clustering, sitios web colombianos
+\end{palabrasclave}
+
+%% En la version de tesis suele pedirse tambien el resumen en ingles. Descomenta:
+% \begin{resumen}[Abstract]
+% \foreignlanguage{english}{Web accessibility is a precondition for ...}
+% \end{resumen}
+% \begin{palabrasclave}[Keywords]
+% \foreignlanguage{english}{web accessibility, WCAG 2.2, automated evaluation, unsupervised learning, clustering}
+% \end{palabrasclave}
+
+%% =====================================================================
+%% 1. INTRODUCCIÓN
+%% =====================================================================
+%% Como en los articulos de JACCES: 4 a 6 parrafos directos, sin subtitulos.
+\section{Introducción}\label{sec:introduccion}
+
+La digitalización masiva de la sociedad ha convertido el acceso a la web en un determinante crítico de participación ciudadana, pero también en una frontera silenciosa de exclusión. Con la expansión de las plataformas digitales, los sitios y portales web se han consolidado como la principal puerta de entrada a servicios esenciales como la salud, la banca, la educación, el comercio y la gestión pública. Sin embargo, mientras el desarrollo tecnológico avanza, suele descuidarse lo esencial: que cualquier persona pueda percibir, comprender y recorrer estos espacios sin barreras. Esa condición es la accesibilidad web, un pilar de inclusión y equidad. De acuerdo con la Organización Mundial de la Salud, alrededor de 1300 millones de personas, el 16~\% de la población mundial, viven con algún tipo de discapacidad \citep{who2023disability}. Cuando las plataformas fallan en diseño inclusivo o compatibilidad con tecnologías de apoyo, no solo bloquean gestiones cotidianas, sino que vulneran derechos reconocidos internacionalmente \citep{un2006crpd}, limitan la autonomía y profundizan la exclusión social \pendiente{(Harari et al., 2025)}.
+
+Estándares internacionales como las \textit{Web Content Accessibility Guidelines} (WCAG), desarrolladas por el World Wide Web Consortium (W3C), establecen lineamientos para construir plataformas digitales inclusivas \citep{w3c2023wcag22}. Aun así, los fallos de accesibilidad siguen siendo habituales: el informe \textit{WebAIM Million} de 2026 reporta que el 95,9~\% de las páginas principales analizadas presenta errores detectables automáticamente, con un promedio de 56,1 errores por página \citep{webaim2026}. Esta persistencia se explica en gran medida porque el crecimiento y la complejidad de los ecosistemas digitales vuelven inviable la evaluación manual en tiempo, costo y cobertura, y dejan a las organizaciones sin mecanismos escalables para diagnosticar el estado real de sus sitios y decidir dónde actuar primero.
+
+Para superar los límites de la revisión manual se emplean herramientas de auditoría automática como Lighthouse, WAVE, Pa11y y Axe, que inspeccionan la estructura y el código de las páginas de forma rápida y reproducible. Sin embargo, estas herramientas cubren solo una fracción de los criterios de las WCAG, no evalúan los aspectos que requieren criterio humano y difieren en los resultados y niveles de severidad que reportan \citep{alsaeedi2020comparing} \pendiente{(Fakrudeen, 2024; Adedoja, 2026)}. Apoyarse en un único evaluador o en métricas aisladas ofrece una visión parcial, por lo que integrar varios indicadores y aplicar aprendizaje no supervisado permite agrupar sitios según sus patrones de accesibilidad e identificar qué sitios y qué tipos de fallos requieren atención prioritaria.
+
+Ante este panorama, este trabajo propone un enfoque basado en ingeniería de datos y aprendizaje no supervisado para evaluar y agrupar sitios web según sus patrones de accesibilidad. A partir de métricas recolectadas con herramientas automáticas sobre 250 portales web de cinco sectores clave en Colombia (salud, comercio electrónico, financiero, tecnología y educación), se construye un conjunto de datos consolidado y alineado con los principios de las WCAG, y se aplican algoritmos de clustering para identificar perfiles de accesibilidad. Estos perfiles permiten derivar indicadores clave de desempeño y alimentar un tablero interactivo para comparar los sitios y orientar mejoras.
+
+Las contribuciones de este trabajo son tres: un \enfasis{conjunto de datos multiherramienta} de 250 sitios web colombianos con variables de definición operacional trazables a las reglas de cada herramienta; una \enfasis{comparación de algoritmos de clustering} sobre ese conjunto con métricas de validación interna; y una \enfasis{taxonomía de perfiles de accesibilidad} por sector, complementada con reglas de asociación entre fallos. El resto del artículo se organiza así: la \cref{sec:trabajos} revisa los trabajos relacionados; la \cref{sec:metodos} describe los materiales y métodos; la \cref{sec:resultados} presenta los resultados, que se discuten en la \cref{sec:discusion}; y la \cref{sec:conclusiones} expone las conclusiones y el trabajo futuro.
+
+%% =====================================================================
+%% 2. TRABAJOS RELACIONADOS
+%% =====================================================================
+\section{Trabajos relacionados}\label{sec:trabajos}
+
+\subsection{Estándares WCAG y contexto normativo}\label{sec:normativa}
+
+Las WCAG organizan sus criterios de conformidad en cuatro principios: perceptible, operable, comprensible y robusto. La versión 2.2, publicada en 2023, añadió nueve criterios orientados sobre todo a la navegación por teclado, la interacción en dispositivos móviles y las personas con discapacidad cognitiva \citep{w3c2023wcag22}. Para evaluar un sitio completo, el W3C propone la metodología WCAG-EM, que define cómo seleccionar una muestra representativa de páginas \citep{w3c2014wcagem}.
+
+En paralelo, la presión regulatoria ha aumentado. En Estados Unidos, la actualización del Título II de la ADA exige a los gobiernos estatales y locales cumplir las WCAG 2.1 nivel AA \pendiente{(cita)}; en Argentina, la Ley 26.653 obliga a los organismos públicos a garantizar la accesibilidad de sus páginas web \citep{argentina2010ley26653}. En Colombia, la Ley 1618 de 2013 establece el derecho de las personas con discapacidad al acceso a la información y las comunicaciones \citep{colombia2013ley1618}, y la Resolución 1519 de 2020 del Ministerio de Tecnologías de la Información y las Comunicaciones fija los estándares de accesibilidad web para las entidades públicas \citep{mintic2020res1519}.
+
+\subsection{Evaluaciones automatizadas con varias herramientas}\label{sec:multiherramienta}
+
+\pendiente{(Fakrudeen, 2024)} evaluó 198 sitios web universitarios de los países del Golfo combinando WAVE, TAW y GTmetrix. \pendiente{(Adedoja, 2026)} estableció una línea base para los portales de los 50 estados de Estados Unidos cruzando AccessScan, WAVE y las métricas Core Web Vitals de Google PageSpeed Insights. \pendiente{(Harari et al., 2025)} analizaron sitios de los sectores bancario, comercial y gubernamental en Argentina. Estos estudios coinciden en que las herramientas difieren entre sí, algo ya documentado por \citet{alsaeedi2020comparing}, y en que sus análisis son principalmente descriptivos. \pendiente{Amplía con los hallazgos cuantitativos de cada estudio.}
+
+\subsection{Aprendizaje no supervisado aplicado a la accesibilidad web}\label{sec:clustering-accesibilidad}
+
+\citet{hambley2025optimising} propusieron métodos de selección de poblaciones de páginas para la evaluación de accesibilidad, con técnicas de agrupamiento como DBSCAN \citep{ester1996density}, para reducir el esfuerzo de auditorías a gran escala. \pendiente{(Martins y Duarte, 2024)} \pendiente{Describe su aporte.} A diferencia de estos trabajos, que agrupan páginas de un mismo sitio para seleccionar muestras, este estudio agrupa sitios completos de distintos sectores a partir de métricas de varias herramientas. La \cref{tab:relacionados} resume los estudios revisados.
+
+\begin{table}[H]
+\caption{Resumen de los estudios relacionados}\label{tab:relacionados}
+\centering
+\filasjacces
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{2.2cm}}
+\hline
+Autor (año) & País o región & Sector y muestra & Herramientas & Enfoque \\ \hline
+Fakrudeen (2024) & Países del Golfo & Educación superior, 198 universidades & WAVE, TAW, GTmetrix & Descriptivo \\
+Adedoja (2026) & Estados Unidos & Gobierno, portales de 50 estados & AccessScan, WAVE, PageSpeed Insights & Descriptivo \\
+Harari et al. (2025) & Argentina & Banca, comercio y gobierno, \pendiente{n} & \pendiente{completar} & \pendiente{completar} \\
+Hambley et al. (2025) & \pendiente{completar} & Páginas de sitios web, \pendiente{n} & \pendiente{completar} & Clustering (DBSCAN) \\
+Este estudio & Colombia & Cinco sectores, 250 sitios & Lighthouse, Pa11y, Axe & Clustering y reglas de asociación \\ \hline
+\end{tabularx}
+\end{table}
+
+%% =====================================================================
+%% 3. MATERIALES Y MÉTODOS
+%% =====================================================================
+\section{Materiales y métodos}\label{sec:metodos}
+
+\subsection{Diseño del estudio}\label{sec:diseno}
+
+El estudio sigue un flujo automatizado de cinco etapas, implementado en cuadernos de Python: obtención de los reportes, limpieza y transformación, consolidación multidimensional, modelado de clustering y reglas de asociación, y evaluación (\cref{fig:pipeline}).
+
+\begin{figure}[H]
+\caption{Flujo metodológico del estudio}\label{fig:pipeline}
+\centering
+\begin{tikzpicture}[
+  etapa/.style={draw=jaccesred,line width=1pt,fill=jaccesrow,rounded corners=2pt,
+                align=center,minimum height=1.25cm,text width=2.05cm,font=\footnotesize},
+  flecha/.style={-{Stealth[length=2mm]},line width=1pt,color=jaccesred}]
+  \node[etapa] (a) {1. Obtención\\{\scriptsize Lighthouse, Pa11y, Axe}};
+  \node[etapa,right=0.32cm of a] (b) {2. Limpieza y transformación};
+  \node[etapa,right=0.32cm of b] (c) {3. Consolidación multidimensional};
+  \node[etapa,right=0.32cm of c] (d) {4. Clustering y reglas de asociación};
+  \node[etapa,right=0.32cm of d] (e) {5. Evaluación};
+  \draw[flecha] (a)--(b); \draw[flecha] (b)--(c); \draw[flecha] (c)--(d); \draw[flecha] (d)--(e);
+\end{tikzpicture}
+\nota{elaboración propia.}
+\end{figure}
+
+\subsection{Selección de la muestra}\label{sec:muestra}
+
+La muestra está formada por 250 sitios web colombianos distribuidos en cinco sectores, con 50 sitios por sector (\cref{tab:muestra}). La lista completa de URL evaluadas está disponible en el repositorio de datos indicado en la \cref{sec:datos}. \pendiente{Explica el criterio de selección: relevancia, tráfico, obligación normativa, etc.}
+
+\begin{table}[H]
+\caption{Distribución de los sitios web evaluados por sector y subcategoría}\label{tab:muestra}
+\centering
+\filasjacces
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3cm}>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1cm}}
+\hline
+Sector & Subcategorías & $n$ \\ \hline
+Salud & EPS, hospitales, entidades públicas de salud, medicina prepagada, farmacias & 50 \\
+Comercio electrónico & Grandes superficies, moda, calzado, domicilios, librerías & 50 \\
+Financiero & Banca, \textit{fintech} y billeteras digitales, seguros, entidades reguladoras & 50 \\
+Tecnología & Telecomunicaciones, software y TI, portales TIC del Estado & 50 \\
+Educación & Universidades públicas y privadas, colegios, EdTech, entidades públicas (SENA, ICFES, INCI, INSOR) & 50 \\
+Total & Cinco sectores & 250 \\ \hline
+\end{tabularx}
+\end{table}
+
+\subsection{Herramientas y protocolo de extracción}\label{sec:herramientas}
+
+Las auditorías se ejecutaron en Google Colab con Chrome en modo \textit{headless} \pendiente{versión} y Selenium WebDriver, de forma concurrente. \pendiente{Fechas de la recolección, tiempo de espera, reintentos y tratamiento de bloqueos.} Se integraron tres herramientas:
+
+\begin{itemize}
+  \item Google Lighthouse \citep{google2026lighthouse}: puntajes globales, auditorías de accesibilidad asociadas a criterios WCAG, tamaño del DOM, transferencia de recursos y métricas de rendimiento (FCP, LCP, Speed Index, TBT, CLS y TTI).
+  \item Pa11y \citep{pa11y2026}: errores, advertencias y avisos, identificados por el código de la técnica WCAG que incumplen.
+  \item Axe-core \citep{deque2026axe}, ejecutado mediante Selenium: violaciones, reglas aprobadas e inaplicables, y severidad de cada violación sobre el DOM renderizado.
+\end{itemize}
+
+\subsection{Ingeniería de características y consolidación}\label{sec:variables}
+
+Los sitios bloqueados o que agotaron el tiempo de espera se conservaron como valores faltantes, sin imputar ceros que simularan ausencia de errores. Se eliminaron las variables colineales; por ejemplo, el número de imágenes sin texto alternativo frente a su densidad ($r = 0{,}998$). Cada variable consolidada tiene una definición operacional que indica qué cuenta, en qué unidad y qué ocurre cuando falta un resultado válido. La \cref{tab:variables} resume las variables y su relación con los criterios WCAG; las definiciones completas están en el \hyperref[apx:diccionario]{apéndice A}.
+
+\begin{table}[H]
+\caption{Variables consolidadas y su relación con los criterios WCAG}\label{tab:variables}
+\centering
+\filasjacces
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{2.1cm}}
+\hline
+Variable & Fuente & Criterio WCAG & Principio \\ \hline
+\texttt{integrated\_contrast\_errors} & Axe, Pa11y, Lighthouse & 1.4.3 & Perceptible \\
+\texttt{lighthouse\_images\_missing\_alt} & Lighthouse & 1.1.1 & Perceptible \\
+\texttt{lighthouse\_heading\_order\_failures} & Lighthouse & 1.3.1 & Perceptible \\
+\texttt{integrated\_navigation\_errors} & Axe, Pa11y & 2.4.1 & Operable \\
+\texttt{lighthouse\_link\_name\_failures} & Lighthouse & 2.4.4 & Operable \\
+\texttt{pa11y\_label\_errors} & Pa11y & 3.3.2, 4.1.2 & Comprensible, Robusto \\
+\texttt{integrated\_aria\_errors} & Axe, Lighthouse & 4.1.2 & Robusto \\
+\texttt{lighthouse\_button\_name\_failures} & Lighthouse & 4.1.2 & Robusto \\ \hline
+\end{tabularx}
+\nota{las variables integradas son índices relativos de 0 a 1, no conteos absolutos.}
+\end{table}
+
+\subsection{Algoritmos de clustering y métricas de evaluación}\label{sec:algoritmos}
+
+Las variables se escalaron (StandardScaler y MinMaxScaler) y se redujeron mediante análisis de componentes principales (PCA) \citep{jolliffe2016principal}. Sobre el espacio resultante se evaluaron tres algoritmos: K-Means \citep{macqueen1967methods}, que minimiza la inercia intragrupo (\cref{eq:kmeans}); DBSCAN \citep{ester1996density}, cuyo radio $\varepsilon$ se estimó con la curva de distancias al $k$-ésimo vecino más cercano; y clustering jerárquico aglomerativo.
+\begin{equation}
+J = \sum_{j=1}^{K} \sum_{x_i \in C_j} \lVert x_i - \mu_j \rVert^2 \label{eq:kmeans}
+\end{equation}
+
+La calidad de los agrupamientos se valoró con el coeficiente Silhouette \citep{rousseeuw1987silhouettes}, el índice Davies-Bouldin \citep{davies1979cluster} y el índice Calinski-Harabasz \citep{calinski1974dendrite}, calculados en el mismo espacio en el que se ejecutó cada algoritmo y no en las proyecciones bidimensionales usadas para visualizar. De forma complementaria, se extrajeron patrones de coocurrencia de fallos con el algoritmo Apriori \citep{agrawal1994fast}, implementado en la biblioteca mlxtend.
+
+%% =====================================================================
+%% 4. RESULTADOS
+%% =====================================================================
+\section{Resultados}\label{sec:resultados}
+
+\subsection{Panorama descriptivo por sector}\label{sec:descriptivo}
+
+La \cref{tab:descriptivos} resume los errores detectados por cada herramienta en los cinco sectores. \pendiente{Describe las diferencias principales.}
+
+\begin{table}[H]
+\caption{Errores detectados por herramienta y sector}\label{tab:descriptivos}
+\centering
+\filasjacces
+\begin{tabular}{lcccccc}
+\hline
+Sector & Herramienta & Media & Mediana & DE & Mín. & Máx. \\ \hline
+Salud & Lighthouse & -- & -- & -- & -- & -- \\
+Salud & Pa11y & -- & -- & -- & -- & -- \\
+Salud & Axe & -- & -- & -- & -- & -- \\
+Comercio electrónico & Lighthouse & -- & -- & -- & -- & -- \\ \hline
+\end{tabular}
+\nota{DE: desviación estándar. Completa las filas de los cinco sectores y las tres herramientas.}
+\end{table}
+
+La \cref{fig:correlacion} muestra la correlación entre las métricas de rendimiento (LCP, FCP, CLS, TBT y tamaño del DOM) y el puntaje de accesibilidad. \pendiente{Describe la figura.}
+
+\begin{figure}[H]
+\caption{Correlación entre métricas de rendimiento y puntaje de accesibilidad}\label{fig:correlacion}
+\centering
+\figurapendiente{matriz de correlación}
+%% \includegraphics[width=12cm]{figuras/correlacion.png}
+\end{figure}
+
+\subsection{Violaciones según los principios WCAG}\label{sec:principios}
+
+La \cref{fig:principios} muestra la distribución de los fallos de las variables consolidadas por principio WCAG y sector. \pendiente{Describe la figura.}
+
+\begin{figure}[H]
+\caption{Distribución de fallos por principio WCAG y sector}\label{fig:principios}
+\centering
+\figurapendiente{barras agrupadas por principio y sector}
+\end{figure}
+
+\subsection{Evaluación y comparación de los algoritmos}\label{sec:comparacion}
+
+\pendiente{Selección de hiperparámetros: curva del codo y coeficiente Silhouette para K-Means; curva de distancias al $k$-ésimo vecino para DBSCAN.} La \cref{tab:modelos} compara los algoritmos y la \cref{fig:pca} proyecta los grupos sobre los dos primeros componentes principales.
+
+\begin{table}[H]
+\caption{Métricas de validación interna por algoritmo}\label{tab:modelos}
+\centering
+\filasjacces
+\begin{tabular}{lcccc}
+\hline
+Algoritmo & Grupos & Silhouette & Davies-Bouldin & Calinski-Harabasz \\ \hline
+K-Means & -- & -- & -- & -- \\
+DBSCAN & -- & -- & -- & -- \\
+Jerárquico & -- & -- & -- & -- \\ \hline
+\end{tabular}
+\nota{Silhouette y Calinski-Harabasz: mayor es mejor; Davies-Bouldin: menor es mejor.}
+\end{table}
+
+\begin{figure}[H]
+\caption{Grupos proyectados sobre los dos primeros componentes principales}\label{fig:pca}
+\centering
+\figurapendiente{dispersión PC1 frente a PC2, coloreada por grupo}
+\nota{la proyección es solo para visualizar; las métricas se calcularon en el espacio completo de componentes.}
+\end{figure}
+
+\subsection{Perfiles, taxonomía y reglas de asociación}\label{sec:perfiles}
+
+La \cref{tab:perfiles} caracteriza los grupos obtenidos y les asigna un nivel de madurez. \pendiente{Describe qué barreras dominan en cada grupo.}
+
+\begin{table}[H]
+\caption{Perfiles de los grupos y taxonomía de madurez}\label{tab:perfiles}
+\centering
+\filasjacces
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.4cm}>{\raggedright\arraybackslash}p{3.6cm}>{\centering\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}X}
+\hline
+Grupo & Nivel de madurez & Sitios & Barreras dominantes \\ \hline
+1 & \pendiente{Cumplimiento alto} & -- & -- \\
+2 & \pendiente{Deficiencia perceptiva} & -- & -- \\
+3 & \pendiente{Crítico estructural} & -- & -- \\ \hline
+\end{tabularx}
+\end{table}
+
+\pendiente{Distribución porcentual de cada sector dentro de los grupos.} La \cref{tab:reglas} resume las reglas de asociación más relevantes entre fallos.
+
+\begin{table}[H]
+\caption{Principales reglas de asociación entre fallos}\label{tab:reglas}
+\centering
+\filasjacces
+\begin{tabular}{llccc}
+\hline
+Antecedente & Consecuente & Soporte & Confianza & \textit{Lift} \\ \hline
+-- & -- & -- & -- & -- \\
+-- & -- & -- & -- & -- \\ \hline
+\end{tabular}
+\end{table}
+
+%% =====================================================================
+%% 5. DISCUSIÓN
+%% =====================================================================
+%% Los dos articulos de ejemplo de JACCES incluyen una seccion de discusion.
+\section{Discusión}\label{sec:discusion}
+
+\pendiente{¿Qué significan los perfiles encontrados desde la accesibilidad web? ¿Coinciden con lo reportado por los estudios de la \cref{sec:multiherramienta}? ¿Qué sectores concentran los perfiles críticos y por qué?}
+
+Este estudio tiene limitaciones. Las herramientas automáticas solo evalúan la parte de las WCAG que puede comprobarse sin criterio humano, por lo que los perfiles describen barreras detectables y no la experiencia real de las personas usuarias. Además, se evaluó la página principal de cada sitio, no sus flujos internos. \pendiente{Otras limitaciones.}
+
+%% =====================================================================
+%% 6. CONCLUSIONES Y TRABAJO FUTURO
+%% =====================================================================
+\section{Conclusiones y trabajo futuro}\label{sec:conclusiones}
+
+\pendiente{Síntesis de los hallazgos principales y respuesta a cada objetivo.}
+
+Como trabajo futuro se proponen tres líneas: extender la evaluación a flujos transaccionales internos, como formularios de registro o pago; validar los perfiles con personas usuarias de tecnologías de apoyo \pendiente{(Harari et al., 2025)}; e integrar el modelo de clasificación en flujos de integración y despliegue continuos, para detectar regresiones de accesibilidad antes de publicar cambios.
+
+%% =====================================================================
+%% 7. AGRADECIMIENTOS
+%% =====================================================================
+%% En JACCES esta seccion va numerada ("7. Acknowledgement") e incluye
+%% financiacion y la declaracion de uso de IA.
+\section{Agradecimientos}\label{sec:agradecimientos}
+
+\pendiente{Agradecimientos a personas e instituciones.}
+
+\subsection{Disponibilidad de los datos}\label{sec:datos}
+La lista de los 250 sitios web evaluados, el conjunto de datos consolidado y los cuadernos de Python utilizados están disponibles en \pendiente{\enlace{https://github.com/}{repositorio público en GitHub o Zenodo}}.
+
+\subsection{Financiación}
+\pendiente{Becas, ayudas o proyectos que apoyaron el trabajo. Si no hubo, indica: «Esta investigación no recibió financiación específica».}
+
+\subsection{Declaración de uso de inteligencia artificial}
+Durante la redacción de este artículo, los autores utilizaron \pendiente{nombre de la herramienta} para mejorar la redacción y la gramática del manuscrito. Después de usarla, los autores revisaron y editaron el contenido y asumen plena responsabilidad por la publicación.
+
+%% =====================================================================
+%% 8. BIBLIOGRAFÍA (APA 7). Para agregar una referencia:
+%%   \bibitem[Apellido(año)]{clave}           -> una persona autora
+%%   \bibitem[Apellido \& Otro(año)]{clave}   -> dos
+%%   \bibitem[Apellido et~al.(año)]{clave}    -> tres o más
+%% y escríbela en formato APA. Mantén el orden alfabético.
+%% =====================================================================
+\begin{thebibliography}{99}
+
+\bibitem[Agrawal \& Srikant(1994)]{agrawal1994fast}
+Agrawal, R., \& Srikant, R. (1994). Fast algorithms for mining association rules. En \textit{Proceedings of the 20th International Conference on Very Large Data Bases (VLDB)} (pp. 487--499). Morgan Kaufmann.
+
+\bibitem[Alsaeedi(2020)]{alsaeedi2020comparing}
+Alsaeedi, A. (2020). Comparing web accessibility evaluation tools and evaluating the accessibility of webpages: Proposed frameworks. \textit{Information}, \textit{11}(1), 40. \url{https://doi.org/10.3390/info11010040}
+
+\bibitem[Cali\'nski \& Harabasz(1974)]{calinski1974dendrite}
+Caliński, T., \& Harabasz, J. (1974). A dendrite method for cluster analysis. \textit{Communications in Statistics}, \textit{3}(1), 1--27. \url{https://doi.org/10.1080/03610927408827101}
+
+\bibitem[Congreso de la Nación Argentina(2010)]{argentina2010ley26653}
+Congreso de la Nación Argentina. (2010). \textit{Ley 26.653 de accesibilidad de la información en las páginas web}.
+
+\bibitem[Congreso de la República de Colombia(2013)]{colombia2013ley1618}
+Congreso de la República de Colombia. (2013). \textit{Ley Estatutaria 1618 de 2013, por medio de la cual se establecen las disposiciones para garantizar el pleno ejercicio de los derechos de las personas con discapacidad}.
+
+\bibitem[Davies \& Bouldin(1979)]{davies1979cluster}
+Davies, D. L., \& Bouldin, D. W. (1979). A cluster separation measure. \textit{IEEE Transactions on Pattern Analysis and Machine Intelligence}, \textit{PAMI-1}(2), 224--227. \url{https://doi.org/10.1109/TPAMI.1979.4766909}
+
+\bibitem[Deque Systems(2026)]{deque2026axe}
+Deque Systems. (2026). \textit{axe-core: Accessibility engine for automated web UI testing}. Consultado el 2 de diciembre de 2026, desde \url{https://github.com/dequelabs/axe-core}
+
+\bibitem[Ester et~al.(1996)]{ester1996density}
+Ester, M., Kriegel, H.-P., Sander, J., \& Xu, X. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. En \textit{Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD-96)} (pp. 226--231). AAAI Press.
+
+\bibitem[Google(2026)]{google2026lighthouse}
+Google. (2026). \textit{Introduction to Lighthouse}. Consultado el 2 de diciembre de 2026, desde \url{https://developer.chrome.com/docs/lighthouse/overview}
+
+\bibitem[Hambley et~al.(2025)]{hambley2025optimising}
+Hambley, A., Yesilada, Y., Vigo, M., \& Harper, S. (2025). Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation. \textit{International Journal of Human-Computer Studies}, \textit{195}, 103472. \url{https://doi.org/10.1016/j.ijhcs.2025.103472}
+
+\bibitem[Jolliffe \& Cadima(2016)]{jolliffe2016principal}
+Jolliffe, I. T., \& Cadima, J. (2016). Principal component analysis: A review and recent developments. \textit{Philosophical Transactions of the Royal Society A}, \textit{374}(2065), 20150202. \url{https://doi.org/10.1098/rsta.2015.0202}
+
+\bibitem[MacQueen(1967)]{macqueen1967methods}
+MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. En \textit{Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability} (Vol. 1, pp. 281--297). University of California Press.
+
+\bibitem[Ministerio de Tecnologías de la Información y las Comunicaciones(2020)]{mintic2020res1519}
+Ministerio de Tecnologías de la Información y las Comunicaciones. (2020). \textit{Resolución 1519 de 2020, por la cual se definen los estándares y directrices para publicar la información señalada en la Ley 1712 del 2014 y se definen los requisitos en materia de acceso a la información pública, accesibilidad web, seguridad digital y datos abiertos}.
+
+\bibitem[Pa11y(2026)]{pa11y2026}
+Pa11y. (2026). \textit{Pa11y: Your automated accessibility testing pal}. Consultado el 2 de diciembre de 2026, desde \url{https://pa11y.org/}
+
+\bibitem[Rousseeuw(1987)]{rousseeuw1987silhouettes}
+Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. \textit{Journal of Computational and Applied Mathematics}, \textit{20}, 53--65. \url{https://doi.org/10.1016/0377-0427(87)90125-7}
+
+\bibitem[United Nations(2006)]{un2006crpd}
+United Nations. (2006). \textit{Convention on the Rights of Persons with Disabilities}. Consultado el 2 de diciembre de 2026, desde \url{https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html}
+
+\bibitem[WebAIM(2026)]{webaim2026}
+WebAIM. (2026). \textit{The WebAIM Million: The 2026 report on the accessibility of the top 1,000,000 home pages}. Consultado el 2 de diciembre de 2026, desde \url{https://webaim.org/projects/million/}
+
+\bibitem[World Health Organization(2023)]{who2023disability}
+World Health Organization. (2023, 7 de marzo). \textit{Disability}. Consultado el 2 de diciembre de 2026, desde \url{https://www.who.int/news-room/fact-sheets/detail/disability-and-health}
+
+\bibitem[World Wide Web Consortium(2014)]{w3c2014wcagem}
+World Wide Web Consortium. (2014, 10 de julio). \textit{Website accessibility conformance evaluation methodology (WCAG-EM) 1.0}. Consultado el 2 de diciembre de 2026, desde \url{https://www.w3.org/TR/WCAG-EM/}
+
+\bibitem[World Wide Web Consortium(2023)]{w3c2023wcag22}
+World Wide Web Consortium. (2023, 5 de octubre). \textit{Web content accessibility guidelines (WCAG) 2.2}. Consultado el 2 de diciembre de 2026, desde \url{https://www.w3.org/TR/WCAG22/}
+
+\end{thebibliography}
+
+%% =====================================================================
+%% APÉNDICES (como en JACCES: "Apéndices" sin número, luego "Apéndice A")
+%% =====================================================================
+\section*{Apéndices}\addcontentsline{toc}{section}{Apéndices}
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\titleformat{\subsection}{\needspace{4\baselineskip}\fontsize{14}{17}\selectfont\color{jaccesred}}{Apéndice~\thesubsection.}{0.3em}{}
+
+%% Apendices como en JACCES: "Apéndices" (sin numero) y "Apéndice A", "Apéndice B"...
+\subsection{Diccionario de variables consolidadas}\label{apx:diccionario}
+%% Generado desde diccionario_operacional_variables.csv
+{\filasjaccesLT\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{4cm}>{\raggedright\arraybackslash}p{10.1cm}}
+\caption{Definición operacional de las variables consolidadas}\label{tab:diccionario}\\
+\hline Variable & Definición operacional \\ \hline
+\endfirsthead
+\hline Variable & Definición operacional \\ \hline
+\endhead
+\texttt{integrated\_\allowbreak{}contrast\_\allowbreak{}errors} & \textit{Índice integrado relativo de problemas de contraste}. Índice relativo de 0 a 1 construido con los conteos por elemento de Axe (color-contrast), Pa11y (reglas G18/G145) y Lighthouse (color-contrast). Cada fuente se normaliza por separado con Min-Max; se calcula la media si hay al menos dos fuentes válidas. No es un conteo absoluto y la comparabilidad entre herramientas es aproximada. Relacionado con WCAG 1.4.3, Perceptible. \\
+\texttt{lighthouse\_\allowbreak{}images\_\allowbreak{}missing\_\allowbreak{}alt} & \textit{Conteo de elementos señalados por falta de alternativa textual}. Conteo de items de la auditoría image-alt de Lighthouse. La auditoría aprobada produce cero; cuando falta el score o no hay detalle que permita contar, el resultado es faltante. No se presenta como densidad porque num\_accessibility\_tests no es el número total de imágenes. Relacionado con WCAG 1.1.1, Perceptible. \\
+\texttt{lighthouse\_\allowbreak{}heading\_\allowbreak{}order\_\allowbreak{}failures} & \textit{Indicador binario de fallo en orden de encabezados}. Se calcula como 1-score de heading-order solo cuando score vale exactamente 0 o 1: 1 significa fallo y 0 aprobación. Un score ausente o no binario permanece faltante; no se transforma en fallo. Relacionado potencialmente con WCAG 1.3.1, Perceptible. \\
+\texttt{integrated\_\allowbreak{}navigation\_\allowbreak{}errors} & \textit{Índice integrado relativo de navegación}. Índice relativo de 0 a 1 calculado como media de las mediciones Min-Max de Axe (regla skip-link) y Pa11y (código G1,G123,G124.NoSuchID), solo cuando ambas están disponibles. No es un conteo absoluto; las unidades de las herramientas no son idénticas. Relación potencial con WCAG 2.4.1. \\
+\texttt{lighthouse\_\allowbreak{}link\_\allowbreak{}name\_\allowbreak{}failures} & \textit{Indicador binario de fallo en nombre accesible de enlaces}. Se calcula como 1-score de link-name solo si el score es 0 o 1: 1 significa fallo y 0 aprobación. Score ausente o no binario = faltante. Relacionada con el propósito/nombre accesible de enlaces; la auditoría no determina por sí sola el cumplimiento WCAG completo. \\
+\texttt{pa11y\_\allowbreak{}label\_\allowbreak{}errors} & \textit{Errores Pa11y en etiquetas/nombres de controles}. Conteo de incidencias Pa11y type=error para F68 y reglas explícitas H91 de controles Input*, Select y Textarea. No incluye las reglas clasificadas como nombres de botones o enlaces. La correspondencia WCAG se interpreta por código de regla, no por etiqueta genérica. \\
+\texttt{integrated\_\allowbreak{}aria\_\allowbreak{}errors} & \textit{Índice integrado relativo de problemas ARIA}. Índice relativo de 0 a 1 construido mediante Min-Max de Axe (nodos que fallan reglas cuyo ID comienza aria-) y Lighthouse (items en auditorías aria-* fallidas). Solo se combina cuando ambas fuentes están disponibles. Representa incidencias de regla-elemento, no un conteo de sitios incumplidores. Relación potencial con WCAG 4.1.2. \\
+\texttt{lighthouse\_\allowbreak{}button\_\allowbreak{}name\_\allowbreak{}failures} & \textit{Indicador binario de fallo en nombre accesible de botones}. Se calcula como 1-score de button-name solo si el score es 0 o 1: 1 significa fallo y 0 aprobación. Score ausente o no binario = faltante. Relacionado potencialmente con WCAG 4.1.2, Robusto. \\ \hline
+\end{longtable}}
+
+%% =====================================================================
+%% BLOQUE FINAL DE LA PLANTILLA JACCES (texto oficial; no traducir)
+%% =====================================================================
+\par\vspace{24pt}
+\begin{center}\color{jaccesred}\setlength{\parskip}{8pt}
+\begin{otherlanguage}{english}
+© Journal of Accessibility and Design for All
+
+This work is licensed under an Attribution-Non-Commercial 4.0 International Creative Commons License. Readers are allowed to read, download, copy, redistribute, print, search, or link to the full texts of the articles or use them for any other lawful purpose, giving appropriate credit. It must not be used for commercial purposes. To see the complete license contents, please visit \url{http://creativecommons.org/licenses/by-nc/4.0/}.
+
+JACCES is committed to providing accessible publication to all, regardless of technology or ability. The present document grants vital accessibility since it applies to WCAG 2.2 and PDF/UA recommendations. The evaluation tool used has been Adobe Acrobat® Accessibility Checker. If you encounter problems accessing the content of this document, you can contact us at \href{mailto:jacces@catac.upc.edu}{jacces@catac.upc.edu}.
+\end{otherlanguage}
+\end{center}
+
+\end{document}

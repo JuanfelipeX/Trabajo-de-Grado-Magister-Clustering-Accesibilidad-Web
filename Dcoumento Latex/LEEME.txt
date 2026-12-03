@@ -1,0 +1,22 @@
+PROYECTO DE TRABAJO DE GRADO EN LATEX
+=====================================
+Compilar con XeLaTeX + Biber.
+
+OVERLEAF: sube la carpeta (o el .zip) > Menu > Compiler: XeLaTeX > Recompile.
+LOCAL:    latexmk main.tex     (usa el archivo .latexmkrc incluido)
+          Requiere: TeX Live completo (biblatex-apa, babel-spanish, Carlito).
+          Si no tienes la fuente Carlito, cambia en main.tex la linea
+          \setmainfont{Carlito}  por  \setmainfont{Calibri}  o  Latin Modern Roman.
+
+ARCHIVOS
+  main.tex          Preambulo (estilo, colores, paquetes) y orden del documento
+  metadatos.tex     Titulo, autor, director, universidad, anio (EDITA AQUI)
+  portada.tex       Portada (usa los metadatos)
+  referencias.bib   Bibliografia (formato BibLaTeX, estilo APA 7)
+  capitulos/        00_preliminares, 00b_siglas, 01..07 capitulos, 08_anexos
+  figuras/          Pon aqui tus imagenes (PDF/PNG), max. 12 cm de ancho
+
+CITAS (APA 7)
+  \parencite{clave}  -> (Autor, 2020)
+  \textcite{clave}   -> Autor (2020)
+  \cref{fig:x}       -> referencia cruzada a figura/tabla/capitulo

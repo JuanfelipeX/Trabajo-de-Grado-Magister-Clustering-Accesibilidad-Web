@@ -1,0 +1,65 @@
+% !TEX root = ../main.tex
+%% ===============================================================
+%% CAPÍTULO 4. DESARROLLO  (diseño, implementación o ejecución)
+%% Ajusta el título según tu trabajo: "Diseño de la solución",
+%% "Desarrollo del prototipo", "Análisis de requisitos", etc.
+%% ===============================================================
+\chapter{Desarrollo del trabajo}\label{cap:desarrollo}
+
+Explica qué se hizo, paso a paso y en el orden de los objetivos específicos.
+Este capítulo es el «cómo» del trabajo; los resultados se dejan para el
+\cref{cap:resultados}.
+
+\section{Levantamiento de requisitos}\label{sec:requisitos}
+Requisitos funcionales, no funcionales y de accesibilidad (por ejemplo,
+cumplimiento de WCAG 2.2 nivel AA \parencite{w3cwcag22}).
+
+\begin{table}[H]
+\centering
+\caption{Requisitos del sistema}\label{tab:requisitos}
+\rowcolors{2}{jaccesrow}{white}
+\begin{tabularx}{\textwidth}{@{}p{1.4cm}Xp{2.6cm}@{}}
+\rowcolor{jaccesred}
+\color{white}\textbf{ID} & \color{white}\textbf{Descripción} & \color{white}\textbf{Prioridad} \\
+RF-01 & El sistema permite\ldots & Alta \\
+RF-02 & El sistema muestra\ldots & Media \\
+RNF-01 & El tiempo de respuesta es menor a\ldots & Alta \\
+RA-01 & Todos los elementos tienen texto alternativo & Alta \\
+\end{tabularx}
+\end{table}
+
+\section{Diseño}\label{sec:diseno}
+\subsection{Arquitectura}
+Describe la arquitectura general y justifica las decisiones de diseño.
+
+\begin{figure}[H]
+\centering
+\caption{Arquitectura general de la solución}\label{fig:arquitectura}
+%% \includegraphics[width=12cm]{figuras/arquitectura.pdf}
+\fbox{\parbox[c][4cm][c]{0.8\textwidth}{\centering Espacio para la figura}}
+\par\vspace{4pt}
+\notafigura{elaboración propia. Descripción alternativa: diagrama con tres
+capas (interfaz, lógica y datos) conectadas verticalmente.}
+\end{figure}
+
+\subsection{Diseño de la interfaz y experiencia de usuario}
+Prototipos, principios de diseño universal aplicados y decisiones de
+accesibilidad (contraste mínimo 4,5:1, tamaños de letra, navegación por
+teclado, compatibilidad con lectores de pantalla).
+
+\section{Implementación}\label{sec:implementacion}
+Tecnologías, herramientas y fragmentos relevantes de código.
+
+\begin{lstlisting}[language=Python,caption={Ejemplo de fragmento de código},label={lst:ejemplo}]
+def promedio(valores):
+    """Devuelve la media aritmetica de una lista de números."""
+    return sum(valores) / len(valores)
+\end{lstlisting}
+
+El código completo se encuentra en el repositorio del proyecto
+(\href{https://github.com/usuario/proyecto}{repositorio en GitHub}). Los
+enlaces deben describir su destino; evita escribir solo «haz clic aquí».
+
+\section{Pruebas y validación}\label{sec:pruebas}
+Plan de pruebas (unitarias, de integración, de usabilidad, de accesibilidad),
+criterios de aceptación y participantes.

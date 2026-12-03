@@ -1,0 +1,87 @@
+% !TEX root = ../main.tex
+%% ===============================================================
+%% CAPÍTULO 2. MARCO DE REFERENCIA
+%% ===============================================================
+\chapter{Marco de referencia}\label{cap:marco}
+
+Breve párrafo que anticipa qué secciones contiene el capítulo y cómo se
+relacionan con el problema planteado.
+
+\section{Marco teórico}\label{sec:teorico}
+Desarrolla las teorías, modelos y principios que sustentan el trabajo. Por
+ejemplo, los siete principios del diseño universal
+\parencite{mace1991}:
+\begin{enumerate}
+  \item Uso equitativo.
+  \item Flexibilidad de uso.
+  \item Uso simple e intuitivo.
+  \item Información perceptible.
+  \item Tolerancia al error.
+  \item Bajo esfuerzo físico.
+  \item Tamaño y espacio para el acceso y el uso.
+\end{enumerate}
+
+\subsection{Subtema teórico 1}
+Texto. Usa \textcite{sultan2020} cuando el autor sea el sujeto de la frase, y
+\parencite{sultan2020} cuando la cita vaya al final.
+
+\subsection{Subtema teórico 2}
+Texto. Para citar varias fuentes a la vez:
+\parencite{hansotia1991,sultan2020,peters2026}.
+
+\paragraph{Citas textuales largas.}
+Las citas de 40 o más palabras van en bloque, con sangría y sin comillas
+(estilo \emph{Quote} de la plantilla):
+\begin{quote}
+\itshape Texto de la cita textual de 40 palabras o más, copiado exactamente de
+la fuente original, con la sangría de bloque propia del estilo APA
+\parencite[p.~5]{prado2026}.
+\end{quote}
+
+\section{Marco conceptual}\label{sec:conceptual}
+Define los términos clave del trabajo con precisión. Una tabla de conceptos
+ayuda al lector (recuerda poner la leyenda \emph{arriba}, como indica la
+plantilla):
+
+\begin{table}[H]
+\centering
+\caption{Definiciones de los conceptos clave del trabajo}\label{tab:conceptos}
+\rowcolors{2}{jaccesrow}{white}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.2cm}X>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\rowcolor{jaccesred}
+\color{white}\textbf{Concepto} & \color{white}\textbf{Definición} & \color{white}\textbf{Fuente} \\
+Concepto 1 & Definición breve y precisa del concepto uno. & \textcite{mace1991} \\
+Concepto 2 & Definición breve y precisa del concepto dos. & \textcite{w3cwcag22} \\
+Concepto 3 & Definición breve y precisa del concepto tres. & \textcite{prado2026} \\
+\end{tabularx}
+\end{table}
+
+\Cref{tab:conceptos} resume los conceptos. Tras cada tabla conviene dar una
+breve explicación de cómo está organizada y qué muestra, en vez de dejarla sola.
+
+\section{Estado del arte}\label{sec:estado}
+Revisión de trabajos previos relacionados. Se recomienda agruparlos por tema o
+enfoque, no uno por uno, y cerrar con una síntesis que muestre la brecha que
+tu trabajo llena.
+
+\begin{table}[H]
+\centering
+\caption{Matriz de antecedentes (ejemplo)}\label{tab:antecedentes}
+\rowcolors{2}{jaccesrow}{white}
+\begin{tabularx}{\textwidth}{@{}p{2.8cm}p{3cm}XX@{}}
+\rowcolor{jaccesred}
+\color{white}\textbf{Autor (año)} & \color{white}\textbf{Método} & \color{white}\textbf{Hallazgo principal} & \color{white}\textbf{Limitación} \\
+\textcite{sultan2020} & Grupos focales & Preocupaciones y expectativas sobre vehículos autónomos & Muestra pequeña \\
+\textcite{hansotia1991} & Estudio de cohortes & Mayor riesgo de accidentes en ciertos grupos & Datos de 1991 \\
+\end{tabularx}
+\end{table}
+
+\section{Marco normativo y legal}\label{sec:normativo}
+Normas, leyes, decretos o estándares aplicables (p. ej. WCAG 2.2
+\parencite{w3cwcag22}; normas técnicas NTC; leyes colombianas relacionadas, como
+la Ley Estatutaria 1618 de 2013 sobre derechos de las personas con
+discapacidad). \textbf{Verifica cada norma y su vigencia} antes de citarla.
+
+\section{Marco contextual}\label{sec:contextual}
+Describe la institución, comunidad, empresa o población donde se desarrolla el
+trabajo (opcional, según el programa).

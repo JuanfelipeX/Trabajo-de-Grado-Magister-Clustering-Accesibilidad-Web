@@ -1,0 +1,33 @@
+{
+  // ---- Comportamiento tipo Overleaf ----
+  // Guarda solo 1,5 s después de dejar de escribir...
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1500,
+  // ...y compila automáticamente cada vez que un archivo cambia
+  "latex-workshop.latex.autoBuild.run": "onFileChange",
+
+  // ---- Compilador: XeLaTeX + Biber (lo que necesita este proyecto) ----
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.build.forceRecipeUsage": true,
+  "latex-workshop.latex.recipes": [
+    { "name": "XeLaTeX + Biber (latexmk)", "tools": ["latexmk-xelatex"] }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-xelatex",
+      "command": "latexmk",
+      "args": ["-xelatex", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"],
+      "env": {}
+    }
+  ],
+
+  // ---- Vista previa del PDF dentro de VS Code, al lado del código ----
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.tab.editorGroup": "right",
+  // Ctrl + clic en el PDF salta a la línea del código
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "ctrl-click",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+
+  // Archivo principal del proyecto
+  "latex-workshop.latex.rootFile.doNotPrompt": true
+}
