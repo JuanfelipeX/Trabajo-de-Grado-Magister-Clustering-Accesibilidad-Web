@@ -1,7 +1,4 @@
 {
-  // ---- Git: el repositorio está en la carpeta de arriba (Pipe); ábrelo siempre ----
-  "git.openRepositoryInParentFolders": "always",
-
   // ---- Comportamiento tipo Overleaf ----
   // Guarda solo 1,5 s después de dejar de escribir...
   "files.autoSave": "afterDelay",
@@ -13,7 +10,7 @@
   "latex-workshop.latex.recipe.default": "first",
   "latex-workshop.latex.build.forceRecipeUsage": true,
   "latex-workshop.latex.recipes": [
-    { "name": "XeLaTeX (latexmk)", "tools": ["latexmk-xelatex"] }
+    { "name": "XeLaTeX (latexmk) + copiar PDF", "tools": ["latexmk-xelatex", "copiar-pdf"] }
   ],
   "latex-workshop.latex.tools": [
     {
@@ -21,9 +18,16 @@
       "command": "latexmk",
       "args": ["-xelatex", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "-outdir=%OUTDIR%", "%DOC%"],
       "env": {}
+    },
+    {
+      // Copia el PDF terminado junto al .tex, para que se suba a GitHub actualizado
+      "name": "copiar-pdf",
+      "command": "cmd",
+      "args": ["/c", "copy", "/Y", "%OUTDIR_W32%\\%DOCFILE%.pdf", "%DIR_W32%\\%DOCFILE%.pdf"],
+      "env": {}
     }
   ],
-  // El PDF y los archivos temporales van a la subcarpeta "compilado"
+  // Los archivos temporales de la compilación van a "Documento Final/compilado" (no se suben)
   "latex-workshop.latex.outDir": "%DIR%/compilado",
 
   // ---- Vista previa del PDF dentro de VS Code, al lado del código ----
@@ -35,7 +39,7 @@
 
   // Archivo principal: el documento JACCES en español
   "latex-workshop.latex.rootFile.doNotPrompt": true,
-  "latex-workshop.latex.search.rootFiles.include": ["Documento_Final.tex"],
-  // No compilar la plantilla antigua de la carpeta "Dcoumento Latex"
-  "latex-workshop.latex.search.rootFiles.exclude": ["Dcoumento Latex/**"]
+  "latex-workshop.latex.search.rootFiles.include": ["Documento Final/Documento_Final.tex"],
+  // No compilar la plantilla antigua de "Dcoumento Latex"
+  "latex-workshop.latex.search.rootFiles.exclude": ["Documento Final/Dcoumento Latex/**"]
 }
