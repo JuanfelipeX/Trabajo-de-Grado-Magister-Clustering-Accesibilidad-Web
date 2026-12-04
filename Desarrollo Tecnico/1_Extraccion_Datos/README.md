@@ -4,12 +4,25 @@
 
 | Archivo | Para qué sirve |
 |---|---|
-| `1_Extraccion_Datos.ipynb` | Notebook de la etapa |
+| `1_Extraccion_Datos.ipynb` | Notebook de la etapa (Colab o Jupyter) |
+| `ejecutar_extraccion.py` | El mismo código del notebook como script, para correrlo en el computador. Se genera desde el notebook: no editarlo a mano |
+| `iniciar_extraccion.bat` | Doble clic en Windows: instala las librerías y lanza la extracción |
+| `resultados/` | Salida de la etapa. Los reportes crudos (más de 1 GB) quedan solo en el computador; la muestra final, el catálogo, el flujo y los descartes se suben a GitHub |
 | `config/marco_muestral.json` | Diseño de la muestra: sectores, subsectores, sitios web obtenidos por subsector, fuentes y reglas |
 | `config/candidatos/*.csv` | Listas de candidatos por sector (se abren en Excel) |
 | `config/exclusiones_origen.csv` | Organizaciones excluidas por no ser de origen colombiano |
 | `config/sitios_web.json` | Muestra anterior de 250 sitios (referencia) |
 | `config/metadata_herramientas.json` | Descripción de las variables de cada herramienta |
+
+## Cómo ejecutarlo en el computador (Windows)
+
+Requisitos: Python 3, Node.js y Google Chrome instalados.
+
+1. Doble clic en `iniciar_extraccion.bat`.
+2. Dejar la ventana abierta y el computador sin suspender (la muestra completa tarda varias horas).
+3. Si se interrumpe, volver a hacer doble clic: el agente retoma donde quedó.
+
+El avance queda en `resultados/log_extraccion.txt` y los resultados en `resultados/muestra_1000/`.
 
 ---
 
@@ -82,7 +95,7 @@ Cada candidato pasa por cinco filtros, del más barato al más caro.
 
 ## 5. Salidas para el documento
 
-En Drive, `1. Obtencion/muestra_1000/Verificacion/`:
+En `resultados/muestra_1000/Verificacion/` (en Colab: Drive, `1. Obtencion/muestra_1000/Verificacion/`):
 - `flujo_seleccion.csv`: conteos para el diagrama de flujo (candidatos → exclusiones → descartes por etapa → muestra final).
 - `catalogo_muestra.md`: lista final por sector y subsector (para un anexo).
 - `descartes.csv`, `revisar_origen.csv`, `redistribucion_cupos.csv`, `muestra_final.json`.
