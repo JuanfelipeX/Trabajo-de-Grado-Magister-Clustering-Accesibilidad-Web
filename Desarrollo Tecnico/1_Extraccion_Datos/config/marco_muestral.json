@@ -1,0 +1,198 @@
+{
+  "descripcion": "Diseño de la muestra: 1000 sitios web colombianos, 5 sectores x 200, estratificada por subsector. Cada estrato se llena en orden aleatorio reproducible (semilla) a partir del marco muestral; si un candidato no supera el agente verificador se reemplaza por el siguiente del mismo estrato.",
+  "version_muestra": "muestra_1000",
+  "semilla": 2026,
+  "sitios_por_sector": 200,
+  "criterio_origen_colombiano": "Se incluyen únicamente entidades de origen colombiano: (a) entidades públicas del Estado colombiano; (b) instituciones de educación superior reconocidas en el SNIES; (c) organizaciones privadas fundadas en Colombia, aunque hoy tengan sede o accionistas en el exterior. Se excluyen filiales, sucursales u oficinas de organizaciones fundadas en otros países.",
+  "criterios_inclusion_tecnicos": [
+    "La URL es la página principal oficial de la entidad.",
+    "El sitio responde (HTTP < 400) y entrega HTML con contenido.",
+    "No redirige a un dominio ajeno a la entidad ni a una página de dominio en venta.",
+    "El sitio muestra al menos una señal de Colombia (dominio .co, mención de Colombia, NIT, indicativo +57).",
+    "Lighthouse, Pa11y e IBM Equal Access producen un reporte válido y no sospechoso."
+  ],
+  "fuentes_oficiales": {
+    "dafp_universo_entidades": {
+      "nombre": "Departamento Administrativo de la Función Pública - Universo de entidades",
+      "url": "https://www.datos.gov.co/d/h7zv-k39x",
+      "api_csv": "https://www.datos.gov.co/resource/h7zv-k39x.csv?$limit=50000",
+      "campo_url": "ccb_pagina_web"
+    },
+    "snies_ies": {
+      "nombre": "Ministerio de Educación Nacional - SNIES - MEN_INSTITUCIONES EDUCACIÓN SUPERIOR",
+      "url": "https://www.datos.gov.co/d/n5yy-8nav",
+      "api_csv": "https://www.datos.gov.co/resource/n5yy-8nav.csv?$limit=50000",
+      "campo_url": "p_gina_web"
+    },
+    "fedesoft_afiliados": {
+      "nombre": "Federación Colombiana de la Industria de Software (Fedesoft) - Directorio de afiliados",
+      "url": "https://fedesoft.org/afiliados/",
+      "nota": "Se descarga automáticamente. Entran los afiliados con dominio colombiano (.co) o los marcados incluir = si en config/candidatos/fedesoft_revisado.csv; el resto queda por verificar."
+    },
+    "latamfintech": {
+      "nombre": "LatamFintech Hub - Directorio de fintech de Colombia",
+      "url": "https://www.latamfintech.co/countries/colombia",
+      "nota": "Se usan las empresas con país de origen Colombia. El dominio se descubre automáticamente y se acepta solo si el nombre de la empresa aparece en el sitio."
+    }
+  },
+  "sectores": {
+    "Salud": {
+      "Hospitales públicos (ESE)": {
+        "sitios_web_obtenidos": 60,
+        "fuente": "Registro oficial: Función Pública (DAFP)",
+        "regla": "naturaleza_juridica in [EMPRESAS SOCIALES DEL ESTADO, INSTITUCIÓN PRESTADORA DE SERVICIOS DE SALUD]"
+      },
+      "Entidades públicas del sector salud": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Registro oficial: Función Pública (DAFP)",
+        "regla": "sector == SALUD Y PROTECCIÓN SOCIAL (excepto ESE)"
+      },
+      "EPS": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Clínicas y hospitales privados": {
+        "sitios_web_obtenidos": 40,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Medicina prepagada, cajas de compensación y salud complementaria": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Droguerías, farmacias y laboratorios farmacéuticos": {
+        "sitios_web_obtenidos": 15,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Odontología, diagnóstico, salud visual y mental": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      }
+    },
+    "Educacion": {
+      "Universidades públicas": {
+        "sitios_web_obtenidos": 30,
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
+        "regla": "Universidad + Oficial + Principal"
+      },
+      "Universidades privadas": {
+        "sitios_web_obtenidos": 50,
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
+        "regla": "Universidad + Privado + Principal"
+      },
+      "Instituciones universitarias y escuelas tecnológicas": {
+        "sitios_web_obtenidos": 50,
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
+        "regla": "Institución Universitaria/Escuela Tecnológica + Principal"
+      },
+      "Instituciones tecnológicas y técnicas profesionales": {
+        "sitios_web_obtenidos": 35,
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
+        "regla": "Institución Tecnológica o Técnica Profesional + Principal"
+      },
+      "Entidades públicas del sector educación": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Registro oficial: Función Pública (DAFP)",
+        "regla": "sector == EDUCACIÓN (sin IES ya incluidas por SNIES)"
+      },
+      "Colegios, idiomas y plataformas de educación virtual": {
+        "sitios_web_obtenidos": 15,
+        "fuente": "Lista elaborada para este trabajo"
+      }
+    },
+    "Financiero": {
+      "Bancos": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Compañías de financiamiento y corporaciones financieras": {
+        "sitios_web_obtenidos": 7,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Aseguradoras": {
+        "sitios_web_obtenidos": 13,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Fiduciarias, valores, pensiones e infraestructura del mercado": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Cooperativas y microfinanzas": {
+        "sitios_web_obtenidos": 32,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Fintech, pagos y SEDPE": {
+        "sitios_web_obtenidos": 40,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Entidades públicas del sector financiero": {
+        "sitios_web_obtenidos": 63,
+        "fuente": "Registro oficial: Función Pública (DAFP)",
+        "regla": "sector == HACIENDA Y CRÉDITO PÚBLICO, o banca pública, fondos de garantías e institutos de fomento (INFI)"
+      }
+    },
+    "Tecnologia": {
+      "Entidades públicas TIC, ciencia y medios públicos": {
+        "sitios_web_obtenidos": 35,
+        "fuente": "Registro oficial: Función Pública (DAFP)",
+        "regla": "sector TIC o Ciencia Tecnología e Innovación; institutos científicos; canales y empresas públicas de telecomunicaciones"
+      },
+      "Operadores de telecomunicaciones e internet": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Software y servicios de TI": {
+        "sitios_web_obtenidos": 70,
+        "fuente": "Lista elaborada para este trabajo + directorio de afiliados de Fedesoft"
+      },
+      "Ciberseguridad, certificación digital e infraestructura": {
+        "sitios_web_obtenidos": 10,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Ecosistema, gremios y hardware": {
+        "sitios_web_obtenidos": 13,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Medios de comunicación digitales": {
+        "sitios_web_obtenidos": 52,
+        "fuente": "Lista elaborada para este trabajo"
+      }
+    },
+    "E-commerce": {
+      "Retail, supermercados y tecnología": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Moda, calzado y accesorios": {
+        "sitios_web_obtenidos": 50,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Hogar, muebles y ferretería": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Belleza, cuidado personal y mascotas": {
+        "sitios_web_obtenidos": 20,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Alimentos, bebidas y restaurantes": {
+        "sitios_web_obtenidos": 30,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Deportes, juguetes, libros y entretenimiento": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Lista elaborada para este trabajo"
+      },
+      "Marketplaces, delivery, viajes y servicios en línea": {
+        "sitios_web_obtenidos": 25,
+        "fuente": "Lista elaborada para este trabajo"
+      }
+    }
+  },
+  "redistribuir_deficit": "Si un subsector se queda sin candidatos antes de completar sus sitios web obtenidos, los sitios que faltan pasan a otros subsectores del mismo sector. El total por sector no cambia: los 5 sectores deben quedar con 200 sitios.",
+  "nota_sector_tecnologia": "El sector Tecnología se entiende como sector TIC en el sentido de la Ley 1341 de 2009: telecomunicaciones, software y servicios de TI, y medios de comunicación.",
+  "herramientas": {
+    "lighthouse": "Google Lighthouse (motor axe-core)",
+    "pa11y": "Pa11y (motor HTML_CodeSniffer, estándar WCAG2AA)",
+    "ibm": "IBM Equal Access Accessibility Checker (motor propio de IBM, política WCAG 2.2)"
+  }
+}
