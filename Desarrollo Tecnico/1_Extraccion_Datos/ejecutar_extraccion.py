@@ -258,7 +258,9 @@ def reemplazo(sector, sub):
     return fila
 
 LISTADOS = {s: leer_listado(s) for s in ARCHIVO_SECTOR}
-descartados = pd.read_csv(RUTA_DESCARTES, dtype=str).fillna("") if os.path.exists(RUTA_DESCARTES) else pd.DataFrame(columns=["url"])
+COLUMNAS_DESCARTES = ["fecha", "sector", "subsector", "nombre", "url", "fuente", "paso", "motivo", "reemplazado_por"]
+descartados = (pd.read_csv(RUTA_DESCARTES, dtype=str).fillna("") if os.path.exists(RUTA_DESCARTES)
+               else pd.DataFrame(columns=COLUMNAS_DESCARTES))
 for df in list(LISTADOS.values()) + [descartados]:
     DOMINIOS_VISTOS.update(host_sin_www(u) for u in df["url"])      # nunca se vuelve a agregar un sitio ya usado
 
@@ -637,7 +639,7 @@ def siguiente(en_curso):
     return min(opciones)[1:] if opciones else None
 
 # Si en una ejecución anterior internet no dio reemplazo para algún sitio, se vuelve a intentar
-pendientes_de_reemplazo = descartados[descartados.get("reemplazado_por", pd.Series(dtype=str)) == ""] if len(descartados) else descartados
+pendientes_de_reemplazo = descartados[descartados["reemplazado_por"] == ""]
 for s in LISTADOS:
     faltan = SITIOS_POR_SECTOR - len(LISTADOS[s])
     for sub in pendientes_de_reemplazo[pendientes_de_reemplazo["sector"] == s]["subsector"].tail(max(faltan, 0)):
