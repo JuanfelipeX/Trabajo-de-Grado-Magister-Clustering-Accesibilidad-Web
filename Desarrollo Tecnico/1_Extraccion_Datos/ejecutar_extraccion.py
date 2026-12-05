@@ -145,11 +145,11 @@ def descargar(clave):
     return pd.read_csv(ruta, dtype=str).fillna("")
 
 candidatos = []
-def agregar(nombre, url, sector, subsector, fuente, confianza, nota="", reserva=False):
+def agregar(nombre, url, sector, subsector, fuente, confianza, nota=""):
     url = normalizar_url(url)
     if url and (sector, subsector) in SITIOS_WEB_OBTENIDOS:
         candidatos.append(dict(nombre=str(nombre).strip(), url=url, sector=sector, subsector=subsector, fuente=fuente,
-                               origen_confianza=confianza, nota=nota, reserva=reserva))
+                               origen_confianza=confianza, nota=nota, busqueda_web=False))
 
 # 1) SNIES va primero: para una universidad pública prevalece sobre el DAFP
 def subsector_snies(f):
@@ -209,82 +209,6 @@ print(f"✅ Fuentes principales: {len(candidatos)} candidatos (SNIES {len(snies)
 # CELDA 5
 # ======================================================================
 # ============================================================
-# FUENTES DE RESERVA (se usan solo cuando un subsector agota sus candidatos principales)
-# ============================================================
-n0 = len(candidatos)
-
-# Superintendencia Financiera: tipo de entidad → subsector. Se dejan fuera las oficinas de representación,
-# sucursales y entidades del exterior (tipos 20, 27, 111, 507, 508, 510) y los holdings (142).
-FIN = "Fiduciarias, valores, pensiones e infraestructura del mercado"
-SFC_SUBSECTOR = {
-    "1": "Bancos", "2": "Compañías de financiamiento y corporaciones financieras",
-    "4": "Compañías de financiamiento y corporaciones financieras", "32": "Cooperativas y microfinanzas",
-    "10": "Aseguradoras", "11": "Aseguradoras", "13": "Aseguradoras", "14": "Aseguradoras", "15": "Aseguradoras",
-    "118": "Fintech, pagos y SEDPE", "128": "Fintech, pagos y SEDPE", "129": "Fintech, pagos y SEDPE",
-    "22": "Entidades públicas del sector financiero", "108": "Entidades públicas del sector financiero",
-    "262": "Entidades públicas del sector financiero",
-    **{t: FIN for t in ["5", "6", "23", "25", "81", "82", "83", "84", "85", "93", "400", "401", "501", "502", "504", "509", "600"]},
-}
-try:
-    for _, f in descargar("superfinanciera").iterrows():
-        sub = SFC_SUBSECTOR.get(f["tipo_entidad"])
-        if sub:
-            agregar(f["razon_social"].title(), f["uripaginaweb"], "Financiero", sub,
-                    "Registro oficial: Superintendencia Financiera (entidades vigiladas)", "alta",
-                    f"tipo de entidad SFC {f['tipo_entidad']}", reserva=True)
-except Exception as e:
-    print(f"⚠️ Superfinanciera no disponible: {e}")
-
-# Supersolidaria: cooperativas de ahorro y crédito. La fuente no trae página web, pero sí el correo
-# institucional: se usa su dominio (contacto@coopx.com.co → www.coopx.com.co). Correos gratuitos no sirven.
-CORREO_GRATUITO = ("gmail.", "hotmail.", "yahoo.", "outlook.", "live.", "msn.", "icloud.", "une.net.co", "etb.net.co")
-try:
-    soli = descargar("supersolidaria").sort_values("fechaultirepo", ascending=False).drop_duplicates("nit")
-    for _, f in soli.iterrows():
-        dominio = f["correo"].split("@")[-1].strip().lower()
-        if "@" in f["correo"] and not any(g in dominio for g in CORREO_GRATUITO):
-            agregar(f["nombreentidad"].title(), "www." + dominio, "Financiero", "Cooperativas y microfinanzas",
-                    "Registro oficial: Supersolidaria (cooperativas de ahorro y crédito)", "alta",
-                    f"{f['nombretipo']} - web tomada del correo {f['correo']}", reserva=True)
-except Exception as e:
-    print(f"⚠️ Supersolidaria no disponible: {e}")
-
-# SECOP II: proveedores colombianos activos, según su categoría principal (código UNSPSC).
-# Tecnología: software, servicios de TI, telecomunicaciones y equipos. E-commerce: empresas de bienes de consumo
-# (solo entran si su página tiene tienda en línea; se comprueba en el prechequeo).
-UNSPSC_SUBSECTOR = {
-    "V1.4323": ("Tecnologia", "Software y servicios de TI"), "V1.8111": ("Tecnologia", "Software y servicios de TI"),
-    "V1.8311": ("Tecnologia", "Operadores de telecomunicaciones e internet"),
-    "V1.4321": ("Tecnologia", "Ecosistema, gremios y hardware"), "V1.4322": ("Tecnologia", "Ecosistema, gremios y hardware"),
-    "V1.5313": ("E-commerce", "Belleza, cuidado personal y mascotas"),
-    "V1.53": ("E-commerce", "Moda, calzado y accesorios"),
-    "V1.52": ("E-commerce", "Hogar, muebles y ferretería"), "V1.56": ("E-commerce", "Hogar, muebles y ferretería"),
-    "V1.50": ("E-commerce", "Alimentos, bebidas y restaurantes"),
-    "V1.49": ("E-commerce", "Deportes, juguetes, libros y entretenimiento"),
-    "V1.60": ("E-commerce", "Deportes, juguetes, libros y entretenimiento"),
-}
-def asignar_unspsc(codigo):
-    for largo in (7, 5):                                    # primero la clase (V1.4323), luego el segmento (V1.53)
-        if codigo[:largo] in UNSPSC_SUBSECTOR:
-            return UNSPSC_SUBSECTOR[codigo[:largo]]
-    return None, None
-
-for clave in ["secop_tic", "secop_comercio"]:
-    try:
-        for _, f in descargar(clave).iterrows():
-            sector, sub = asignar_unspsc(f["codigo_categoria_principal"])
-            if sector and not re.search("extranjer|persona natural", f["tipo_empresa"], re.I):   # solo empresas colombianas
-                agregar(f["nombre"].title(), f["sitio_web"], sector, sub,
-                        "Registro oficial: SECOP II (proveedores registrados)", "media",
-                        f"{f['descripcion_categoria_principal']} - {f['tipo_empresa']}", reserva=True)
-    except Exception as e:
-        print(f"⚠️ SECOP II ({clave}) no disponible: {e}")
-print(f"✅ Fuentes de reserva: {len(candidatos) - n0} candidatos")
-
-# ======================================================================
-# CELDA 6
-# ======================================================================
-# ============================================================
 # DEPURACIÓN DEL MARCO Y ORDEN ALEATORIO
 # ============================================================
 marco = pd.DataFrame(candidatos)
@@ -297,7 +221,7 @@ fuera = marco["url"].map(dominio_base).isin(excluidos)
 flujo["Excluidos por origen extranjero"] = int(fuera.sum())
 marco = marco[~fuera]
 
-# Un mismo dominio en varias fuentes cuenta una sola vez (se queda la primera: SNIES > DAFP > listas > reservas)
+# Un mismo dominio en varias fuentes cuenta una sola vez (se queda la primera: SNIES > DAFP > listas)
 marco["dominio"] = marco["url"].map(host_sin_www)
 dup = marco.duplicated("dominio")
 flujo["Duplicados por dominio"] = int(dup.sum())
@@ -307,10 +231,10 @@ flujo["Marco muestral elegible"] = len(marco)
 marco["id"] = marco["url"].map(crear_id)
 marco["id"] = marco["id"] + marco.groupby("id").cumcount().map(lambda n: f"_{n}" if n else "")
 
-# Orden reproducible: al azar con la semilla, primero las fuentes principales y al final las de reserva
+# Orden reproducible: al azar con la semilla
 marco = marco.sort_values("id").reset_index(drop=True)
 marco["orden"] = np.random.RandomState(SEMILLA).permutation(len(marco))
-marco = marco.sort_values(["reserva", "orden"]).reset_index(drop=True)
+marco = marco.sort_values("orden").reset_index(drop=True)
 marco.to_csv(os.path.join(RESULTADOS, "marco_muestral.csv"), index=False, encoding="utf-8-sig")
 
 ESTRATOS = OrderedDict()
@@ -319,17 +243,15 @@ for (sector, sub), n in SITIOS_WEB_OBTENIDOS.items():
     ESTRATOS[(sector, sub)] = {"sitios_web_obtenidos": n, "candidatos": grupo.to_dict("records")}
 CANDIDATO_POR_ID = {c["id"]: c for e in ESTRATOS.values() for c in e["candidatos"]}
 
-tabla = marco.groupby(["sector", "subsector", "reserva"]).size().unstack(fill_value=0)
-tabla = (tabla.rename(columns={False: "principales", True: "reserva"}).rename_axis(columns=None)
-         .reindex(index=pd.MultiIndex.from_tuples(SITIOS_WEB_OBTENIDOS, names=["sector", "subsector"]),
-                  columns=["principales", "reserva"], fill_value=0))
-tabla.insert(0, "sitios_web_obtenidos", list(SITIOS_WEB_OBTENIDOS.values()))
-display(tabla.fillna(0).astype(int))
+tabla = pd.DataFrame({"sitios_web_obtenidos": pd.Series(SITIOS_WEB_OBTENIDOS),
+                      "candidatos": marco.groupby(["sector", "subsector"]).size()}).fillna(0).astype(int)
+tabla["faltarán (se buscan en internet)"] = (tabla["sitios_web_obtenidos"] - tabla["candidatos"]).clip(lower=0)
+display(tabla.loc[list(SITIOS_WEB_OBTENIDOS)])
 for paso, n in flujo.items():
     print(f"{paso:<45} {n:>6}")
 
 # ======================================================================
-# CELDA 7
+# CELDA 6
 # ======================================================================
 # ============================================================
 # INSTALACIÓN Y VERSIONES DE LAS HERRAMIENTAS
@@ -382,7 +304,7 @@ VERSIONES = {"node": sh(f'"{NODE}" --version').stdout.strip(),
 print("✅ Herramientas:", VERSIONES)
 
 # ======================================================================
-# CELDA 8
+# CELDA 7
 # ======================================================================
 # ============================================================
 # PASO 1: PRECHEQUEO (HTTP, idioma y señales de Colombia)
@@ -466,14 +388,14 @@ def prechequeo(c):
             return fallo(f"la página no está en español (lang={lang})")
         if not c["fuente"].startswith(REGISTROS_PUBLICOS) and not senales_colombia(html, final):
             return fallo("sin señales de Colombia en el sitio")
-        if c["reserva"] and c["sector"] == "E-commerce" and not re.search(TIENDA_EN_LINEA, html, re.I):
+        if c["busqueda_web"] and c["sector"] == "E-commerce" and not re.search(TIENDA_EN_LINEA, html, re.I):
             return fallo("no tiene tienda en línea")
     # Se audita la página a la que de verdad llega el visitante (si hay redirección, la final)
     return {"ok": True, "url_auditada": final.split("#")[0] if r.status_code < 400 else c["url"],
             "senales_colombia": senales_colombia(html, final)}
 
 # ======================================================================
-# CELDA 9
+# CELDA 8
 # ======================================================================
 # ============================================================
 # VALIDACIÓN DE REPORTES Y PASO 5: CONSISTENCIA
@@ -545,7 +467,7 @@ def consistencia(r):
     return "; ".join(problemas)
 
 # ======================================================================
-# CELDA 10
+# CELDA 9
 # ======================================================================
 # ============================================================
 # PASOS 2-4: PA11Y, LIGHTHOUSE E IBM EQUAL ACCESS
@@ -634,6 +556,108 @@ def auditar(h, c, salida, intento=1):
     else:
         correr([NODE, SCRIPT_IBM, url, "{salida}", CHROME_PATH, str(IBM_ESPERA_MS * intento)],
                salida, TIMEOUT_IBM, cwd=DIR_IBM)
+
+# ======================================================================
+# CELDA 10
+# ======================================================================
+# ============================================================
+# BÚSQUEDA EN INTERNET (cuando a un subsector se le acaban los candidatos)
+# ============================================================
+import base64, html as html_lib
+from urllib.parse import unquote, parse_qs
+
+RUTA_BUSQUEDA = os.path.join(FUENTES, "busqueda_web.csv")
+NO_SON_SITIOS_PROPIOS = ("wikipedia.org", "facebook.com", "instagram.com", "linkedin.com", "youtube.com", "twitter.com",
+                         "x.com", "tiktok.com", "google.", "bing.com", "duckduckgo.com", "datos.gov.co",
+                         "computrabajo", "elempleo.com", "paginasamarillas", "einforma", "empresite", "informacolombia",
+                         "dnb.com", "tripadvisor", "eltiempo.com", "semana.com", "portafolio.co", "larepublica.co",
+                         "elespectador.com", "infobae.com", "valoraanalitik", "forbes", "bloomberg",
+                         "mercadolibre.com", "amazon.", "glassdoor", "indeed", "crunchbase")
+ES_ARTICULO = re.compile(r"\b(mejores|top \d+|lista|listado|ranking|cuáles son|cuales son|directorio|noticias?|blog)\b", re.I)
+
+def consultas_para(sector, sub):
+    # Frases de búsqueda: las de marco_muestral.json ("busqueda") o, si no hay, a partir del nombre del subsector.
+    propias = MARCO["sectores"][sector][sub].get("busqueda")
+    if propias:
+        return propias
+    terminos = [t.strip() for t in re.split(r",| y | e ", re.sub(r"\(.*?\)", "", sub)) if len(t.strip()) > 3]
+    return [f"{t} Colombia sitio oficial" for t in terminos] + [f"{t} colombianas" for t in terminos]
+
+def buscar(consulta):
+    # DuckDuckGo (versión HTML); si no responde o no da resultados, Bing. Devuelve [(url, título)].
+    res = []
+    try:
+        r = SESION.get("https://html.duckduckgo.com/html/", params={"q": consulta, "kl": "co-es"}, timeout=30)
+        for href, titulo in re.findall(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S):
+            href = html_lib.unescape(href)
+            if "uddg=" in href:
+                href = unquote(parse_qs(urlparse(href).query)["uddg"][0])
+            res.append((href, titulo))
+    except Exception:
+        pass
+    if not res:
+        try:
+            r = SESION.get("https://www.bing.com/search", params={"q": consulta, "cc": "CO", "setlang": "es"}, timeout=30)
+            for href, titulo in re.findall(r'<h2[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S):
+                href = html_lib.unescape(href)
+                u = parse_qs(urlparse(href).query).get("u", [""])[0]
+                if "bing.com/ck/a" in href and u.startswith("a1"):
+                    href = base64.urlsafe_b64decode(u[2:] + "=" * (-len(u[2:]) % 4)).decode("utf-8", "ignore")
+                res.append((href, titulo))
+        except Exception:
+            pass
+    return [(u, re.sub(r"<[^>]+>|\s+", " ", html_lib.unescape(t)).strip()) for u, t in res if u.startswith("http")]
+
+DOMINIOS_VISTOS = set(marco["dominio"]) | excluidos
+BUSQUEDA_AGOTADA = set()
+
+def incorporar(c):
+    # Agrega un sitio encontrado en internet al final de su subsector.
+    ESTRATOS[(c["sector"], c["subsector"])]["candidatos"].append(c)
+    CANDIDATO_POR_ID[c["id"]] = c
+    DOMINIOS_VISTOS.add(c["dominio"])
+
+if os.path.exists(RUTA_BUSQUEDA):                       # lo encontrado en ejecuciones anteriores
+    for c in pd.read_csv(RUTA_BUSQUEDA, dtype=str).fillna("").to_dict("records"):
+        if c["id"] not in CANDIDATO_POR_ID and (c["sector"], c["subsector"]) in ESTRATOS:
+            c["busqueda_web"] = True
+            incorporar(c)
+
+def buscar_en_internet(clave, cuantos):
+    # Busca sitios nuevos para un subsector y los agrega como candidatos. Devuelve cuántos encontró.
+    sector, sub = clave
+    publico = "públic" in sub.lower()
+    nuevos = []
+    for consulta in consultas_para(sector, sub):
+        for url, titulo in buscar(consulta):
+            p = urlparse(url)
+            home = normalizar_url(f"https://{p.hostname}") if p.hostname else None
+            if not home or p.path.strip("/").count("/") >= 1 or ES_ARTICULO.search(titulo):
+                continue                                    # solo páginas de inicio, no artículos ni listas
+            dominio = host_sin_www(home)
+            if (dominio in DOMINIOS_VISTOS or dominio_base(home) in excluidos
+                    or any(x in url for x in NO_SON_SITIOS_PROPIOS)
+                    or dominio.split(".")[-1] in CCTLD_EXTRANJEROS
+                    or (not publico and re.search(r"\.(gov|mil)\.co$", dominio))):
+                continue
+            c = dict(nombre=re.split(r" [|\-–:] ", titulo)[0][:80] or dominio, url=home, sector=sector, subsector=sub,
+                     fuente=f'Búsqueda web: "{consulta}"', origen_confianza="media",
+                     nota=f"encontrado el {time.strftime('%Y-%m-%d')} en {url}", busqueda_web=True,
+                     dominio=dominio, id=crear_id(home))
+            if c["id"] in CANDIDATO_POR_ID:
+                continue
+            incorporar(c)
+            nuevos.append(c)
+            if len(nuevos) >= cuantos:
+                break
+        if len(nuevos) >= cuantos:
+            break
+        time.sleep(3)                                       # pausa entre búsquedas para no saturar el buscador
+    if nuevos:
+        pd.DataFrame(nuevos).to_csv(RUTA_BUSQUEDA, mode="a", header=not os.path.exists(RUTA_BUSQUEDA),
+                                    index=False, encoding="utf-8-sig")
+    print(f"🔎 {sub} ({sector}): {len(nuevos)} sitios nuevos encontrados en internet")
+    return len(nuevos)
 
 # ======================================================================
 # CELDA 11
@@ -737,12 +761,24 @@ def siguiente_candidato(en_curso):
                 and not sector_lleno(k[0], en_curso)]
     return disponibles_en(max(opciones)[1])[0] if opciones else None
 
+def buscar_faltantes(en_curso):
+    """Busca en internet para los subsectores a los que les faltan sitios y ya no tienen candidatos."""
+    encontrados = 0
+    for clave in ESTRATOS:
+        if (faltan_en(clave, en_curso) > 0 and not disponibles_en(clave) and clave not in BUSQUEDA_AGOTADA
+                and not sector_lleno(clave[0], en_curso)):
+            n = buscar_en_internet(clave, max(10, 3 * faltan_en(clave, en_curso)))
+            if n == 0:
+                BUSQUEDA_AGOTADA.add(clave)
+            encontrados += n
+    return encontrados > 0
+
 REDISTRIBUCIONES = []
 def redistribuir(en_curso):
-    """Un subsector sin candidatos cede los cupos que le faltan al subsector del mismo sector con más candidatos de sobra."""
+    """Si ni internet da más sitios para un subsector, cede sus cupos al subsector del mismo sector con más candidatos de sobra."""
     movido = False
     for clave, est in ESTRATOS.items():
-        while faltan_en(clave, en_curso) > 0 and not disponibles_en(clave):
+        while faltan_en(clave, en_curso) > 0 and not disponibles_en(clave) and clave in BUSQUEDA_AGOTADA:
             sobrantes = {k: len(disponibles_en(k)) - max(0, faltan_en(k, en_curso)) for k in ESTRATOS
                          if k[0] == clave[0] and k != clave}
             sobrantes = {k: v for k, v in sobrantes.items() if v > 0}
@@ -768,7 +804,9 @@ with ThreadPoolExecutor(max_workers=SITIOS_EN_PARALELO) as ex:
     while True:
         while len(en_curso) < SITIOS_EN_PARALELO:
             c = siguiente_candidato(en_curso)
-            if c is None and redistribuir(en_curso):
+            if c is None and buscar_faltantes(en_curso):           # 1.º buscar más sitios en internet
+                c = siguiente_candidato(en_curso)
+            if c is None and redistribuir(en_curso):               # 2.º mover cupos dentro del sector
                 c = siguiente_candidato(en_curso)
             if c is None:
                 break
@@ -809,7 +847,7 @@ for e in ESTADO.values():
     c = CANDIDATO_POR_ID.get(e["id"], {})
     filas.append({"id": e["id"], "nombre": c.get("nombre"), "sector": e["sector"], "subsector": e["subsector"],
                   "url": c.get("url"), "url_auditada": e.get("url_auditada"), "fuente": c.get("fuente"),
-                  "reserva": c.get("reserva"), "origen_confianza": c.get("origen_confianza"), "nota": c.get("nota"),
+                  "busqueda_web": c.get("busqueda_web"), "origen_confianza": c.get("origen_confianza"), "nota": c.get("nota"),
                   "decision": e.get("decision"), "paso": e.get("paso"), "motivo": e.get("motivo"), "fecha": e.get("fecha"),
                   "pa11y_issues": (e.get("pa11y") or {}).get("total_issues"),
                   "lighthouse_accesibilidad": (e.get("lighthouse") or {}).get("accesibilidad"),
@@ -825,7 +863,7 @@ for paso in ["prechequeo"] + HERRAMIENTAS + ["consistencia", "error"]:
     flujo[f"Descartados en {paso}"] = int((descartes["paso"] == paso).sum())
 flujo["Con falla temporal sin reintentar (su subsector ya se llenó)"] = int(tabla_estado["decision"].isin(["reintentar", "en_curso"]).sum())
 flujo["Muestra final"] = len(muestra)
-flujo["Muestra final: sitios de fuentes de reserva"] = int(muestra["reserva"].fillna(False).astype(bool).sum())
+flujo["Muestra final: sitios encontrados en internet"] = int(muestra["busqueda_web"].astype(str).isin(["True", "1"]).sum())
 por_sector = muestra.groupby("sector").size().reindex(META_SECTOR.index, fill_value=0)
 for s in META_SECTOR.index:
     flujo[f"Sector {s}: aceptados / meta"] = f"{por_sector[s]} / {META_SECTOR[s]}"
@@ -841,7 +879,7 @@ MUESTRA_COMPLETA = bool((por_sector >= META_SECTOR).all())
 if MUESTRA_COMPLETA:
     print(f"\n✅ Muestra completa: {META_SECTOR.iloc[0]} sitios en cada sector")
 else:
-    print("\n❌ Muestra incompleta: se agotaron los candidatos (principales y de reserva) en:")
+    print("\n❌ Muestra incompleta: se agotaron los candidatos y la búsqueda en internet en:")
     for s in META_SECTOR.index[por_sector < META_SECTOR]:
         print(f"   {s}: faltan {META_SECTOR[s] - por_sector[s]} → agrega filas en config/candidatos/ y vuelve a ejecutar")
 if len(muestra):

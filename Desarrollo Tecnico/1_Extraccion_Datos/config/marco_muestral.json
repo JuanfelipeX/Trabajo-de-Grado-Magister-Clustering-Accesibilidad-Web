@@ -1,5 +1,5 @@
 {
-  "descripcion": "Diseño de la muestra: 1000 sitios web colombianos, 5 sectores x 200, estratificada por subsector. Cada subsector se llena en orden aleatorio reproducible (semilla). Un sitio que no supera el agente verificador se reemplaza por el siguiente candidato de su subsector; si se acaban los candidatos principales se usan las fuentes de reserva. El sector Tecnología se entiende como sector TIC (Ley 1341 de 2009): telecomunicaciones, software y servicios de TI, y medios.",
+  "descripcion": "Diseño de la muestra: 1000 sitios web colombianos, 5 sectores x 200, estratificada por subsector. Cada subsector se llena en orden aleatorio reproducible (semilla). Un sitio que no supera el agente verificador se reemplaza por el siguiente candidato de su subsector; si se acaban los candidatos de un subsector, el agente busca más sitios en internet. El sector Tecnología se entiende como sector TIC (Ley 1341 de 2009): telecomunicaciones, software y servicios de TI, y medios.",
   "semilla": 2026,
   "sitios_por_sector": 200,
   "criterio_origen_colombiano": "Se incluyen únicamente entidades de origen colombiano: (a) entidades públicas del Estado colombiano; (b) instituciones de educación superior reconocidas en el SNIES; (c) organizaciones privadas fundadas en Colombia, aunque hoy tengan sede o accionistas en el exterior. Se excluyen filiales, sucursales u oficinas de organizaciones fundadas en otros países.",
@@ -19,48 +19,6 @@
       "url": "https://www.datos.gov.co/d/h7zv-k39x",
       "api": "https://www.datos.gov.co/resource/h7zv-k39x.csv",
       "consulta": {
-        "$limit": "50000"
-      }
-    },
-    "superfinanciera": {
-      "uso": "reserva",
-      "nombre": "Superintendencia Financiera - Entidades vigiladas",
-      "url": "https://www.datos.gov.co/d/sr9n-792w",
-      "api": "https://www.datos.gov.co/resource/sr9n-792w.csv",
-      "consulta": {
-        "$limit": "5000"
-      }
-    },
-    "supersolidaria": {
-      "uso": "reserva",
-      "nombre": "Superintendencia de la Economía Solidaria - Entidades del sector solidario (ahorro y crédito)",
-      "url": "https://www.datos.gov.co/d/kg2d-yfyg",
-      "api": "https://www.datos.gov.co/resource/kg2d-yfyg.csv",
-      "consulta": {
-        "$select": "nit,nombreentidad,nombretipo,correo,fechaultirepo",
-        "$where": "nombretipo in('Especializada de ahorro y credito','Multiactiva con ahorro y credito','Integral con ahorro y credito') AND a_o >= '2024'",
-        "$limit": "200000"
-      }
-    },
-    "secop_tic": {
-      "uso": "reserva",
-      "nombre": "Colombia Compra Eficiente - SECOP II - Proveedores registrados (categorías TIC)",
-      "url": "https://www.datos.gov.co/d/qmzu-gj57",
-      "api": "https://www.datos.gov.co/resource/qmzu-gj57.csv",
-      "consulta": {
-        "$select": "nombre,nit,sitio_web,codigo_categoria_principal,descripcion_categoria_principal,tipo_empresa",
-        "$where": "pais='CO' AND esta_activa='Si' AND es_entidad='No' AND sitio_web!='No Provisto' AND (codigo_categoria_principal like 'V1.4323%' OR codigo_categoria_principal like 'V1.8111%' OR codigo_categoria_principal like 'V1.8311%' OR codigo_categoria_principal like 'V1.4321%' OR codigo_categoria_principal like 'V1.4322%')",
-        "$limit": "50000"
-      }
-    },
-    "secop_comercio": {
-      "uso": "reserva",
-      "nombre": "Colombia Compra Eficiente - SECOP II - Proveedores registrados (bienes de consumo)",
-      "url": "https://www.datos.gov.co/d/qmzu-gj57",
-      "api": "https://www.datos.gov.co/resource/qmzu-gj57.csv",
-      "consulta": {
-        "$select": "nombre,nit,sitio_web,codigo_categoria_principal,descripcion_categoria_principal,tipo_empresa",
-        "$where": "pais='CO' AND esta_activa='Si' AND es_entidad='No' AND sitio_web!='No Provisto' AND (codigo_categoria_principal like 'V1.53%' OR codigo_categoria_principal like 'V1.52%' OR codigo_categoria_principal like 'V1.56%' OR codigo_categoria_principal like 'V1.50%' OR codigo_categoria_principal like 'V1.49%' OR codigo_categoria_principal like 'V1.60%')",
         "$limit": "50000"
       }
     }

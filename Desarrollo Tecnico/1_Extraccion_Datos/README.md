@@ -30,21 +30,14 @@ El avance se ve en la ventana y en `resultados/log_extraccion.txt`.
 
 ## Fuentes
 
-**Principales** (se usan primero):
-
 | Fuente | Sectores |
 |---|---|
 | Listas elaboradas para este trabajo (`config/candidatos/`), cada fila dice de qué registro o gremio sale (Supersalud, SFC, MinTIC, Fedesoft, etc.) | Todos |
 | Función Pública (DAFP) – Universo de entidades (datos.gov.co `h7zv-k39x`) | Entidades públicas de los cuatro primeros sectores |
 | Ministerio de Educación – SNIES (datos.gov.co `n5yy-8nav`) | Educación superior |
+| **Búsqueda en internet** (DuckDuckGo o Bing), solo cuando a un subsector se le acaban los candidatos | Todos |
 
-**De reserva** (solo se usan si un subsector se queda sin candidatos principales):
-
-| Fuente | Sectores |
-|---|---|
-| Superintendencia Financiera – Entidades vigiladas (datos.gov.co `sr9n-792w`) | Financiero |
-| Supersolidaria – Cooperativas de ahorro y crédito (datos.gov.co `kg2d-yfyg`); la web sale del dominio del correo institucional | Financiero |
-| SECOP II – Proveedores registrados (datos.gov.co `qmzu-gj57`): empresas colombianas con categoría TIC, o de bienes de consumo con tienda en línea | Tecnología y E-commerce |
+Lo encontrado en internet queda en `resultados/fuentes/busqueda_web.csv` con la frase buscada y la fecha, y en `muestra_final.csv` la columna `busqueda_web` lo marca, para poder revisarlo a mano.
 
 ## Agente verificador (sitio por sitio)
 
@@ -55,7 +48,7 @@ Cada sitio pasa **seguido** por cinco pasos, por ejemplo la DIAN: prechequeo →
 5. **Consistencia:** las tres herramientas auditaron la misma página (mismo dominio final, títulos parecidos y tamaño de página similar).
 
 - **Fallas temporales** (timeout, error 5xx): el sitio se reintenta al final, hasta 2 veces.
-- **Completar los 200 por sector:** si un subsector agota sus candidatos (principales y de reserva), sus cupos pasan a otro subsector del mismo sector. Cada cupo movido queda en `resumen_seleccion.csv`.
+- **Completar los 200 por sector:** si un subsector se queda sin candidatos, el agente busca más sitios en internet con frases como *"Bancos Colombia sitio oficial"* (o las que se pongan en `marco_muestral.json` → `"busqueda"` de cada subsector). Solo toma páginas de inicio que no estén ya en el marco (no artículos, listas, noticias, directorios ni redes sociales) y las prueba con los mismos cinco pasos; en E-commerce, además, la página debe tener tienda en línea. Si internet tampoco da más, los cupos pasan a otro subsector del mismo sector. Cada cupo movido queda en `resumen_seleccion.csv`.
 - **Ventana de tiempo:** todas las auditorías caen dentro de 30 días; un reporte más viejo se vuelve a hacer.
 
 ## Prueba de estabilidad
@@ -72,7 +65,8 @@ Con la muestra completa, el notebook vuelve a auditar al azar el 5 % de los siti
 | `marco_muestral.csv` | Todos los candidatos, en el orden aleatorio en que se prueban | Sí |
 | `estabilidad/estabilidad.csv` | Resultado de la prueba de estabilidad | Sí |
 | `Pa11y/`, `Lighthouse/`, `IBM/` | Reportes JSON de cada herramienta, por sector (entrada de la etapa 2) | No (pesan más de 1 GB) |
-| `fuentes/` | Copia de las fuentes descargadas de datos.gov.co | No |
+| `fuentes/busqueda_web.csv` | Sitios encontrados en internet, con la frase buscada y la fecha | Sí |
+| `fuentes/` (resto) | Copia de las fuentes descargadas de datos.gov.co | No |
 | `estado.json`, `log_extraccion.txt` | Avance del agente (para retomar) y registro de la corrida | No |
 
 ## Herramientas y costo
