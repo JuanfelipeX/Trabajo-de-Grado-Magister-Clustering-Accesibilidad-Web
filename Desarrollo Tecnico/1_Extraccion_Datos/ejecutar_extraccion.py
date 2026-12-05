@@ -26,33 +26,7 @@ _sys.stderr = _Tee(_sys.__stderr__, _log)
 # PARÁMETROS
 # ============================================================
 SITIOS_POR_SECTOR = 200
-SEMILLA = 2026                  # orden aleatorio reproducible al armar los listados
-
-# Sitios por subsector (muestreo estratificado). Cada sector suma 200.
-SUBSECTORES = {
-    "Salud": {"Hospitales públicos (ESE)": 60, "Entidades públicas del sector salud": 25, "EPS": 20,
-              "Clínicas y hospitales privados": 40,
-              "Medicina prepagada, cajas de compensación y salud complementaria": 20,
-              "Droguerías, farmacias y laboratorios farmacéuticos": 15,
-              "Odontología, diagnóstico, salud visual y mental": 20},
-    "Educacion": {"Universidades públicas": 30, "Universidades privadas": 50,
-                  "Instituciones universitarias y escuelas tecnológicas": 50,
-                  "Instituciones tecnológicas y técnicas profesionales": 35,
-                  "Entidades públicas del sector educación": 20,
-                  "Colegios, idiomas y plataformas de educación virtual": 15},
-    "Financiero": {"Bancos": 20, "Compañías de financiamiento y corporaciones financieras": 7, "Aseguradoras": 13,
-                   "Fiduciarias, valores, pensiones e infraestructura del mercado": 25,
-                   "Cooperativas y microfinanzas": 32, "Fintech, pagos y SEDPE": 40,
-                   "Entidades públicas del sector financiero": 63},
-    "Tecnologia": {"Entidades públicas TIC, ciencia y medios públicos": 35,
-                   "Operadores de telecomunicaciones e internet": 20, "Software y servicios de TI": 70,
-                   "Ciberseguridad, certificación digital e infraestructura": 10,
-                   "Ecosistema, gremios y hardware": 13, "Medios de comunicación digitales": 52},
-    "E-commerce": {"Retail, supermercados y tecnología": 25, "Moda, calzado y accesorios": 50,
-                   "Hogar, muebles y ferretería": 25, "Belleza, cuidado personal y mascotas": 20,
-                   "Alimentos, bebidas y restaurantes": 30, "Deportes, juguetes, libros y entretenimiento": 25,
-                   "Marketplaces, delivery, viajes y servicios en línea": 25},
-}
+SEMILLA = 2026                  # para elegir al azar los sitios de la prueba de estabilidad
 
 # Organizaciones que NO son de origen colombiano (filiales de grupos extranjeros): nunca entran al listado
 EXCLUIDOS = ["britishcouncil.co", "skandia.com.co", "ilumno.com", "claro.com.co", "movistar.co", "wom.co",
@@ -60,8 +34,8 @@ EXCLUIDOS = ["britishcouncil.co", "skandia.com.co", "ilumno.com", "claro.com.co"
              "locatelcolombia.com", "bbva.com.co", "itau.co", "bancopichincha.com.co", "bancofalabella.com.co",
              "nu.com.co", "mercadolibre.com.co", "dafiti.com.co", "yanbal.com", "esika.com"]
 
-SITIOS_EN_PARALELO = 3          # sitios que se auditan a la vez (cada uno pasa por las 3 herramientas seguidas)
-VENTANA_DIAS = 30               # todas las auditorías deben caer dentro de estos días
+SITIOS_EN_PARALELO = 3          # sitios que se evalúan a la vez (cada uno pasa por las 3 herramientas seguidas)
+VENTANA_DIAS = 30               # un sitio aprobado hace más de estos días se vuelve a evaluar
 MAX_REINTENTOS_TEMPORALES = 2   # un sitio con falla temporal (timeout, error 5xx) se reintenta hasta 2 veces
 INTENTOS = 2                    # intentos por herramienta (el segundo con una carga más tolerante)
 TOLERANCIA_DOM = 4.0            # Lighthouse e IBM deben ver una página de tamaño parecido (máx. 4 veces)
@@ -90,15 +64,14 @@ except NameError:
     def display(x):
         print(x.to_string() if hasattr(x, "to_string") else x)
 
-# Carpeta de la etapa: la que contiene config/
+# Carpeta de la etapa: la que contiene sitios_a_evaluar/
 RAIZ = next((os.path.abspath(p) for p in [".", "1_Extraccion_Datos", os.path.join("Desarrollo Tecnico", "1_Extraccion_Datos")]
-             if os.path.isdir(os.path.join(p, "config"))), None)
+             if os.path.isdir(os.path.join(p, "sitios_a_evaluar"))), None)
 assert RAIZ, "Ejecuta el notebook desde la carpeta 1_Extraccion_Datos"
-CARPETA_LISTAS = os.path.join(RAIZ, "config", "candidatos")
+CARPETA_LISTAS = os.path.join(RAIZ, "sitios_a_evaluar")
 RESULTADOS = os.path.join(RAIZ, "resultados")
-FUENTES = os.path.join(RESULTADOS, "fuentes")
 TEMP = os.path.join(tempfile.gettempdir(), "extraccion_temp")
-for carpeta in [RESULTADOS, FUENTES, TEMP]:
+for carpeta in [RESULTADOS, TEMP]:
     os.makedirs(carpeta, exist_ok=True)
 
 ARCHIVO_SECTOR = {"Salud": "salud.csv", "Educacion": "educacion.csv", "Financiero": "financiero.csv",
@@ -161,7 +134,7 @@ def crear_id(u):
 # CELDA 4
 # ======================================================================
 # ============================================================
-# BÚSQUEDA EN INTERNET (para completar el listado y reemplazar sitios que fallan)
+# BÚSQUEDA EN INTERNET (para reemplazar un sitio que falla por otro del mismo subsector)
 # ============================================================
 import base64, html as html_lib
 from urllib.parse import unquote, parse_qs
@@ -173,13 +146,16 @@ NO_SON_SITIOS_PROPIOS = ("wikipedia.org", "facebook.com", "instagram.com", "link
                          "elespectador.com", "infobae.com", "valoraanalitik", "forbes", "bloomberg",
                          "mercadolibre.com", "amazon.", "glassdoor", "indeed", "crunchbase")
 ES_ARTICULO = re.compile(r"\b(mejores|top \d+|lista|listado|ranking|cuáles son|cuales son|directorio|noticias?|blog)\b", re.I)
-DOMINIOS_VISTOS = set(EXCLUIDOS)      # todo lo que ya está en los listados o fue descartado (se llena más abajo)
+DOMINIOS_VISTOS = set(EXCLUIDOS)      # lo que ya está en los listados o ya se descartó (se llena más abajo)
 BUSQUEDA_AGOTADA = set()              # subsectores para los que internet ya no dio nada nuevo en esta ejecución
 
+CIUDADES = ["Bogotá", "Medellín", "Cali", "Barranquilla", "Bucaramanga", "Cartagena", "Pereira", "Manizales"]
+
 def consultas_para(sub):
-    # "Bancos" → "Bancos Colombia sitio oficial", "Bancos colombianas"
+    # "Bancos" → "Bancos Colombia sitio oficial", "Bancos colombianos", "Bancos Bogotá", "Bancos Medellín", ...
     terminos = [t.strip() for t in re.split(r",| y | e ", re.sub(r"\(.*?\)", "", sub)) if len(t.strip()) > 3]
-    return [f"{t} Colombia sitio oficial" for t in terminos] + [f"{t} colombianas" for t in terminos]
+    return ([f"{t} Colombia sitio oficial" for t in terminos] + [f"{t} colombianos" for t in terminos]
+            + [f"{t} {ciudad}" for ciudad in CIUDADES for t in terminos])
 
 def buscar(consulta):
     # DuckDuckGo (versión HTML); si no responde o no da resultados, Bing. Devuelve [(url, título)].
@@ -210,7 +186,7 @@ def buscar_en_internet(sector, sub, cuantos):
     # Devuelve hasta `cuantos` sitios nuevos (filas para el listado) del subsector, encontrados en internet.
     if (sector, sub) in BUSQUEDA_AGOTADA:
         return []
-    publico = "públic" in sub.lower()
+    publico = bool(re.search(r"públic|ESE", sub))
     nuevos = []
     for consulta in consultas_para(sub):
         for url, titulo in buscar(consulta):
@@ -225,7 +201,7 @@ def buscar_en_internet(sector, sub, cuantos):
                 continue
             DOMINIOS_VISTOS.add(dominio)
             nuevos.append(dict(nombre=re.split(r" [|\-–:] ", titulo)[0][:80] or dominio, url=home, subsector=sub,
-                               fuente=f'Búsqueda web: "{consulta}"', origen_confianza="media",
+                               fuente=f'Búsqueda web: "{consulta}"',
                                nota=f"encontrado el {time.strftime('%Y-%m-%d')} en {url}"))
             if len(nuevos) >= cuantos:
                 break
@@ -241,30 +217,24 @@ def buscar_en_internet(sector, sub, cuantos):
 # CELDA 5
 # ======================================================================
 # ============================================================
-# LISTADOS: LECTURA, ARMADO Y GUARDADO
+# LISTADOS: LECTURA Y GUARDADO
 # ============================================================
-COLUMNAS = ["nombre", "url", "subsector", "fuente", "origen_confianza", "nota", "estado", "reintentos",
-            "url_auditada", "fecha_auditoria"]
-EN_LISTADO = ("pendiente", "ok")
+COLUMNAS = ["nombre", "url", "subsector", "fuente", "nota", "estado", "fecha_evaluacion"]
 
 def leer_listado(sector):
-    ruta = os.path.join(CARPETA_LISTAS, ARCHIVO_SECTOR[sector])
-    df = pd.read_csv(ruta, dtype=str, encoding="utf-8-sig").fillna("") if os.path.exists(ruta) else pd.DataFrame()
+    df = pd.read_csv(os.path.join(CARPETA_LISTAS, ARCHIVO_SECTOR[sector]), dtype=str, encoding="utf-8-sig").fillna("")
     for col in COLUMNAS:
         if col not in df:
             df[col] = ""
-    df["url"] = df["url"].map(lambda u: normalizar_url(u) or "")
-    return df[COLUMNAS][df["url"] != ""].reset_index(drop=True)
+    df["estado"] = df["estado"].replace("", "pendiente")
+    return df[COLUMNAS]
 
 def guardar_listado(sector):
-    """Guarda el listado del sector (si el CSV está abierto en Excel, espera a que lo cierres)."""
+    # Guarda el listado del sector (si el CSV está abierto en Excel, espera a que lo cierres).
     ruta = os.path.join(CARPETA_LISTAS, ARCHIVO_SECTOR[sector])
-    df = LISTADOS[sector].copy()
-    df["_orden"] = df["estado"].map({"ok": 0, "pendiente": 1, "suplente": 2}).fillna(3)
-    df = df.sort_values(["_orden", "subsector"], kind="stable").drop(columns="_orden")
     for intento in range(60):
         try:
-            df.to_csv(ruta + ".tmp", index=False, encoding="utf-8-sig")
+            LISTADOS[sector].to_csv(ruta + ".tmp", index=False, encoding="utf-8-sig")
             os.replace(ruta + ".tmp", ruta)
             return
         except PermissionError:
@@ -272,164 +242,29 @@ def guardar_listado(sector):
                 print(f"⚠️ No se puede guardar {ARCHIVO_SECTOR[sector]}: ciérralo en Excel")
             time.sleep(5)
 
-def en_listado(sector, sub=None):
-    df = LISTADOS[sector]
-    m = df["estado"].isin(EN_LISTADO)
-    return int((m & (df["subsector"] == sub)).sum()) if sub else int(m.sum())
-
-def agregar_filas(sector, filas, estado):
-    nuevas = pd.DataFrame(filas).assign(estado=estado, reintentos="0", url_auditada="", fecha_auditoria="")
-    LISTADOS[sector] = pd.concat([LISTADOS[sector], nuevas.reindex(columns=COLUMNAS, fill_value="")], ignore_index=True)
-
 def registrar_descarte(sector, fila, paso, motivo, reemplazo=""):
     pd.DataFrame([{"fecha": time.strftime("%Y-%m-%d %H:%M"), "sector": sector, "subsector": fila["subsector"],
                    "nombre": fila["nombre"], "url": fila["url"], "fuente": fila["fuente"], "paso": paso,
                    "motivo": str(motivo)[:300], "reemplazado_por": reemplazo}]).to_csv(
         RUTA_DESCARTES, mode="a", header=not os.path.exists(RUTA_DESCARTES), index=False, encoding="utf-8-sig")
 
-LISTADOS = {s: leer_listado(s) for s in SUBSECTORES}
+def reemplazo(sector, sub):
+    # Busca en internet un sitio nuevo del MISMO subsector y lo agrega al listado como pendiente.
+    nuevos = buscar_en_internet(sector, sub, 1)
+    if not nuevos:
+        return None
+    fila = {**nuevos[0], "estado": "pendiente", "fecha_evaluacion": ""}
+    LISTADOS[sector] = pd.concat([LISTADOS[sector], pd.DataFrame([fila])[COLUMNAS]], ignore_index=True)
+    return fila
+
+LISTADOS = {s: leer_listado(s) for s in ARCHIVO_SECTOR}
 descartados = pd.read_csv(RUTA_DESCARTES, dtype=str).fillna("") if os.path.exists(RUTA_DESCARTES) else pd.DataFrame(columns=["url"])
-DOMINIOS_VISTOS |= {host_sin_www(u) for u in descartados["url"]}
+for df in list(LISTADOS.values()) + [descartados]:
+    DOMINIOS_VISTOS.update(host_sin_www(u) for u in df["url"])      # nunca se vuelve a agregar un sitio ya usado
 
-# 1) Filas sin estado (nuevas o primera vez): sitios repetidos o excluidos fuera; el resto, al azar, llena cupos
-for sector, df in LISTADOS.items():
-    quitar = []
-    for i, fila in df.iterrows():
-        dominio = host_sin_www(fila["url"])
-        if fila["estado"] == "" and (dominio in DOMINIOS_VISTOS or dominio_base(fila["url"]) in EXCLUIDOS
-                                     or fila["subsector"] not in SUBSECTORES[sector]):
-            quitar.append(i)
-            motivo = ("subsector no definido en SUBSECTORES" if fila["subsector"] not in SUBSECTORES[sector]
-                      else "repetido o excluido por origen")
-            registrar_descarte(sector, fila, "listado", motivo)
-        else:
-            DOMINIOS_VISTOS.add(dominio)
-    df = df.drop(index=quitar)
-    nuevas = df[df["estado"] == ""].sample(frac=1, random_state=SEMILLA)
-    for i, fila in nuevas.iterrows():
-        cupo_libre = SUBSECTORES[sector][fila["subsector"]] > int(df.loc[df["estado"].isin(EN_LISTADO) & (df["subsector"] == fila["subsector"])].shape[0])
-        df.loc[i, ["estado", "reintentos"]] = ["pendiente" if cupo_libre else "suplente", "0"]
-    LISTADOS[sector] = df.reset_index(drop=True)
-
-# 2) Una sola vez: entidades públicas y educación superior desde los registros oficiales (DAFP y SNIES)
-def subsector_snies(f):
-    caracter, oficial = f["car_cter_acad_mico"], f["sector"].lower().startswith("oficial")
-    if caracter == "Universidad":
-        return "Universidades públicas" if oficial else "Universidades privadas"
-    if caracter.startswith("Institución Universitaria"):
-        return "Instituciones universitarias y escuelas tecnológicas"
-    if caracter in {"Institución Tecnológica", "Institución Técnica Profesional"}:
-        return "Instituciones tecnológicas y técnicas profesionales"
-    return None
-
-def asignar_dafp(f):
-    nombre, sector, naturaleza = f["nombre"].upper(), f["sector"].upper(), f["naturaleza_juridica"].upper()
-    if naturaleza in {"EMPRESAS SOCIALES DEL ESTADO", "INSTITUCIÓN PRESTADORA DE SERVICIOS DE SALUD"}:
-        return "Salud", "Hospitales públicos (ESE)"
-    if sector == "SALUD Y PROTECCIÓN SOCIAL":
-        return "Salud", "Entidades públicas del sector salud"
-    if sector == "EDUCACIÓN" or naturaleza in {"ENTE UNIVERSITARIO AUTÓNOMO", "INSTITUCIÓN UNIVERSITARIA"}:
-        return "Educacion", "Entidades públicas del sector educación"
-    if sector == "HACIENDA Y CRÉDITO PÚBLICO" or re.search(
-            r"\bBANCO\b|FONDO NACIONAL DEL AHORRO|FONDO NACIONAL DE GARANT|FIDUCIAR|PREVISORA|POSITIVA|FINDETER|"
-            r"FINAGRO|BANCOLDEX|BANCÓLDEX|INSTITUTO (DE|PARA EL) (FOMENTO|DESARROLLO)|\bINFI", nombre):
-        return "Financiero", "Entidades públicas del sector financiero"
-    if (sector in {"TECNOLOGÍAS DE LA INFORMACION Y LAS COMUNICACIONES", "CIENCIA TECNOLOGÍA E INNOVACIÓN"}
-            or naturaleza in {"INSTITUTO CIENTÍFICO Y TECNOLOGICO", "CORPORACIONES E INSTITUCIONES DE INVESTIGACIÓN"}
-            or re.search(r"TELECOMUNICACI|TELEVISI|\bCANAL\b|TELEFON", nombre)):
-        return "Tecnologia", "Entidades públicas TIC, ciencia y medios públicos"
-    return None, None    # alcaldías, concejos, etc. no pertenecen a los cinco sectores
-
-REGISTROS = {
-    "snies": ("Registro oficial: SNIES (Ministerio de Educación)", "https://www.datos.gov.co/resource/n5yy-8nav.csv"),
-    "dafp": ("Registro oficial: Función Pública (DAFP)", "https://www.datos.gov.co/resource/h7zv-k39x.csv"),
-}
-def descargar(clave):
-    ruta = os.path.join(FUENTES, f"{clave}.csv")
-    if not os.path.exists(ruta):
-        r = SESION.get(REGISTROS[clave][1], params={"$limit": "50000"}, timeout=180)
-        r.raise_for_status()
-        with open(ruta, "wb") as f:
-            f.write(r.content)
-    return pd.read_csv(ruta, dtype=str).fillna("")
-
-def oficiales():
-    filas = []
-    snies = descargar("snies")
-    snies = snies[snies["principal_seccional"].str.lower().eq("principal") & snies["estado"].str.lower().str.startswith("activa")]
-    for _, f in snies.iterrows():
-        filas.append(("Educacion", dict(nombre=f["nombre_instituci_n"].title(), url=f["p_gina_web"],
-                      subsector=subsector_snies(f), fuente=REGISTROS["snies"][0], origen_confianza="alta",
-                      nota=f["car_cter_acad_mico"])))
-    dafp = descargar("dafp")
-    for _, f in dafp[dafp["estado_ins"].str.upper().eq("ACTIVA")].iterrows():
-        sector, sub = asignar_dafp(f)
-        filas.append((sector, dict(nombre=f["nombre"].title(), url=f["ccb_pagina_web"], subsector=sub,
-                      fuente=REGISTROS["dafp"][0], origen_confianza="alta", nota=f["naturaleza_juridica"])))
-    return filas
-
-SUBSECTORES_OFICIALES = {("Educacion", s) for s in ["Universidades públicas", "Universidades privadas",
-                         "Instituciones universitarias y escuelas tecnológicas", "Instituciones tecnológicas y técnicas profesionales",
-                         "Entidades públicas del sector educación"]} | {("Salud", "Hospitales públicos (ESE)"),
-                         ("Salud", "Entidades públicas del sector salud"), ("Financiero", "Entidades públicas del sector financiero"),
-                         ("Tecnologia", "Entidades públicas TIC, ciencia y medios públicos")}
-if any(en_listado(s, sub) < SUBSECTORES[s][sub] for s, sub in SUBSECTORES_OFICIALES):
-    try:
-        candidatos = pd.DataFrame([{"sector": s, **f} for s, f in oficiales() if s and f["subsector"]])
-        candidatos["url"] = candidatos["url"].map(lambda u: normalizar_url(u) or "")
-        candidatos = candidatos[candidatos["url"] != ""].sample(frac=1, random_state=SEMILLA)
-        for (s, sub), grupo in candidatos.groupby(["sector", "subsector"], sort=False):
-            faltan = SUBSECTORES[s][sub] - en_listado(s, sub)
-            if faltan <= 0:
-                continue
-            filas = []
-            for _, f in grupo.iterrows():
-                d = host_sin_www(f["url"])
-                if d not in DOMINIOS_VISTOS:
-                    DOMINIOS_VISTOS.add(d)
-                    filas.append(f.drop("sector").to_dict())
-                if len(filas) >= int(faltan * 1.25) + 2:         # los que pasan del cupo quedan de suplentes
-                    break
-            agregar_filas(s, filas[:faltan], "pendiente")
-            agregar_filas(s, filas[faltan:], "suplente")
-    except Exception as e:
-        print(f"⚠️ No se pudieron descargar DAFP/SNIES ({e}); esos subsectores se completarán con internet")
-
-# 3) Lo que siga faltando: suplentes y, si no hay, internet
-def reemplazo(sector, sub, solo_su_subsector=False, cuantos=3):
-    """Pone en el listado un sitio nuevo: suplente del subsector → internet → (si no) otro subsector del mismo sector.
-    Devuelve la fila que entró, o None si no encontró nada."""
-    otros = [] if solo_su_subsector else [x for x in SUBSECTORES[sector] if x != sub]
-    for s in [sub] + otros:
-        df = LISTADOS[sector]
-        suplentes = df.index[(df["estado"] == "suplente") & (df["subsector"] == s)]
-        if len(suplentes):
-            df.loc[suplentes[0], "estado"] = "pendiente"
-            return df.loc[suplentes[0]]
-        nuevos = buscar_en_internet(sector, s, cuantos)
-        if nuevos:
-            agregar_filas(sector, nuevos[:1], "pendiente")
-            fila = LISTADOS[sector].iloc[-1]
-            agregar_filas(sector, nuevos[1:], "suplente")
-            return fila
-    return None
-
-for sector, subs in SUBSECTORES.items():
-    for sub, cupo in subs.items():
-        while en_listado(sector, sub) < cupo:
-            if reemplazo(sector, sub, solo_su_subsector=True, cuantos=cupo - en_listado(sector, sub)) is None:
-                break
-    while en_listado(sector) < SITIOS_POR_SECTOR:          # internet no dio para algún subsector: se usa otro
-        if reemplazo(sector, next(iter(SUBSECTORES[sector]))) is None:
-            print(f"⚠️ {sector}: solo {en_listado(sector)} sitios; agrega filas en config/candidatos/{ARCHIVO_SECTOR[sector]}")
-            break
-    guardar_listado(sector)
-
-tabla = pd.DataFrame([{"sector": s, "subsector": sub, "cupo": cupo, "en_listado": en_listado(s, sub),
-                       "suplentes": int(((LISTADOS[s]["estado"] == "suplente") & (LISTADOS[s]["subsector"] == sub)).sum())}
-                      for s, subs in SUBSECTORES.items() for sub, cupo in subs.items()]).set_index(["sector", "subsector"])
-display(tabla)
-print(tabla.groupby(level=0)[["cupo", "en_listado"]].sum())
+resumen_listados = pd.concat([df.assign(sector=s) for s, df in LISTADOS.items()]).groupby(["sector", "subsector"]).size()
+display(resumen_listados.rename("sitios").to_frame())
+print({s: len(df) for s, df in LISTADOS.items()})
 
 # ======================================================================
 # CELDA 6
@@ -797,12 +632,22 @@ def siguiente(en_curso):
     for s, df in LISTADOS.items():
         pend = df[(df["estado"] == "pendiente") & ~df["url"].isin(ocupados)]
         if len(pend):
-            opciones.append((aprobados(s), s, pend.sort_values("reintentos", kind="stable").index[0]))
+            orden = pend["url"].map(lambda u: REINTENTOS.get(u, 0)).sort_values(kind="stable")
+            opciones.append((aprobados(s), s, orden.index[0]))
     return min(opciones)[1:] if opciones else None
 
-# Un sitio aprobado hace más de VENTANA_DIAS se vuelve a auditar
+# Si en una ejecución anterior internet no dio reemplazo para algún sitio, se vuelve a intentar
+pendientes_de_reemplazo = descartados[descartados.get("reemplazado_por", pd.Series(dtype=str)) == ""] if len(descartados) else descartados
+for s in LISTADOS:
+    faltan = SITIOS_POR_SECTOR - len(LISTADOS[s])
+    for sub in pendientes_de_reemplazo[pendientes_de_reemplazo["sector"] == s]["subsector"].tail(max(faltan, 0)):
+        if reemplazo(s, sub) is not None:
+            guardar_listado(s)
+
+# Un sitio aprobado hace más de VENTANA_DIAS se vuelve a evaluar
+REINTENTOS = {}
 for s, df in LISTADOS.items():
-    fechas = pd.to_datetime(df["fecha_auditoria"], errors="coerce")
+    fechas = pd.to_datetime(df["fecha_evaluacion"], errors="coerce")
     df.loc[(df["estado"] == "ok") & (fechas < pd.Timestamp.now() - pd.Timedelta(days=VENTANA_DIAS)), "estado"] = "pendiente"
 
 t_inicio, procesados = time.time(), 0
@@ -830,11 +675,11 @@ with ThreadPoolExecutor(max_workers=SITIOS_EN_PARALELO) as ex:
             i = fila_i[0]
             total = sum(aprobados(x) for x in LISTADOS)
             if r["paso"] is None:
-                df.loc[i, ["estado", "url_auditada", "fecha_auditoria"]] = ["ok", r["url_auditada"], time.strftime("%Y-%m-%d %H:%M")]
+                df.loc[i, ["estado", "fecha_evaluacion"]] = ["ok", time.strftime("%Y-%m-%d %H:%M")]
                 print(f"✅ {total + 1:>4}/{SITIOS_POR_SECTOR * len(LISTADOS)} | {s} {aprobados(s)}/{SITIOS_POR_SECTOR} | "
                       f"{c['nombre'][:45]} — pasó las 3 herramientas")
-            elif r["temporal"] and int(df.loc[i, "reintentos"] or 0) < MAX_REINTENTOS_TEMPORALES:
-                df.loc[i, "reintentos"] = str(int(df.loc[i, "reintentos"] or 0) + 1)
+            elif r["temporal"] and REINTENTOS.get(c["url"], 0) < MAX_REINTENTOS_TEMPORALES:
+                REINTENTOS[c["url"]] = REINTENTOS.get(c["url"], 0) + 1
                 print(f"⏳ {c['nombre'][:45]} — falla temporal en {r['paso']} ({str(r['motivo'])[:60]}): se reintentará más tarde")
             else:
                 fila = df.loc[i].copy()
@@ -843,9 +688,9 @@ with ThreadPoolExecutor(max_workers=SITIOS_EN_PARALELO) as ex:
                 nuevo = reemplazo(s, c["subsector"])
                 registrar_descarte(s, fila, r["paso"], r["motivo"], "" if nuevo is None else nuevo["url"])
                 print(f"❌ {c['nombre'][:40]} — falló en {r['paso']}: {str(r['motivo'])[:80]} → "
-                      + ("sin reemplazo disponible" if nuevo is None else f"entra {nuevo['nombre'][:40]} ({nuevo['fuente'][:30]})"))
+                      + ("⚠️ internet no dio un reemplazo de este subsector" if nuevo is None else f"entra {nuevo['nombre'][:40]} ({nuevo['url']})"))
             guardar_listado(s)
-print(f"\n⏱️ {(time.time() - t_inicio) / 60:.0f} min | sitios auditados en esta ejecución: {procesados}")
+print(f"\n⏱️ {(time.time() - t_inicio) / 60:.0f} min | sitios evaluados en esta ejecución: {procesados}")
 
 # ======================================================================
 # CELDA 11
@@ -856,11 +701,11 @@ print(f"\n⏱️ {(time.time() - t_inicio) / 60:.0f} min | sitios auditados en e
 filas = []
 for s, df in LISTADOS.items():
     for _, f in df[df["estado"] == "ok"].iterrows():
-        c = {**como_sitio(s, f), "url_auditada": f["url_auditada"]}
+        c = {**como_sitio(s, f), "url_auditada": f["url"]}
         r = {h: revisar_reporte(h, c) for h in HERRAMIENTAS}
         filas.append({"id": c["id"], "sector": s, "subsector": f["subsector"], "nombre": f["nombre"], "url": f["url"],
-                      "url_auditada": f["url_auditada"], "fuente": f["fuente"], "origen_confianza": f["origen_confianza"],
-                      "fecha_auditoria": f["fecha_auditoria"], "pa11y_issues": r["pa11y"].get("total_issues"),
+                      "url_auditada": r["pa11y"].get("url_final") or f["url"], "fuente": f["fuente"],
+                      "fecha_evaluacion": f["fecha_evaluacion"], "pa11y_issues": r["pa11y"].get("total_issues"),
                       "lighthouse_accesibilidad": r["lighthouse"].get("accesibilidad"),
                       "ibm_violaciones": r["ibm"].get("violaciones")})
 muestra = pd.DataFrame(filas)
@@ -870,11 +715,10 @@ descartes = pd.read_csv(RUTA_DESCARTES, dtype=str).fillna("") if os.path.exists(
 resumen = pd.DataFrame({
     "aprobados": {s: aprobados(s) for s in LISTADOS},
     "pendientes": {s: int((df["estado"] == "pendiente").sum()) for s, df in LISTADOS.items()},
-    "suplentes": {s: int((df["estado"] == "suplente").sum()) for s, df in LISTADOS.items()},
     "aprobados_encontrados_en_internet": {s: int(((df["estado"] == "ok") & df["fuente"].str.startswith("Búsqueda web")).sum())
                                          for s, df in LISTADOS.items()},
 })
-for paso in ["listado", "prechequeo"] + HERRAMIENTAS + ["consistencia", "error"]:
+for paso in ["prechequeo"] + HERRAMIENTAS + ["consistencia", "error"]:
     resumen[f"descartados_en_{paso}"] = descartes[descartes["paso"] == paso].groupby("sector").size()
 resumen = resumen.fillna(0).astype(int)
 resumen.loc["Total"] = resumen.sum()
@@ -885,7 +729,7 @@ MUESTRA_COMPLETA = all(aprobados(s) >= SITIOS_POR_SECTOR for s in LISTADOS)
 print("\n✅ Muestra completa: 200 sitios aprobados en cada sector" if MUESTRA_COMPLETA else
       "\n❌ Muestra incompleta: " + ", ".join(f"{s} {aprobados(s)}/200" for s in LISTADOS if aprobados(s) < SITIOS_POR_SECTOR))
 if len(muestra):
-    fechas = pd.to_datetime(muestra["fecha_auditoria"])
+    fechas = pd.to_datetime(muestra["fecha_evaluacion"])
     print(f"🗓️ Auditorías entre {fechas.min():%Y-%m-%d} y {fechas.max():%Y-%m-%d}")
 if len(descartes):
     print("\nMotivos de descarte más frecuentes:")
