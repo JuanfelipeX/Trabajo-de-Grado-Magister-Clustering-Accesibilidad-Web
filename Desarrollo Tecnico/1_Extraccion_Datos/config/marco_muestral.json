@@ -1,51 +1,186 @@
 {
-  "descripcion": "Diseño de la muestra: 1000 sitios web colombianos, 5 sectores x 200, estratificada por subsector. Cada estrato se llena en orden aleatorio reproducible (semilla) a partir del marco muestral; si un candidato no supera el agente verificador se reemplaza por el siguiente del mismo estrato.",
-  "version_muestra": "muestra_1000",
+  "descripcion": "Diseño de la muestra: 1000 sitios web colombianos, 5 sectores x 200, estratificada por subsector. Cada subsector se llena en orden aleatorio reproducible (semilla). Un sitio que no supera el agente verificador se reemplaza por el siguiente candidato de su subsector; si se acaban los candidatos principales se usan las fuentes de reserva. El sector Tecnología se entiende como sector TIC (Ley 1341 de 2009): telecomunicaciones, software y servicios de TI, y medios.",
   "semilla": 2026,
   "sitios_por_sector": 200,
   "criterio_origen_colombiano": "Se incluyen únicamente entidades de origen colombiano: (a) entidades públicas del Estado colombiano; (b) instituciones de educación superior reconocidas en el SNIES; (c) organizaciones privadas fundadas en Colombia, aunque hoy tengan sede o accionistas en el exterior. Se excluyen filiales, sucursales u oficinas de organizaciones fundadas en otros países.",
-  "criterios_inclusion_tecnicos": [
-    "La URL es la página principal oficial de la entidad.",
-    "El sitio responde (HTTP < 400) y entrega HTML con contenido.",
-    "No redirige a un dominio ajeno a la entidad ni a una página de dominio en venta.",
-    "El sitio muestra al menos una señal de Colombia (dominio .co, mención de Colombia, NIT, indicativo +57).",
-    "Lighthouse, Pa11y e IBM Equal Access producen un reporte válido y no sospechoso."
-  ],
-  "fuentes_oficiales": {
-    "dafp_universo_entidades": {
-      "nombre": "Departamento Administrativo de la Función Pública - Universo de entidades",
-      "url": "https://www.datos.gov.co/d/h7zv-k39x",
-      "api_csv": "https://www.datos.gov.co/resource/h7zv-k39x.csv?$limit=50000",
-      "campo_url": "ccb_pagina_web"
-    },
-    "snies_ies": {
-      "nombre": "Ministerio de Educación Nacional - SNIES - MEN_INSTITUCIONES EDUCACIÓN SUPERIOR",
+  "fuentes": {
+    "snies": {
+      "uso": "principal",
+      "nombre": "Ministerio de Educación - SNIES - Instituciones de educación superior",
       "url": "https://www.datos.gov.co/d/n5yy-8nav",
-      "api_csv": "https://www.datos.gov.co/resource/n5yy-8nav.csv?$limit=50000",
-      "campo_url": "p_gina_web"
+      "api": "https://www.datos.gov.co/resource/n5yy-8nav.csv",
+      "consulta": {
+        "$limit": "50000"
+      }
     },
-    "fedesoft_afiliados": {
-      "nombre": "Federación Colombiana de la Industria de Software (Fedesoft) - Directorio de afiliados",
-      "url": "https://fedesoft.org/afiliados/",
-      "nota": "Se descarga automáticamente. Entran los afiliados con dominio colombiano (.co) o los marcados incluir = si en config/candidatos/fedesoft_revisado.csv; el resto queda por verificar."
+    "dafp": {
+      "uso": "principal",
+      "nombre": "Función Pública (DAFP) - Universo de entidades públicas",
+      "url": "https://www.datos.gov.co/d/h7zv-k39x",
+      "api": "https://www.datos.gov.co/resource/h7zv-k39x.csv",
+      "consulta": {
+        "$limit": "50000"
+      }
     },
-    "latamfintech": {
-      "nombre": "LatamFintech Hub - Directorio de fintech de Colombia",
-      "url": "https://www.latamfintech.co/countries/colombia",
-      "nota": "Se usan las empresas con país de origen Colombia. El dominio se descubre automáticamente y se acepta solo si el nombre de la empresa aparece en el sitio."
+    "superfinanciera": {
+      "uso": "reserva",
+      "nombre": "Superintendencia Financiera - Entidades vigiladas",
+      "url": "https://www.datos.gov.co/d/sr9n-792w",
+      "api": "https://www.datos.gov.co/resource/sr9n-792w.csv",
+      "consulta": {
+        "$limit": "5000"
+      }
+    },
+    "supersolidaria": {
+      "uso": "reserva",
+      "nombre": "Superintendencia de la Economía Solidaria - Entidades del sector solidario (ahorro y crédito)",
+      "url": "https://www.datos.gov.co/d/kg2d-yfyg",
+      "api": "https://www.datos.gov.co/resource/kg2d-yfyg.csv",
+      "consulta": {
+        "$select": "nit,nombreentidad,nombretipo,correo,fechaultirepo",
+        "$where": "nombretipo in('Especializada de ahorro y credito','Multiactiva con ahorro y credito','Integral con ahorro y credito') AND a_o >= '2024'",
+        "$limit": "200000"
+      }
+    },
+    "secop_tic": {
+      "uso": "reserva",
+      "nombre": "Colombia Compra Eficiente - SECOP II - Proveedores registrados (categorías TIC)",
+      "url": "https://www.datos.gov.co/d/qmzu-gj57",
+      "api": "https://www.datos.gov.co/resource/qmzu-gj57.csv",
+      "consulta": {
+        "$select": "nombre,nit,sitio_web,codigo_categoria_principal,descripcion_categoria_principal,tipo_empresa",
+        "$where": "pais='CO' AND esta_activa='Si' AND es_entidad='No' AND sitio_web!='No Provisto' AND (codigo_categoria_principal like 'V1.4323%' OR codigo_categoria_principal like 'V1.8111%' OR codigo_categoria_principal like 'V1.8311%' OR codigo_categoria_principal like 'V1.4321%' OR codigo_categoria_principal like 'V1.4322%')",
+        "$limit": "50000"
+      }
+    },
+    "secop_comercio": {
+      "uso": "reserva",
+      "nombre": "Colombia Compra Eficiente - SECOP II - Proveedores registrados (bienes de consumo)",
+      "url": "https://www.datos.gov.co/d/qmzu-gj57",
+      "api": "https://www.datos.gov.co/resource/qmzu-gj57.csv",
+      "consulta": {
+        "$select": "nombre,nit,sitio_web,codigo_categoria_principal,descripcion_categoria_principal,tipo_empresa",
+        "$where": "pais='CO' AND esta_activa='Si' AND es_entidad='No' AND sitio_web!='No Provisto' AND (codigo_categoria_principal like 'V1.53%' OR codigo_categoria_principal like 'V1.52%' OR codigo_categoria_principal like 'V1.56%' OR codigo_categoria_principal like 'V1.50%' OR codigo_categoria_principal like 'V1.49%' OR codigo_categoria_principal like 'V1.60%')",
+        "$limit": "50000"
+      }
     }
   },
+  "exclusiones": [
+    {
+      "nombre": "British Council Colombia",
+      "url": "https://www.britishcouncil.co",
+      "motivo": "Organización fundada en el Reino Unido (estaba en la muestra de 250)"
+    },
+    {
+      "nombre": "Fiduciaria Skandia",
+      "url": "https://fiduciaria.skandia.com.co",
+      "motivo": "Grupo de origen extranjero (estaba en la muestra de 250)"
+    },
+    {
+      "nombre": "Ilumno",
+      "url": "https://www.ilumno.com",
+      "motivo": "Empresa de origen extranjero (estaba en la muestra de 250) - revisar"
+    },
+    {
+      "nombre": "Claro",
+      "url": "https://www.claro.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Movistar",
+      "url": "https://www.movistar.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "WOM",
+      "url": "https://www.wom.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Falabella",
+      "url": "https://www.falabella.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Homecenter",
+      "url": "https://www.homecenter.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Jumbo",
+      "url": "https://www.tiendasjumbo.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Cruz Verde",
+      "url": "https://www.cruzverde.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Farmatodo",
+      "url": "https://www.farmatodo.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Locatel",
+      "url": "https://www.locatelcolombia.com",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "BBVA Colombia",
+      "url": "https://www.bbva.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Itaú Colombia",
+      "url": "https://www.itau.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Banco Pichincha",
+      "url": "https://www.bancopichincha.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Banco Falabella",
+      "url": "https://www.bancofalabella.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Nu Colombia",
+      "url": "https://nu.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Mercado Libre",
+      "url": "https://www.mercadolibre.com.co",
+      "motivo": "Empresa fundada en Argentina"
+    },
+    {
+      "nombre": "Dafiti",
+      "url": "https://www.dafiti.com.co",
+      "motivo": "Filial de grupo extranjero"
+    },
+    {
+      "nombre": "Yanbal",
+      "url": "https://www.yanbal.com",
+      "motivo": "Empresa fundada en Perú"
+    },
+    {
+      "nombre": "Ésika - Belcorp",
+      "url": "https://www.esika.com",
+      "motivo": "Empresa fundada en Perú"
+    }
+  ],
   "sectores": {
     "Salud": {
       "Hospitales públicos (ESE)": {
         "sitios_web_obtenidos": 60,
-        "fuente": "Registro oficial: Función Pública (DAFP)",
-        "regla": "naturaleza_juridica in [EMPRESAS SOCIALES DEL ESTADO, INSTITUCIÓN PRESTADORA DE SERVICIOS DE SALUD]"
+        "fuente": "Registro oficial: Función Pública (DAFP)"
       },
       "Entidades públicas del sector salud": {
         "sitios_web_obtenidos": 25,
-        "fuente": "Registro oficial: Función Pública (DAFP)",
-        "regla": "sector == SALUD Y PROTECCIÓN SOCIAL (excepto ESE)"
+        "fuente": "Registro oficial: Función Pública (DAFP)"
       },
       "EPS": {
         "sitios_web_obtenidos": 20,
@@ -71,28 +206,23 @@
     "Educacion": {
       "Universidades públicas": {
         "sitios_web_obtenidos": 30,
-        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
-        "regla": "Universidad + Oficial + Principal"
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)"
       },
       "Universidades privadas": {
         "sitios_web_obtenidos": 50,
-        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
-        "regla": "Universidad + Privado + Principal"
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)"
       },
       "Instituciones universitarias y escuelas tecnológicas": {
         "sitios_web_obtenidos": 50,
-        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
-        "regla": "Institución Universitaria/Escuela Tecnológica + Principal"
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)"
       },
       "Instituciones tecnológicas y técnicas profesionales": {
         "sitios_web_obtenidos": 35,
-        "fuente": "Registro oficial: SNIES (Ministerio de Educación)",
-        "regla": "Institución Tecnológica o Técnica Profesional + Principal"
+        "fuente": "Registro oficial: SNIES (Ministerio de Educación)"
       },
       "Entidades públicas del sector educación": {
         "sitios_web_obtenidos": 20,
-        "fuente": "Registro oficial: Función Pública (DAFP)",
-        "regla": "sector == EDUCACIÓN (sin IES ya incluidas por SNIES)"
+        "fuente": "Registro oficial: Función Pública (DAFP)"
       },
       "Colegios, idiomas y plataformas de educación virtual": {
         "sitios_web_obtenidos": 15,
@@ -126,15 +256,13 @@
       },
       "Entidades públicas del sector financiero": {
         "sitios_web_obtenidos": 63,
-        "fuente": "Registro oficial: Función Pública (DAFP)",
-        "regla": "sector == HACIENDA Y CRÉDITO PÚBLICO, o banca pública, fondos de garantías e institutos de fomento (INFI)"
+        "fuente": "Registro oficial: Función Pública (DAFP)"
       }
     },
     "Tecnologia": {
       "Entidades públicas TIC, ciencia y medios públicos": {
         "sitios_web_obtenidos": 35,
-        "fuente": "Registro oficial: Función Pública (DAFP)",
-        "regla": "sector TIC o Ciencia Tecnología e Innovación; institutos científicos; canales y empresas públicas de telecomunicaciones"
+        "fuente": "Registro oficial: Función Pública (DAFP)"
       },
       "Operadores de telecomunicaciones e internet": {
         "sitios_web_obtenidos": 20,
@@ -187,12 +315,5 @@
         "fuente": "Lista elaborada para este trabajo"
       }
     }
-  },
-  "redistribuir_deficit": "Si un subsector se queda sin candidatos antes de completar sus sitios web obtenidos, los sitios que faltan pasan a otros subsectores del mismo sector. El total por sector no cambia: los 5 sectores deben quedar con 200 sitios.",
-  "nota_sector_tecnologia": "El sector Tecnología se entiende como sector TIC en el sentido de la Ley 1341 de 2009: telecomunicaciones, software y servicios de TI, y medios de comunicación.",
-  "herramientas": {
-    "lighthouse": "Google Lighthouse (motor axe-core)",
-    "pa11y": "Pa11y (motor HTML_CodeSniffer, estándar WCAG2AA)",
-    "ibm": "IBM Equal Access Accessibility Checker (motor propio de IBM, política WCAG 2.2)"
   }
 }
