@@ -5,9 +5,8 @@
 | Archivo o carpeta | Para qué sirve |
 |---|---|
 | `sitios_a_evaluar/` | **Los 200 sitios de cada sector** (`salud.csv`, `educacion.csv`, `financiero.csv`, `tecnologia.csv`, `ecommerce.csv`). Se abren en Excel |
-| `1_Extraccion_Datos.ipynb` | Notebook de la etapa |
-| `ejecutar_extraccion.py` | El mismo código del notebook en un solo script, para la corrida larga |
-| `iniciar_extraccion.bat` | Doble clic en Windows: revisa que estén Python, Node.js y Chrome y lanza la evaluación |
+| `1_Extraccion_Datos.ipynb` | Notebook de la etapa: es el único código (el `.bat` ejecuta sus celdas en orden) |
+| `iniciar_extraccion.bat` | Doble clic en Windows: revisa que estén Python, Node.js y Chrome y ejecuta el notebook (evaluación y, al final, conteo de estructura) |
 | `resultados/` | Lo que produce la etapa (ver abajo) |
 
 ## Cómo ejecutarlo (Windows)
@@ -24,6 +23,7 @@ Requisitos: Python 3 (marcando "Add python.exe to PATH" al instalarlo), Node.js 
 2. Si pasa las tres, queda en el listado con `estado = ok`.
 3. Si no carga o **falla en cualquiera de las tres**, **se borra del listado** (queda registrado en `resultados/descartes.csv` con el motivo) y el agente **busca en internet otro sitio del mismo subsector** (DuckDuckGo o Bing), lo agrega al listado y lo evalúa igual.
 4. Termina cuando los 200 sitios de cada sector están en `ok`.
+5. Al final, el notebook abre cada sitio aprobado una vez más y cuenta sus imágenes, enlaces, botones, campos, textos, encabezados, landmarks, atributos ARIA y tamaño del DOM. Esos totales son el denominador de las tasas de la etapa 2 (por ejemplo, % de imágenes sin texto alternativo).
 
 Antes de las herramientas se hace un **prechequeo** rápido: la página responde, está en español, no está en venta, no redirige a otro país y muestra alguna señal de Colombia (dominio .co, la palabra Colombia, NIT o teléfono +57). Al final se comprueba que las tres herramientas evaluaron **la misma página**.
 
@@ -40,6 +40,13 @@ Cada sector está repartido en partes **casi iguales** entre sus subsectores, pa
 | **E-commerce** | Retail, supermercados y tecnología (28), Hogar, muebles y ferretería (28), Moda, calzado y accesorios (30), Belleza, cuidado personal y mascotas (25), Alimentos, bebidas y restaurantes (30), Deportes, juguetes, libros y entretenimiento (30), Marketplaces, delivery, viajes y servicios en línea (29) |
 
 **Un reemplazo siempre es del mismo subsector**, así el balance no cambia: si falla un colegio, entra otro colegio; si falla un banco, entra otro banco. Las búsquedas usan frases como *"Bancos Colombia sitio oficial"* o *"Bancos Medellín"*, solo toman páginas de inicio que nunca hayan estado en el listado (no artículos, listas, noticias, directorios ni redes sociales) y, en los subsectores privados, nunca páginas del gobierno.
+
+Antes de aceptar un candidato, el agente **abre su página de inicio y comprueba** que:
+- **es del subsector:** el título, la descripción o el texto principal mencionan palabras propias del subsector (por ejemplo, "caja de compensación" o "subsidio familiar" para Cajas de compensación, no solo "cajas");
+- **es colombiano:** dominio `.co` o la página menciona Colombia, un NIT o un teléfono +57;
+- **no es un artículo ni un directorio:** títulos como "qué es…", "significado", "tipos de", "guía", "buscador", "mejores" o "listado" se rechazan.
+
+Las palabras de cada subsector están en `PALABRAS_SUBSECTOR`, en el notebook.
 
 ## El listado
 
@@ -61,8 +68,8 @@ Con la muestra completa, el notebook vuelve a evaluar al azar el 5 % de los siti
 
 | Archivo | Contenido | ¿GitHub? |
 |---|---|---|
-| `muestra_final.csv` | Los 1.000 sitios aprobados con un resumen de cada herramienta | Sí |
 | `descartes.csv` | Cada sitio borrado del listado: paso, motivo y sitio que lo reemplazó | Sí |
+| `estructura.csv` | Conteo de estructura de cada sitio aprobado (entrada de la etapa 2) | Sí |
 | `resumen.csv` | Por sector: aprobados, reemplazos encontrados en internet y descartes por paso | Sí |
 | `estabilidad/estabilidad.csv` | Resultado de la prueba de estabilidad | Sí |
 | `Pa11y/`, `Lighthouse/`, `IBM/` | Reportes de cada herramienta, por sector (entrada de la etapa 2) | No (pesan más de 1 GB) |

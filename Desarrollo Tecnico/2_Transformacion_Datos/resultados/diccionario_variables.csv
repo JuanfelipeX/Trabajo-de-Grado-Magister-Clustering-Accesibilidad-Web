@@ -1,0 +1,47 @@
+﻿variable,descripcion,tipo,criterios_wcag,uso
+id,Identificador del sitio (nombre de sus reportes),identificación,,identificación
+nombre,Nombre de la organización,identificación,,identificación
+url,Página de inicio evaluada,identificación,,identificación
+sector,Sector de la muestra,categórica nominal,,describir grupos
+subsector,Subsector dentro del sector,categórica nominal,,describir grupos
+puntaje_lighthouse,Puntaje de accesibilidad de Lighthouse (0–100),cuantitativa continua,,describir grupos
+elementos_dom_ibm,Elementos del DOM según IBM,cuantitativa discreta,,control
+conteo_valido,El conteo de estructura cargó la página completa,binaria,,control
+sin_fallas,Ninguna de las 4 barreras principales tiene fallas,binaria,,describir grupos
+contraste_pa11y,Texto con bajo contraste: elementos con falla segura según Pa11y,cuantitativa discreta,1.4.3,comparar herramientas
+contraste_lighthouse,Texto con bajo contraste: elementos con falla segura según Lighthouse,cuantitativa discreta,1.4.3,comparar herramientas
+contraste_ibm,Texto con bajo contraste: elementos con falla segura según IBM,cuantitativa discreta,1.4.3,comparar herramientas
+tasa_contraste,Texto con bajo contraste: % de elementos_con_texto con falla (mediana de las herramientas),cuantitativa continua (0–100),1.4.3,clustering
+enlaces_sin_nombre_pa11y,Enlaces sin nombre accesible: elementos con falla segura según Pa11y,cuantitativa discreta,"2.4.4, 4.1.2",comparar herramientas
+enlaces_sin_nombre_lighthouse,Enlaces sin nombre accesible: elementos con falla segura según Lighthouse,cuantitativa discreta,"2.4.4, 4.1.2",comparar herramientas
+enlaces_sin_nombre_ibm,Enlaces sin nombre accesible: elementos con falla segura según IBM,cuantitativa discreta,"2.4.4, 4.1.2",comparar herramientas
+tasa_enlaces_sin_nombre,Enlaces sin nombre accesible: % de enlaces con falla (mediana de las herramientas),cuantitativa continua (0–100),"2.4.4, 4.1.2",clustering
+imagenes_sin_alternativa_pa11y,Imágenes sin texto alternativo: elementos con falla segura según Pa11y,cuantitativa discreta,1.1.1,comparar herramientas
+imagenes_sin_alternativa_lighthouse,Imágenes sin texto alternativo: elementos con falla segura según Lighthouse,cuantitativa discreta,1.1.1,comparar herramientas
+imagenes_sin_alternativa_ibm,Imágenes sin texto alternativo: elementos con falla segura según IBM,cuantitativa discreta,1.1.1,comparar herramientas
+tasa_imagenes_sin_alternativa,Imágenes sin texto alternativo: % de imagenes con falla (mediana de las herramientas),cuantitativa continua (0–100),1.1.1,clustering
+controles_sin_nombre_pa11y,Botones y campos de formulario sin nombre: elementos con falla segura según Pa11y,cuantitativa discreta,"4.1.2, 1.3.1, 3.3.2",comparar herramientas
+controles_sin_nombre_lighthouse,Botones y campos de formulario sin nombre: elementos con falla segura según Lighthouse,cuantitativa discreta,"4.1.2, 1.3.1, 3.3.2",comparar herramientas
+controles_sin_nombre_ibm,Botones y campos de formulario sin nombre: elementos con falla segura según IBM,cuantitativa discreta,"4.1.2, 1.3.1, 3.3.2",comparar herramientas
+tasa_controles_sin_nombre,Botones y campos de formulario sin nombre: % de botones + campos con falla (mediana de las herramientas),cuantitativa continua (0–100),"4.1.2, 1.3.1, 3.3.2",clustering
+foco_en_oculto_lighthouse,Elementos con foco dentro de contenido oculto: elementos con falla segura según Lighthouse,cuantitativa discreta,4.1.2,comparar herramientas
+foco_en_oculto_ibm,Elementos con foco dentro de contenido oculto: elementos con falla segura según IBM,cuantitativa discreta,4.1.2,comparar herramientas
+densidad_foco_en_oculto,Elementos con foco dentro de contenido oculto: fallas por cada 1.000 elementos (mediana de las herramientas),cuantitativa continua,4.1.2,describir grupos
+nombre_sin_texto_visible_lighthouse,Nombre accesible que no contiene el texto visible: elementos con falla segura según Lighthouse,cuantitativa discreta,2.5.3,comparar herramientas
+nombre_sin_texto_visible_ibm,Nombre accesible que no contiene el texto visible: elementos con falla segura según IBM,cuantitativa discreta,2.5.3,comparar herramientas
+tasa_nombre_sin_texto_visible,Nombre accesible que no contiene el texto visible: % de enlaces + botones + campos con falla (mediana de las herramientas),cuantitativa continua (0–100),2.5.3,describir grupos
+gravedad,Tasas de las 4 barreras principales ponderadas por el peso de Lighthouse (0–100),cuantitativa continua (0–100),"1.1.1, 1.4.3, 2.4.4, 4.1.2",clustering
+proporcion_contraste,% de la gravedad que aporta: Texto con bajo contraste,cuantitativa continua (0–100),1.4.3,clustering
+proporcion_enlaces_sin_nombre,% de la gravedad que aporta: Enlaces sin nombre accesible,cuantitativa continua (0–100),"2.4.4, 4.1.2",clustering
+proporcion_imagenes_sin_alternativa,% de la gravedad que aporta: Imágenes sin texto alternativo,cuantitativa continua (0–100),1.1.1,clustering
+proporcion_controles_sin_nombre,% de la gravedad que aporta: Botones y campos de formulario sin nombre,cuantitativa continua (0–100),"4.1.2, 1.3.1, 3.3.2",clustering
+landmarks_usados,"Tipos de landmark presentes: banner, navegación, principal, pie, complementario, búsqueda (0–6)",cuantitativa discreta,"1.3.1, 2.4.1",describir grupos
+saltos_encabezado,% de encabezados que saltan un nivel (p. ej. de h2 a h4),cuantitativa continua,1.3.1,describir grupos
+densidad_encabezados,Encabezados por cada 100 elementos con texto,cuantitativa continua,2.4.6,describir grupos
+densidad_aria,% de elementos con atributos ARIA,cuantitativa continua,4.1.2,describir grupos
+elementos_dom,Elementos del DOM (complejidad de la página),cuantitativa discreta,,describir grupos
+profundidad_dom,Niveles de anidamiento del DOM,cuantitativa discreta,,describir grupos
+interactividad,"% de elementos que son enlaces, botones o campos",cuantitativa continua,,describir grupos
+campos_formulario,Campos de formulario en la página,cuantitativa discreta,3.3.2,describir grupos
+densidad_imagenes,% de elementos que son imágenes,cuantitativa continua,1.1.1,describir grupos
+scripts,Scripts en la página (complejidad técnica),cuantitativa discreta,,describir grupos

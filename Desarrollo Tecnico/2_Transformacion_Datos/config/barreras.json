@@ -1,0 +1,59 @@
+{
+  "descripcion": "Barreras de accesibilidad: la misma comprobación en cada herramienta. Solo se cuentan fallas seguras (Pa11y: type=error; Lighthouse: auditoría binaria con score 0, un elemento por item; IBM: level=violation). Fuente de severidad y peso: los reportes de Lighthouse 13.7 (impacto de cada falla y peso de la auditoría en su puntaje).",
+  "barreras": {
+    "contraste": {
+      "nombre": "Texto con bajo contraste",
+      "criterios_wcag": ["1.4.3"], "nivel": "AA", "principio": "Perceptible",
+      "severidad_lighthouse": "seria", "peso_lighthouse": 7, "herramientas": 3, "entra_en_gravedad": true,
+      "pa11y_regex": "1_4_3\\.G(18|145)\\.Fail",
+      "lighthouse": ["color-contrast"],
+      "ibm": ["text_contrast_sufficient"],
+      "denominador": ["elementos_con_texto"]
+    },
+    "enlaces_sin_nombre": {
+      "nombre": "Enlaces sin nombre accesible",
+      "criterios_wcag": ["2.4.4", "4.1.2"], "nivel": "A", "principio": "Operable / Robusto",
+      "severidad_lighthouse": "seria", "peso_lighthouse": 7, "herramientas": 3, "entra_en_gravedad": true,
+      "pa11y_regex": "H91\\.A\\.|1_1_1\\.H30\\.2",
+      "lighthouse": ["link-name"],
+      "ibm": ["a_text_purpose"],
+      "denominador": ["enlaces"]
+    },
+    "imagenes_sin_alternativa": {
+      "nombre": "Imágenes sin texto alternativo",
+      "criterios_wcag": ["1.1.1"], "nivel": "A", "principio": "Perceptible",
+      "severidad_lighthouse": "crítica", "peso_lighthouse": 10, "herramientas": 3, "entra_en_gravedad": true,
+      "pa11y_regex": "1_1_1\\.(H37|H36|H24|H53,ARIA6)$",
+      "lighthouse": ["image-alt", "input-image-alt", "role-img-alt", "object-alt", "area-alt"],
+      "ibm": ["img_alt_valid", "imagebutton_alt_exists", "area_alt_exists", "object_text_exists"],
+      "denominador": ["imagenes"]
+    },
+    "controles_sin_nombre": {
+      "nombre": "Botones y campos de formulario sin nombre",
+      "criterios_wcag": ["4.1.2", "1.3.1", "3.3.2"], "nivel": "A", "principio": "Robusto",
+      "severidad_lighthouse": "crítica", "peso_lighthouse": 10, "herramientas": 3, "entra_en_gravedad": true,
+      "pa11y_regex": "H91\\.(?!A\\.)[A-Za-z]+\\.Name",
+      "lighthouse": ["button-name", "input-button-name", "label", "select-name", "aria-input-field-name", "aria-toggle-field-name", "aria-command-name"],
+      "ibm": ["input_label_exists", "aria_widget_labelled"],
+      "denominador": ["botones", "campos"]
+    },
+    "foco_en_oculto": {
+      "nombre": "Elementos con foco dentro de contenido oculto",
+      "criterios_wcag": ["4.1.2"], "nivel": "A", "principio": "Robusto",
+      "severidad_lighthouse": "seria", "peso_lighthouse": 7, "herramientas": 2, "entra_en_gravedad": false,
+      "pa11y_regex": null,
+      "lighthouse": ["aria-hidden-focus"],
+      "ibm": ["aria_hidden_nontabbable"],
+      "denominador": null
+    },
+    "nombre_sin_texto_visible": {
+      "nombre": "Nombre accesible que no contiene el texto visible",
+      "criterios_wcag": ["2.5.3"], "nivel": "A", "principio": "Operable",
+      "severidad_lighthouse": "seria", "peso_lighthouse": 0, "herramientas": 2, "entra_en_gravedad": false,
+      "pa11y_regex": null,
+      "lighthouse": ["label-content-name-mismatch"],
+      "ibm": ["label_name_visible"],
+      "denominador": ["enlaces", "botones", "campos"]
+    }
+  }
+}

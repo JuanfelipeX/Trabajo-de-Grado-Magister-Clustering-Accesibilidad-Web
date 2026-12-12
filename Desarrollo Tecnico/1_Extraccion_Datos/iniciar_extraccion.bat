@@ -49,7 +49,8 @@ if errorlevel 1 (
 echo [2/2] Iniciando la extraccion de los 1.000 sitios.
 echo      No cierres esta ventana ni suspendas el computador.
 echo      Si se interrumpe, vuelve a hacer doble clic: retoma donde quedo.
-%PY% -X utf8 -u ejecutar_extraccion.py
+rem Ejecuta las celdas de codigo del notebook, en orden (el notebook es el unico codigo de la etapa)
+%PY% -X utf8 -u -c "import json; nb=json.load(open('1_Extraccion_Datos.ipynb', encoding='utf-8')); exec(compile(chr(10).join(''.join(c['source']) for c in nb['cells'] if c['cell_type']=='code'), '1_Extraccion_Datos.ipynb', 'exec'))"
 if errorlevel 1 (
   echo.
   echo  [X] La extraccion se detuvo con un error. Revisa resultados\log_extraccion.txt
@@ -58,5 +59,5 @@ if errorlevel 1 (
 )
 
 echo.
-echo Proceso terminado. Revisa resultados\muestra_final.csv y resultados\resumen_seleccion.csv
+echo Proceso terminado. Revisa sitios_a_evaluar\, resultados\resumen.csv y resultados\estructura.csv
 pause
