@@ -271,9 +271,9 @@ Trabajo de grado presentado como requisito parcial para optar al título de\par
 \ifanonimo
 [Autoría oculta para la revisión doble ciega]\par
 \else
-\autor{Jiménez Pacheco, J.F.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
-\autor{Ávila Garzón, C.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
-\autor{Galpin, I.}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\autor{Juan Felipe Jiménez Pacheco}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\autor{Cecilia Ávila Garzón}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
+\autor{Ixent Galpin}{Universidad de Bogotá Jorge Tadeo Lozano, Colombia}{0000-0000-0000-0000}{correo@utadeo.edu.co}
 \fi
 }
 \vspace{11pt}
@@ -307,26 +307,22 @@ accesibilidad web, WCAG 2.2, evaluación automática, aprendizaje no supervisado
 %% Como en los articulos de JACCES: 4 a 6 parrafos directos, sin subtitulos.
 \section{Introducción}\label{sec:introduccion}
 
-La digitalización masiva de la sociedad ha convertido el acceso a la web en un determinante crítico de participación ciudadana, pero también en una frontera silenciosa de exclusión. Con la expansión de las plataformas digitales, los sitios y portales web se han consolidado como la principal puerta de entrada a servicios esenciales como la salud, la banca, la educación, el comercio y la gestión pública. Sin embargo, mientras el desarrollo tecnológico avanza, suele descuidarse lo esencial: que cualquier persona pueda percibir, comprender y recorrer estos espacios sin barreras. Esa condición es la accesibilidad web, un pilar de inclusión y equidad. De acuerdo con la Organización Mundial de la Salud, alrededor de 1300 millones de personas, el 16~\% de la población mundial, viven con algún tipo de discapacidad \citep{who2023disability}. Cuando las plataformas fallan en diseño inclusivo o compatibilidad con tecnologías de apoyo, no solo bloquean gestiones cotidianas, sino que vulneran derechos reconocidos internacionalmente \citep{un2006crpd}, limitan la autonomía y profundizan la exclusión social \pendiente{(Harari et al., 2025)}.
+La digitalización masiva de la sociedad ha convertido el acceso a la web en un determinante crítico de participación ciudadana, pero también en una frontera silenciosa de exclusión. Debido a los avances tecnológicos y a la expansión de las plataformas digitales, los sitios y portales web se han consolidado como la principal puerta de entrada para acceder a servicios esenciales, tales como la salud, la banca, la educación, el comercio y la gestión pública. Sin embargo, mientras el desarrollo tecnológico avanza sin pausa, suele descuidarse lo esencial: que cualquier persona pueda percibir, comprender y recorrer estos espacios sin barreras invisibles. Esa condición de apertura es la accesibilidad web, un pilar indispensable de inclusión y equidad. De acuerdo con la Organización Mundial de la Salud (OMS), alrededor de 1.300 millones de personas, equivalentes al 16~\% de la población mundial, viven con algún tipo de discapacidad \citep{who2023disability}. Cuando las plataformas fallan en diseño inclusivo o compatibilidad asistiva, no solo bloquean gestiones cotidianas o críticas, sino que vulneran derechos fundamentales, limitan la autonomía y profundizan la exclusión social.
 
-Estándares internacionales como las \textit{Web Content Accessibility Guidelines} (WCAG), desarrolladas por el World Wide Web Consortium (W3C), establecen lineamientos para construir plataformas digitales inclusivas \citep{w3c2023wcag22}. Aun así, los fallos de accesibilidad siguen siendo habituales: el informe \textit{WebAIM Million} de 2026 reporta que el 95,9~\% de las páginas principales analizadas presenta errores detectables automáticamente, con un promedio de 56,1 errores por página \citep{webaim2026}. Esta persistencia se explica en gran medida porque el crecimiento y la complejidad de los ecosistemas digitales vuelven inviable la evaluación manual en tiempo, costo y cobertura, y dejan a las organizaciones sin mecanismos escalables para diagnosticar el estado real de sus sitios y decidir dónde actuar primero.
+Actualmente, estándares internacionales como las \textit{Web Content Accessibility Guidelines} (WCAG), desarrolladas por el World Wide Web Consortium (W3C), establecen lineamientos orientados a construir plataformas digitales más inclusivas y accesibles \citep{w3c2023wcag22}. Sin embargo, los fallos de accesibilidad siguen siendo habituales en la Web moderna. En particular, el informe WebAIM Million 2026 reporta que el 95.9~\% de las páginas principales analizadas presentan errores de accesibilidad detectables automáticamente, con un promedio de 56.1 errores por sitio web \citep{webaim2026}. Esta persistencia se debe en gran medida a que el crecimiento y la complejidad de los ecosistemas digitales vuelven inviable la evaluación manual tradicional en tiempos, costos y cobertura, dejando a las organizaciones sin mecanismos escalables para diagnosticar de forma sistemática el estado real de sus sitios y priorizar dónde actuar primero.
 
-Para superar los límites de la revisión manual se emplean herramientas de auditoría automática como Lighthouse, WAVE, Pa11y y Axe, que inspeccionan la estructura y el código de las páginas de forma rápida y reproducible. Sin embargo, estas herramientas cubren solo una fracción de los criterios de las WCAG, no evalúan los aspectos que requieren criterio humano y difieren en los resultados y niveles de severidad que reportan \citep{alsaeedi2020comparing} \pendiente{(Fakrudeen, 2024; Adedoja, 2026)}. Apoyarse en un único evaluador o en métricas aisladas ofrece una visión parcial, por lo que integrar varios indicadores y aplicar aprendizaje no supervisado permite agrupar sitios según sus patrones de accesibilidad e identificar qué sitios y qué tipos de fallos requieren atención prioritaria.
+Para superar los límites de la revisión manual, se emplean herramientas de auditoría automáticas como Lighthouse, IBM Equal Access Checker y Pa11y, que inspeccionan la estructura y el código de forma rápida y reproducible. Sin embargo, estas herramientas cubren sólo una fracción de los criterios de las WCAG, no evalúan aspectos que requieren criterio humano y presentan diferencias en los resultados y niveles de severidad que reporta cada una. Apoyarse en un único evaluador o en métricas aisladas puede ofrecer una visión parcial o dispersa, por lo que integrar múltiples indicadores y aplicar técnicas de aprendizaje no supervisado resulta clave para agrupar sitios web según sus patrones de accesibilidad y determinar qué sitios o qué tipos de fallos requieren atención prioritaria.
 
-Ante este panorama, este trabajo propone un enfoque basado en ingeniería de datos y aprendizaje no supervisado para evaluar y agrupar sitios web según sus patrones de accesibilidad. A partir de métricas recolectadas con herramientas automáticas sobre 250 portales web de cinco sectores clave en Colombia (salud, comercio electrónico, financiero, tecnología y educación), se construye un conjunto de datos consolidado y alineado con los principios de las WCAG, y se aplican algoritmos de clustering para identificar perfiles de accesibilidad. Estos perfiles permiten derivar indicadores clave de desempeño y alimentar un tablero interactivo para comparar los sitios y orientar mejoras.
-
-Las contribuciones de este trabajo son tres: un \enfasis{conjunto de datos multiherramienta} de 250 sitios web colombianos con variables de definición operacional trazables a las reglas de cada herramienta; una \enfasis{comparación de algoritmos de clustering} sobre ese conjunto con métricas de validación interna; y una \enfasis{taxonomía de perfiles de accesibilidad} por sector, complementada con reglas de asociación entre fallos. El resto del artículo se organiza así: la \cref{sec:trabajos} revisa los trabajos relacionados; la \cref{sec:metodos} describe los materiales y métodos; la \cref{sec:resultados} presenta los resultados, que se discuten en la \cref{sec:discusion}; y la \cref{sec:conclusiones} expone las conclusiones y el trabajo futuro.
+Ante este panorama, este proyecto propone un enfoque basado en ingeniería de datos y aprendizaje no supervisado para evaluar y agrupar sitios web según sus patrones de accesibilidad. A partir de métricas recolectadas mediante herramientas automáticas sobre portales web de sectores clave en Colombia como salud, comercio electrónico, financiero, tecnología y educación, se construye un conjunto de datos consolidado alineado con los principios de las WCAG y se aplican algoritmos de clustering para identificar perfiles de accesibilidad. Estos grupos permiten derivar indicadores clave de desempeño (KPI) y alimentar un dashboard interactivo donde explorar detalles, comparar el desempeño de los sitios y obtener resultados concretos para orientar mejoras y análisis posteriores.
 
 %% =====================================================================
 %% 2. TRABAJOS RELACIONADOS
 %% =====================================================================
 \section{Trabajos relacionados}\label{sec:trabajos}
 
-\subsection{Estándares WCAG y contexto normativo}\label{sec:normativa}
+\subsection{Estandarización y contexto normativo de la accesibilidad web}\label{sec:normativa}
 
-Las WCAG organizan sus criterios de conformidad en cuatro principios: perceptible, operable, comprensible y robusto. La versión 2.2, publicada en 2023, añadió nueve criterios orientados sobre todo a la navegación por teclado, la interacción en dispositivos móviles y las personas con discapacidad cognitiva \citep{w3c2023wcag22}. Para evaluar un sitio completo, el W3C propone la metodología WCAG-EM, que define cómo seleccionar una muestra representativa de páginas \citep{w3c2014wcagem}.
-
-En paralelo, la presión regulatoria ha aumentado. En Estados Unidos, la actualización del Título II de la ADA exige a los gobiernos estatales y locales cumplir las WCAG 2.1 nivel AA \pendiente{(cita)}; en Argentina, la Ley 26.653 obliga a los organismos públicos a garantizar la accesibilidad de sus páginas web \citep{argentina2010ley26653}. En Colombia, la Ley 1618 de 2013 establece el derecho de las personas con discapacidad al acceso a la información y las comunicaciones \citep{colombia2013ley1618}, y la Resolución 1519 de 2020 del Ministerio de Tecnologías de la Información y las Comunicaciones fija los estándares de accesibilidad web para las entidades públicas \citep{mintic2020res1519}.
+La accesibilidad web no se rige por una única norma, sino por un conjunto de estándares que se complementan. El W3C, mediante su Iniciativa de Accesibilidad Web (WAI), mantiene varios: las pautas para herramientas de creación de contenido (ATAG) y las pautas para agentes de usuario como los navegadores (UAAG). Entre ellos, las \textit{Web Content Accessibility Guidelines} (WCAG) son la referencia principal de este trabajo. Estos estándares permiten definir, medir y exigir la accesibilidad, pero su impacto rara vez se ve: los fallos persisten en la gran mayoría de los sitios \citep{webaim2026}. Esa tensión se refleja en la investigación. \citet{alsaeedi2020comparing} propuso dos marcos basados en WCAG 2.0 para comparar herramientas (WAVE y SiteImprove) y puntuar la accesibilidad de páginas de inicio de universidades saudíes, y mostró que cada herramienta detecta errores distintos, por lo que una sola no basta para diagnosticar un sitio. Más allá de la detección automática, \citet{power2012guidelines} evaluaron 16 sitios web con 32 usuarios ciegos y encontraron que solo el 50.4~\% de los problemas que enfrentaron estaba cubierto por criterios de éxito de WCAG 2.0, lo que indica que cumplir las pautas no basta para garantizar una navegación sin barreras. Hallazgos como este han impulsado a complementar las auditorías técnicas con el análisis de la experiencia de las personas usuarias, lo que permite diagnósticos más completos y mejores propuestas de mejora.
 
 \subsection{Evaluaciones automatizadas con varias herramientas}\label{sec:multiherramienta}
 
@@ -594,12 +590,6 @@ Alsaeedi, A. (2020). Comparing web accessibility evaluation tools and evaluating
 \bibitem[Cali\'nski \& Harabasz(1974)]{calinski1974dendrite}
 Caliński, T., \& Harabasz, J. (1974). A dendrite method for cluster analysis. \textit{Communications in Statistics}, \textit{3}(1), 1--27. \url{https://doi.org/10.1080/03610927408827101}
 
-\bibitem[Congreso de la Nación Argentina(2010)]{argentina2010ley26653}
-Congreso de la Nación Argentina. (2010). \textit{Ley 26.653 de accesibilidad de la información en las páginas web}.
-
-\bibitem[Congreso de la República de Colombia(2013)]{colombia2013ley1618}
-Congreso de la República de Colombia. (2013). \textit{Ley Estatutaria 1618 de 2013, por medio de la cual se establecen las disposiciones para garantizar el pleno ejercicio de los derechos de las personas con discapacidad}.
-
 \bibitem[Davies \& Bouldin(1979)]{davies1979cluster}
 Davies, D. L., \& Bouldin, D. W. (1979). A cluster separation measure. \textit{IEEE Transactions on Pattern Analysis and Machine Intelligence}, \textit{PAMI-1}(2), 224--227. \url{https://doi.org/10.1109/TPAMI.1979.4766909}
 
@@ -621,11 +611,11 @@ Jolliffe, I. T., \& Cadima, J. (2016). Principal component analysis: A review an
 \bibitem[MacQueen(1967)]{macqueen1967methods}
 MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. En \textit{Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability} (Vol. 1, pp. 281--297). University of California Press.
 
-\bibitem[Ministerio de Tecnologías de la Información y las Comunicaciones(2020)]{mintic2020res1519}
-Ministerio de Tecnologías de la Información y las Comunicaciones. (2020). \textit{Resolución 1519 de 2020, por la cual se definen los estándares y directrices para publicar la información señalada en la Ley 1712 del 2014 y se definen los requisitos en materia de acceso a la información pública, accesibilidad web, seguridad digital y datos abiertos}.
-
 \bibitem[Pa11y(2026)]{pa11y2026}
 Pa11y. (2026). \textit{Pa11y: Your automated accessibility testing pal}. Consultado el 2 de diciembre de 2026, desde \url{https://pa11y.org/}
+
+\bibitem[Power et~al.(2012)]{power2012guidelines}
+Power, C., Freire, A. P., Petrie, H., \& Swallow, D. (2012). Guidelines are only half of the story: Accessibility problems encountered by blind users on the web. In \textit{Proceedings of the SIGCHI Conference on Human Factors in Computing Systems} (pp. 433--442). ACM. \url{https://doi.org/10.1145/2207676.2207736}
 
 \bibitem[Rousseeuw(1987)]{rousseeuw1987silhouettes}
 Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. \textit{Journal of Computational and Applied Mathematics}, \textit{20}, 53--65. \url{https://doi.org/10.1016/0377-0427(87)90125-7}
@@ -634,13 +624,10 @@ Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and 
 United Nations. (2006). \textit{Convention on the Rights of Persons with Disabilities}. Consultado el 2 de diciembre de 2026, desde \url{https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html}
 
 \bibitem[WebAIM(2026)]{webaim2026}
-WebAIM. (2026). \textit{The WebAIM Million: The 2026 report on the accessibility of the top 1,000,000 home pages}. Consultado el 2 de diciembre de 2026, desde \url{https://webaim.org/projects/million/}
+WebAIM. (2026). \textit{The WebAIM Million: The 2026 report on the accessibility of the top 1,000,000 home pages}. Retrieved May 2026, from \url{https://webaim.org/projects/million/}
 
 \bibitem[World Health Organization(2023)]{who2023disability}
-World Health Organization. (2023, 7 de marzo). \textit{Disability}. Consultado el 2 de diciembre de 2026, desde \url{https://www.who.int/news-room/fact-sheets/detail/disability-and-health}
-
-\bibitem[World Wide Web Consortium(2014)]{w3c2014wcagem}
-World Wide Web Consortium. (2014, 10 de julio). \textit{Website accessibility conformance evaluation methodology (WCAG-EM) 1.0}. Consultado el 2 de diciembre de 2026, desde \url{https://www.w3.org/TR/WCAG-EM/}
+World Health Organization. (2023). \textit{Disability and health}. Retrieved May 2026, from \url{https://www.who.int/news-room/fact-sheets/detail/disability-and-health}
 
 \bibitem[World Wide Web Consortium(2023)]{w3c2023wcag22}
 World Wide Web Consortium. (2023, 5 de octubre). \textit{Web content accessibility guidelines (WCAG) 2.2}. Consultado el 2 de diciembre de 2026, desde \url{https://www.w3.org/TR/WCAG22/}
