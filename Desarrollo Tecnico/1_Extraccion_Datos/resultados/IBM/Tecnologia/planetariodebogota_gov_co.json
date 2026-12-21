@@ -1,0 +1,2263 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.planetariodebogota.gov.co/",
+  "titulo": "Inicio | Planetario de Bogotá",
+  "elementos_dom": 774,
+  "fecha": "2026-12-16T04:50:12.595Z",
+  "conteos": {
+    "manual": 1,
+    "potentialviolation": 39,
+    "potentialrecommendation": 7,
+    "recommendation": 9,
+    "violation": 20
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 3482,
+        "width": 1920
+      },
+      "snippet": "<html style=\"height: auto;\" class=\"js js no-touch csstransforms3d csstransitions\" dir=\"ltr\" lang=\"es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Chtml%20style%3D%5C%22height%3A%20auto%3B%5C%22%20class%3D%5C%22js%20js%20no-touch%20csstransforms3d%20csstransitions%5C%22%20dir%3D%5C%22ltr%5C%22%20lang%3D%5C%22es%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[12]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 8,
+        "height": 19,
+        "width": 107
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.gov.co/home/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fhome%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 8,
+        "height": 19,
+        "width": 107
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.gov.co/home/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fhome%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 8,
+        "height": 19,
+        "width": 107
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.gov.co/home/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fhome%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 48,
+        "height": 79,
+        "width": 224
+      },
+      "snippet": "<a href=\"/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1519,
+        "top": 72,
+        "height": 23,
+        "width": 41
+      },
+      "snippet": "<a href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/a[1]/svg[1]",
+        "aria": "/document[1]/main[1]/banner[1]/link[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1532,
+        "top": 82,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg xml:space=\"preserve\" enable-background=\"new 0 0 16 16\" viewBox=\"0 0 16 16\" height=\"16px\" width=\"16px\" y=\"0px\" x=\"0px\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xml%3Aspace%3D%5C%22preserve%5C%22%20enable-background%3D%5C%22new%200%200%2016%2016%5C%22%20viewBox%3D%5C%220%200%2016%2016%5C%22%20height%3D%5C%2216px%5C%22%20width%3D%5C%2216px%5C%22%20y%3D%5C%220px%5C%22%20x%3D%5C%220px%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/banner[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 645,
+        "top": 54,
+        "height": 56,
+        "width": 776
+      },
+      "snippet": "<div role=\"navigation\" class=\"navbar navbar-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cdiv%20role%3D%5C%22navigation%5C%22%20class%3D%5C%22navbar%20navbar-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/nav[1]",
+        "aria": "/document[1]/main[1]/banner[1]/navigation[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 645,
+        "top": 54,
+        "height": 56,
+        "width": 776
+      },
+      "snippet": "<nav class=\"collapse collapsing navbar-collapse\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22collapse%20collapsing%20navbar-collapse%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 480,
+        "top": 143,
+        "height": 540,
+        "width": 959
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/programate/experiencia-planetario-charlas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fprogramate%2Fexperiencia-planetario-charlas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 480,
+        "top": 143,
+        "height": 540,
+        "width": 959
+      },
+      "snippet": "<img alt=\"cine_banner_02.jpg\" src=\"https://planetariodebogota.gov.co/sites/default/files/cine_banner_02.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20alt%3D%5C%22cine_banner_02.jpg%5C%22%20src%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fsites%2Fdefault%2Ffiles%2Fcine_banner_02.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 362,
+        "top": 965,
+        "height": 19,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-charlas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-charlas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[1]/a[1]",
+        "aria": "/document[1]/main[1]/heading[2]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 382,
+        "top": 971,
+        "height": 51,
+        "width": 235
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-charlas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-charlas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_content_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Heading element has no descriptive content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 382,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_content_exists.html#%7B%22message%22%3A%22Heading%20element%20has%20no%20descriptive%20content%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22heading_content_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_accessiblename_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_accessible_name",
+      "message": "Element <h2> with \"heading\" role has no accessible name",
+      "messageArgs": [
+        "h2",
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 382,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_accessiblename_exists.html#%7B%22message%22%3A%22Element%20%3Ch2%3E%20with%20%5C%22heading%5C%22%20role%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_accessible_name%22%2C%22ruleId%22%3A%22aria_accessiblename_exists%22%2C%22msgArgs%22%3A%5B%22h2%22%2C%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Del 1 de Dic al 30 de Dic' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Del 1 de Dic al 30 de Dic"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 382,
+        "top": 1036,
+        "height": 19,
+        "width": 256
+      },
+      "snippet": "<div class=\"box-ev-date\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Del%201%20de%20Dic%20al%2030%20de%20Dic'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22box-ev-date%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Del%201%20de%20Dic%20al%2030%20de%20Dic%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.89 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "1.89",
+        17,
+        400,
+        "#2e5481",
+        "#3d1c3a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 362,
+        "top": 849,
+        "height": 253,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-charlas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.89%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-charlas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.89%22%2C17%2C400%2C%22%232e5481%22%2C%22%233d1c3a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[6]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 662,
+        "top": 965,
+        "height": 19,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-un-viaje-luna\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-un-viaje-luna%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[1]/a[1]",
+        "aria": "/document[1]/main[1]/heading[4]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 682,
+        "top": 971,
+        "height": 51,
+        "width": 256
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-un-viaje-luna\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-un-viaje-luna%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_content_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Heading element has no descriptive content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 682,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_content_exists.html#%7B%22message%22%3A%22Heading%20element%20has%20no%20descriptive%20content%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22heading_content_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_accessiblename_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_accessible_name",
+      "message": "Element <h2> with \"heading\" role has no accessible name",
+      "messageArgs": [
+        "h2",
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 682,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_accessiblename_exists.html#%7B%22message%22%3A%22Element%20%3Ch2%3E%20with%20%5C%22heading%5C%22%20role%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_accessible_name%22%2C%22ruleId%22%3A%22aria_accessiblename_exists%22%2C%22msgArgs%22%3A%5B%22h2%22%2C%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Del 1 de Dic al 30 de Dic' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Del 1 de Dic al 30 de Dic"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 682,
+        "top": 1036,
+        "height": 19,
+        "width": 256
+      },
+      "snippet": "<div class=\"box-ev-date\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Del%201%20de%20Dic%20al%2030%20de%20Dic'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22box-ev-date%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Del%201%20de%20Dic%20al%2030%20de%20Dic%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.89 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "1.89",
+        17,
+        400,
+        "#2e5481",
+        "#3d1c3a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 662,
+        "top": 849,
+        "height": 253,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-un-viaje-luna\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.89%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-un-viaje-luna%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.89%22%2C17%2C400%2C%22%232e5481%22%2C%22%233d1c3a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 962,
+        "top": 965,
+        "height": 19,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-cient-fico-cat-strofes-c-smicas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-cient-fico-cat-strofes-c-smicas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[1]/a[1]",
+        "aria": "/document[1]/main[1]/heading[6]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 982,
+        "top": 971,
+        "height": 76,
+        "width": 229
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-cient-fico-cat-strofes-c-smicas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-cient-fico-cat-strofes-c-smicas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_content_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Heading element has no descriptive content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 982,
+        "top": 1061,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_content_exists.html#%7B%22message%22%3A%22Heading%20element%20has%20no%20descriptive%20content%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22heading_content_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_accessiblename_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_accessible_name",
+      "message": "Element <h2> with \"heading\" role has no accessible name",
+      "messageArgs": [
+        "h2",
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 982,
+        "top": 1061,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_accessiblename_exists.html#%7B%22message%22%3A%22Element%20%3Ch2%3E%20with%20%5C%22heading%5C%22%20role%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_accessible_name%22%2C%22ruleId%22%3A%22aria_accessiblename_exists%22%2C%22msgArgs%22%3A%5B%22h2%22%2C%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Del 2 de Dic al 29 de Dic' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Del 2 de Dic al 29 de Dic"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 982,
+        "top": 1061,
+        "height": 19,
+        "width": 256
+      },
+      "snippet": "<div class=\"box-ev-date\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Del%202%20de%20Dic%20al%2029%20de%20Dic'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22box-ev-date%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Del%202%20de%20Dic%20al%2029%20de%20Dic%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[9]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.89 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "1.89",
+        17,
+        400,
+        "#2e5481",
+        "#3d1c3a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 962,
+        "top": 849,
+        "height": 253,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/show-inmersivo-cient-fico-cat-strofes-c-smicas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.89%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fshow-inmersivo-cient-fico-cat-strofes-c-smicas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.89%22%2C17%2C400%2C%22%232e5481%22%2C%22%233d1c3a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[10]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1262,
+        "top": 965,
+        "height": 19,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-cine-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-cine-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[1]/a[1]",
+        "aria": "/document[1]/main[1]/heading[8]/link[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1282,
+        "top": 971,
+        "height": 51,
+        "width": 235
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-cine-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-cine-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_content_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Heading element has no descriptive content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1282,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_content_exists.html#%7B%22message%22%3A%22Heading%20element%20has%20no%20descriptive%20content%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22heading_content_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_accessiblename_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[2]/div[1]/h2[2]",
+        "aria": "/document[1]/main[1]/heading[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_accessible_name",
+      "message": "Element <h2> with \"heading\" role has no accessible name",
+      "messageArgs": [
+        "h2",
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1282,
+        "top": 1036,
+        "height": 0,
+        "width": 256
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_accessiblename_exists.html#%7B%22message%22%3A%22Element%20%3Ch2%3E%20with%20%5C%22heading%5C%22%20role%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_accessible_name%22%2C%22ruleId%22%3A%22aria_accessiblename_exists%22%2C%22msgArgs%22%3A%5B%22h2%22%2C%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Del 7 de Dic al 30 de Dic' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Del 7 de Dic al 30 de Dic"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1282,
+        "top": 1036,
+        "height": 19,
+        "width": 256
+      },
+      "snippet": "<div class=\"box-ev-date\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Del%207%20de%20Dic%20al%2030%20de%20Dic'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22box-ev-date%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Del%207%20de%20Dic%20al%2030%20de%20Dic%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.89 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "1.89",
+        17,
+        400,
+        "#2e5481",
+        "#3d1c3a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1262,
+        "top": 849,
+        "height": 253,
+        "width": 296
+      },
+      "snippet": "<a href=\"/programate/experiencia-planetario-cine-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.89%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fprogramate%2Fexperiencia-planetario-cine-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.89%22%2C17%2C400%2C%22%232e5481%22%2C%22%233d1c3a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Reseña' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Reseña"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 1419,
+        "height": 28,
+        "width": 71
+      },
+      "snippet": "<div class=\"news-tag position-absolute\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Rese%C3%B1a'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22news-tag%20position-absolute%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Rese%C3%B1a%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 1419,
+        "height": 191,
+        "width": 600
+      },
+      "snippet": "<a href=\"/noticia/errores-geniales-que-cambiaron-mundo-mario-livio\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fnoticia%2Ferrores-geniales-que-cambiaron-mundo-mario-livio%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Reseña' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Reseña"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 1419,
+        "height": 28,
+        "width": 71
+      },
+      "snippet": "<div class=\"news-tag position-absolute\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Rese%C3%B1a'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22news-tag%20position-absolute%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Rese%C3%B1a%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/span[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[13]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 1419,
+        "height": 218,
+        "width": 600
+      },
+      "snippet": "<a href=\"/noticia/bit-cora-del-universo-relevo-generacional-en-ojos-del-cosmos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fnoticia%2Fbit-cora-del-universo-relevo-generacional-en-ojos-del-cosmos%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[14]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1844,
+        "height": 676,
+        "width": 1200
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/programate/experiencia-planetario-charlas-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fprogramate%2Fexperiencia-planetario-charlas-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[14]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1844,
+        "height": 676,
+        "width": 1200
+      },
+      "snippet": "<img alt=\"cine_banner_02.jpg\" src=\"https://planetariodebogota.gov.co/sites/default/files/cine_banner_02.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20alt%3D%5C%22cine_banner_02.jpg%5C%22%20src%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fsites%2Fdefault%2Ffiles%2Fcine_banner_02.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[15]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1844,
+        "height": 668,
+        "width": 1200
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/programate/experiencia-planetario-cine-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fprogramate%2Fexperiencia-planetario-cine-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[15]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1844,
+        "height": 668,
+        "width": 1200
+      },
+      "snippet": "<img alt=\"cine_banner_01.jpg\" src=\"https://planetariodebogota.gov.co/sites/default/files/cine_banner_01.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20alt%3D%5C%22cine_banner_01.jpg%5C%22%20src%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fsites%2Fdefault%2Ffiles%2Fcine_banner_01.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 1864,
+        "height": 302,
+        "width": 570
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://idartesencasa.gov.co/arte-ciencia-y-tecnologia/libros/revista-cometa-cuarta-edicion\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fidartesencasa.gov.co%2Farte-ciencia-y-tecnologia%2Flibros%2Frevista-cometa-cuarta-edicion%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 1864,
+        "height": 302,
+        "width": 570
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://idartesencasa.gov.co/arte-ciencia-y-tecnologia/libros/revista-cometa-cuarta-edicion\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fidartesencasa.gov.co%2Farte-ciencia-y-tecnologia%2Flibros%2Frevista-cometa-cuarta-edicion%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 1864,
+        "height": 302,
+        "width": 570
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://idartesencasa.gov.co/arte-ciencia-y-tecnologia/libros/revista-cometa-cuarta-edicion\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fidartesencasa.gov.co%2Farte-ciencia-y-tecnologia%2Flibros%2Frevista-cometa-cuarta-edicion%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'EXPLORA Y APRENDE' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "EXPLORA Y APRENDE"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 1902,
+        "height": 100,
+        "width": 210
+      },
+      "snippet": "<div style=\"width: 22.2917%; height: 12%; top: 0%; left: 0%; display: flex;\" data-easeout=\"keep\" data-easein=\"fadeInUp\" data-stop=\"8000\" data-start=\"0\" data-height=\"72\" data-width=\"214\" data-y=\"0\" data-x=\"0\" class=\"md-object md-layer-4-0-0 textocaja fadeInUp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'EXPLORA%20Y%20APRENDE'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22width%3A%2022.2917%25%3B%20height%3A%2012%25%3B%20top%3A%200%25%3B%20left%3A%200%25%3B%20display%3A%20flex%3B%5C%22%20data-easeout%3D%5C%22keep%5C%22%20data-easein%3D%5C%22fadeInUp%5C%22%20data-stop%3D%5C%228000%5C%22%20data-start%3D%5C%220%5C%22%20data-height%3D%5C%2272%5C%22%20data-width%3D%5C%22214%5C%22%20data-y%3D%5C%220%5C%22%20data-x%3D%5C%220%5C%22%20class%3D%5C%22md-object%20md-layer-4-0-0%20textocaja%20fadeInUp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22EXPLORA%20Y%20APRENDE%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'REAPERTURA DEL MUSEO DEL ESPACIO' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "REAPERTURA DEL MUSEO DEL ESPACIO"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 2089,
+        "height": 100,
+        "width": 210
+      },
+      "snippet": "<div style=\"width: 10.4167%; height: 8.33333%; top: 0%; left: 0%; display: flex;\" data-easeout=\"keep\" data-easein=\"fadeInLeftBig\" data-stop=\"8000\" data-start=\"0\" data-height=\"50\" data-width=\"100\" data-y=\"0\" data-x=\"0\" class=\"md-object md-layer-8-0-0 textocaja fadeInLeftBig\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'REAPERTURA%20DEL%20MUSEO%20DEL%20ESPACIO'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22width%3A%2010.4167%25%3B%20height%3A%208.33333%25%3B%20top%3A%200%25%3B%20left%3A%200%25%3B%20display%3A%20flex%3B%5C%22%20data-easeout%3D%5C%22keep%5C%22%20data-easein%3D%5C%22fadeInLeftBig%5C%22%20data-stop%3D%5C%228000%5C%22%20data-start%3D%5C%220%5C%22%20data-height%3D%5C%2250%5C%22%20data-width%3D%5C%22100%5C%22%20data-y%3D%5C%220%5C%22%20data-x%3D%5C%220%5C%22%20class%3D%5C%22md-object%20md-layer-8-0-0%20textocaja%20fadeInLeftBig%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22REAPERTURA%20DEL%20MUSEO%20DEL%20ESPACIO%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[22]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 2051,
+        "height": 169,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/content/horarios-tarifas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fcontent%2Fhorarios-tarifas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[22]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 2051,
+        "height": 169,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/content/horarios-tarifas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fcontent%2Fhorarios-tarifas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[23]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1275,
+        "top": 1864,
+        "height": 124,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/node/148\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fnode%2F148%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[23]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1275,
+        "top": 1864,
+        "height": 124,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/node/148\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fnode%2F148%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'TIENDA DE SOUVENIRS' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "TIENDA DE SOUVENIRS"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1308,
+        "top": 1902,
+        "height": 100,
+        "width": 210
+      },
+      "snippet": "<div style=\"width: 10.4167%; height: 8.33333%; top: 0%; left: 0%; display: flex;\" data-easeout=\"keep\" data-easein=\"fadeInRight\" data-stop=\"8000\" data-start=\"0\" data-height=\"50\" data-width=\"100\" data-y=\"0\" data-x=\"0\" class=\"md-object md-layer-7-0-1 textocaja fadeInRight\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'TIENDA%20DE%20SOUVENIRS'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22width%3A%2010.4167%25%3B%20height%3A%208.33333%25%3B%20top%3A%200%25%3B%20left%3A%200%25%3B%20display%3A%20flex%3B%5C%22%20data-easeout%3D%5C%22keep%5C%22%20data-easein%3D%5C%22fadeInRight%5C%22%20data-stop%3D%5C%228000%5C%22%20data-start%3D%5C%220%5C%22%20data-height%3D%5C%2250%5C%22%20data-width%3D%5C%22100%5C%22%20data-y%3D%5C%220%5C%22%20data-x%3D%5C%220%5C%22%20class%3D%5C%22md-object%20md-layer-7-0-1%20textocaja%20fadeInRight%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22TIENDA%20DE%20SOUVENIRS%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'TALLERES Y CHARLAS' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "TALLERES Y CHARLAS"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1308,
+        "top": 2089,
+        "height": 100,
+        "width": 210
+      },
+      "snippet": "<div style=\"width: 10.4167%; height: 8.33333%; top: 0%; left: 0%; display: flex;\" data-easeout=\"keep\" data-easein=\"fadeInLeft\" data-stop=\"8000\" data-start=\"0\" data-height=\"50\" data-width=\"100\" data-y=\"0\" data-x=\"0\" class=\"md-object md-layer-6-0-0 textocaja fadeInLeft\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'TALLERES%20Y%20CHARLAS'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22width%3A%2010.4167%25%3B%20height%3A%208.33333%25%3B%20top%3A%200%25%3B%20left%3A%200%25%3B%20display%3A%20flex%3B%5C%22%20data-easeout%3D%5C%22keep%5C%22%20data-easein%3D%5C%22fadeInLeft%5C%22%20data-stop%3D%5C%228000%5C%22%20data-start%3D%5C%220%5C%22%20data-height%3D%5C%2250%5C%22%20data-width%3D%5C%22100%5C%22%20data-y%3D%5C%220%5C%22%20data-x%3D%5C%220%5C%22%20class%3D%5C%22md-object%20md-layer-6-0-0%20textocaja%20fadeInLeft%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22TALLERES%20Y%20CHARLAS%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[24]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1275,
+        "top": 2051,
+        "height": 169,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/programate/talleres\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fprogramate%2Ftalleres%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[24]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1275,
+        "top": 2051,
+        "height": 169,
+        "width": 270
+      },
+      "snippet": "<a href=\"https://planetariodebogota.gov.co/programate/talleres\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fprogramate%2Ftalleres%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/span[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'p A' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "p A"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 2633,
+        "height": 40,
+        "width": 1920
+      },
+      "snippet": "<div class=\"buttonBar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'p%20A'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22buttonBar%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22p%20A%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/span[1]/div[1]/span[4]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.20 with its background is less than the WCAG AA minimum requirements for text of size 30px and weight of 400",
+      "messageArgs": [
+        "1.20",
+        30,
+        400,
+        "#ffffff",
+        "#ebebeb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1862,
+        "top": 2639,
+        "height": 25,
+        "width": 49
+      },
+      "snippet": "<span title=\"view on YouTube\" class=\"mb_YTPUrl ytpicon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2030px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20title%3D%5C%22view%20on%20YouTube%5C%22%20class%3D%5C%22mb_YTPUrl%20ytpicon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.20%22%2C30%2C400%2C%22%23ffffff%22%2C%22%23ebebeb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/span[1]/div[1]/span[5]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.20 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 400",
+      "messageArgs": [
+        "1.20",
+        20,
+        400,
+        "#ffffff",
+        "#ebebeb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 300,
+        "top": 2639,
+        "height": 25,
+        "width": 20
+      },
+      "snippet": "<span class=\"mb_OnlyYT ytpicon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22mb_OnlyYT%20ytpicon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.20%22%2C20%2C400%2C%22%23ffffff%22%2C%22%23ebebeb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -280,
+        "top": 1897,
+        "height": 1180,
+        "width": 2481
+      },
+      "snippet": "<iframe unselectable=\"on\" src=\"https://www.youtube.com/embed/L924pK384PA?autoplay=0&modestbranding=1&controls=0&showinfo=0&rel=0&enablejsapi=1&version=3&playerapiid=mbYTP_YTP_1797396603476&origin=https%3A%2F%2Fwww.planetariodebogota.gov.co&allowfullscreen=true&wmode=transparent&iv_load_policy=3&html5=1&widgetid=1&forigin=https%3A%2F%2Fwww.planetariodebogota.gov.co%2F&aoriginsup=1&vf=1\" height=\"360\" width=\"640\" title=\"Promo Planetario 50 años\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" frameborder=\"0\" style=\"position: absolute; z-index: 0; width: 2480.8px; height: 1180px; top: 0px; left: 0px; overflow: hidden; opacity: 1; user-select: none; margin-top: -403.5px; margin-left: -280.4px; transition-property: opacity; transition-duration: 1000ms;\" class=\"playerBox\" id=\"mbYTP_YTP_1797396603476\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20unselectable%3D%5C%22on%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FL924pK384PA%3Fautoplay%3D0%26modestbranding%3D1%26controls%3D0%26showinfo%3D0%26rel%3D0%26enablejsapi%3D1%26version%3D3%26playerapiid%3DmbYTP_YTP_1797396603476%26origin%3Dhttps%253A%252F%252Fwww.planetariodebogota.gov.co%26allowfullscreen%3Dtrue%26wmode%3Dtransparent%26iv_load_policy%3D3%26html5%3D1%26widgetid%3D1%26forigin%3Dhttps%253A%252F%252Fwww.planetariodebogota.gov.co%252F%26aoriginsup%3D1%26vf%3D1%5C%22%20height%3D%5C%22360%5C%22%20width%3D%5C%22640%5C%22%20title%3D%5C%22Promo%20Planetario%2050%20a%C3%B1os%5C%22%20referrerpolicy%3D%5C%22strict-origin-when-cross-origin%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20style%3D%5C%22position%3A%20absolute%3B%20z-index%3A%200%3B%20width%3A%202480.8px%3B%20height%3A%201180px%3B%20top%3A%200px%3B%20left%3A%200px%3B%20overflow%3A%20hidden%3B%20opacity%3A%201%3B%20user-select%3A%20none%3B%20margin-top%3A%20-403.5px%3B%20margin-left%3A%20-280.4px%3B%20transition-property%3A%20opacity%3B%20transition-duration%3A%201000ms%3B%5C%22%20class%3D%5C%22playerBox%5C%22%20id%3D%5C%22mbYTP_YTP_1797396603476%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -280,
+        "top": 1897,
+        "height": 1180,
+        "width": 2481
+      },
+      "snippet": "<iframe unselectable=\"on\" src=\"https://www.youtube.com/embed/L924pK384PA?autoplay=0&modestbranding=1&controls=0&showinfo=0&rel=0&enablejsapi=1&version=3&playerapiid=mbYTP_YTP_1797396603476&origin=https%3A%2F%2Fwww.planetariodebogota.gov.co&allowfullscreen=true&wmode=transparent&iv_load_policy=3&html5=1&widgetid=1&forigin=https%3A%2F%2Fwww.planetariodebogota.gov.co%2F&aoriginsup=1&vf=1\" height=\"360\" width=\"640\" title=\"Promo Planetario 50 años\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" frameborder=\"0\" style=\"position: absolute; z-index: 0; width: 2480.8px; height: 1180px; top: 0px; left: 0px; overflow: hidden; opacity: 1; user-select: none; margin-top: -403.5px; margin-left: -280.4px; transition-property: opacity; transition-duration: 1000ms;\" class=\"playerBox\" id=\"mbYTP_YTP_1797396603476\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ciframe%20unselectable%3D%5C%22on%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FL924pK384PA%3Fautoplay%3D0%26modestbranding%3D1%26controls%3D0%26showinfo%3D0%26rel%3D0%26enablejsapi%3D1%26version%3D3%26playerapiid%3DmbYTP_YTP_1797396603476%26origin%3Dhttps%253A%252F%252Fwww.planetariodebogota.gov.co%26allowfullscreen%3Dtrue%26wmode%3Dtransparent%26iv_load_policy%3D3%26html5%3D1%26widgetid%3D1%26forigin%3Dhttps%253A%252F%252Fwww.planetariodebogota.gov.co%252F%26aoriginsup%3D1%26vf%3D1%5C%22%20height%3D%5C%22360%5C%22%20width%3D%5C%22640%5C%22%20title%3D%5C%22Promo%20Planetario%2050%20a%C3%B1os%5C%22%20referrerpolicy%3D%5C%22strict-origin-when-cross-origin%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20style%3D%5C%22position%3A%20absolute%3B%20z-index%3A%200%3B%20width%3A%202480.8px%3B%20height%3A%201180px%3B%20top%3A%200px%3B%20left%3A%200px%3B%20overflow%3A%20hidden%3B%20opacity%3A%201%3B%20user-select%3A%20none%3B%20margin-top%3A%20-403.5px%3B%20margin-left%3A%20-280.4px%3B%20transition-property%3A%20opacity%3B%20transition-duration%3A%201000ms%3B%5C%22%20class%3D%5C%22playerBox%5C%22%20id%3D%5C%22mbYTP_YTP_1797396603476%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[4]/div[1]/h1[1]",
+        "aria": "/document[1]/main[1]/heading[18]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        24,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 2410,
+        "height": 46,
+        "width": 1170
+      },
+      "snippet": "<h1 class=\"title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch1%20class%3D%5C%22title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/link[25]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 893,
+        "top": 2510,
+        "height": 31,
+        "width": 136
+      },
+      "snippet": "<a href=\"https://www.youtube.com/watch?v=L924pK384PA&feature=youtu.be\" class=\"btn-inverse sbtnf sbtnf-rounded sbtnf-icon-white sbtnf-icon-bg-black color\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DL924pK384PA%26feature%3Dyoutu.be%5C%22%20class%3D%5C%22btn-inverse%20sbtnf%20sbtnf-rounded%20sbtnf-icon-white%20sbtnf-icon-bg-black%20color%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[26]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 497,
+        "top": 3031,
+        "height": 40,
+        "width": 127
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://goo.gl/maps/YPFjjNZWDtYprftU6\" class=\"btn btn-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fgoo.gl%2Fmaps%2FYPFjjNZWDtYprftU6%5C%22%20class%3D%5C%22btn%20btn-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[4]/div[2]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[27]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 886,
+        "top": 3031,
+        "height": 40,
+        "width": 150
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://planetariodebogota.gov.co/content/horarios-tarifas\" class=\"btn btn-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fplanetariodebogota.gov.co%2Fcontent%2Fhorarios-tarifas%5C%22%20class%3D%5C%22btn%20btn-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[4]/div[2]/div[3]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[28]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1307,
+        "top": 3031,
+        "height": 40,
+        "width": 107
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://listas.idartes.gov.co/lists/?p=subscribe&id=1\" class=\"btn btn-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Flistas.idartes.gov.co%2Flists%2F%3Fp%3Dsubscribe%26id%3D1%5C%22%20class%3D%5C%22btn%20btn-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/footer[1]",
+        "aria": "/document[1]/main[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"contentinfo\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3111,
+        "height": 0,
+        "width": 1920
+      },
+      "snippet": "<footer>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22contentinfo%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cfooter%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_contentinfo_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"contentinfo\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3111,
+        "height": 371,
+        "width": 1920
+      },
+      "snippet": "<footer class=\"footer-planetario\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22contentinfo%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cfooter%20class%3D%5C%22footer-planetario%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_contentinfo_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Planetario de Bogotá Planetario de Bogotá' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Planetario de Bogotá Planetario de Bogotá"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 3183,
+        "height": 109,
+        "width": 370
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Planetario%20de%20Bogot%C3%A1%20Planetario%20de%20Bogot%C3%A1'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Planetario%20de%20Bogot%C3%A1%20Planetario%20de%20Bogot%C3%A1%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.06 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "3.06",
+        17,
+        400,
+        "#7f7f7f",
+        "#e1e1e1",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 3183,
+        "height": 109,
+        "width": 370
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.06%22%2C17%2C400%2C%22%237f7f7f%22%2C%22%23e1e1e1%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[3]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.06 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 700",
+      "messageArgs": [
+        "3.06",
+        17,
+        700,
+        "#7f7f7f",
+        "#e1e1e1",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 375,
+        "top": 3187,
+        "height": 19,
+        "width": 171
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.06%22%2C17%2C700%2C%22%237f7f7f%22%2C%22%23e1e1e1%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/p[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.06 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 400",
+      "messageArgs": [
+        "3.06",
+        17,
+        400,
+        "#7f7f7f",
+        "#e1e1e1",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 775,
+        "top": 3133,
+        "height": 300,
+        "width": 370
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.06%22%2C17%2C400%2C%22%237f7f7f%22%2C%22%23e1e1e1%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[12]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 668,
+        "top": 3459,
+        "height": 19,
+        "width": 586
+      },
+      "snippet": "<a title=\"Instituto Distrital de las Artes - Idartes\" target=\"_blank\" href=\"http://idartes.gov.co/es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Instituto%20Distrital%20de%20las%20Artes%20-%20Idartes%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fidartes.gov.co%2Fes%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 475,
+        "top": 990,
+        "height": 90,
+        "width": 970
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://cinematecadebogota.gov.co/node/4158\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fcinematecadebogota.gov.co%2Fnode%2F4158%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[3]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '×' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "×"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1425,
+        "top": 990,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<div class=\"x-banner\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%C3%97'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22x-banner%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%C3%97%22%5D%7D"
+    }
+  ]
+}

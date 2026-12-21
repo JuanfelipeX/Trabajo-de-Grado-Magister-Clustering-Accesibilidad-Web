@@ -1,0 +1,108 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Bésame en vivo - La radio apasionada de Colombia",
+  "url_final": "https://www.besame.fm/",
+  "fecha": "2026-12-16T10:39:28.192Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form method=\"get\" id=\"searchForm\" onsubmit=\"wpSearch(event);\">\n                            <i...</form>",
+      "selector": "#searchForm",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.I.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has role of \"button\" but does not have a name available to an accessibility API. Valid names are: element content, aria-label , aria-labelledby .",
+      "context": "<i role=\"button\" class=\"fa fa-search\"></i>",
+      "selector": "#searchForm > i:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input id=\"search\" type=\"search\" name=\"s\" placeholder=\"Buscar...\" value=\"\">",
+      "selector": "#search",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.I.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has role of \"button\" but does not have a name available to an accessibility API. Valid names are: element content, aria-label , aria-labelledby .",
+      "context": "<i role=\"button\" class=\"fa fa-close js-search\"></i>",
+      "selector": "#searchForm > i:nth-child(3)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a id=\"search-link\" href=\"https://www.besame.fm\"></a>",
+      "selector": "#search-link",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 3:1, but text in this element has a contrast ratio of 1:1. Recommendation:  change background to #212121.",
+      "context": "<noscript><img width=\"305\" height=\"110\" s...</noscript>",
+      "selector": "#nav > div > div > div:nth-child(2) > div > h1 > a > noscript",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input id=\"search_h\" type=\"search\" name=\"s\" placeholder=\"Buscar...\" value=\"\">",
+      "selector": "#search_h",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe loading=\"lazy\" src=\"about:blank\" width=\"993\" height=\"281\" frameborder=\"0\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" data-rocket-lazyload=\"fitvidscompatible\" data-lazy-src=\"https://www.prisacom.com/comunes/piecomun-v9/i-pie-comun-enlaces...",
+      "selector": "#capa-webs-grupo > div > iframe",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"http://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.besame.fm%2F\" id=\"facebook-btn\" target=\"_blank\" rel=\"noopener noreferrer\" alt=\"Facebook Share\"><i class=\"fa fa-facebook\"></i></a>",
+      "selector": "#facebook-btn",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://api.whatsapp.com/send?text=Inicio%20https%3A%2F%2Fwww.besame.fm%2F\" id=\"whatsapp-btn\" target=\"_blank\" rel=\"noopener noreferrer\" alt=\"WhatsApp Share\"><i class=\"fa fa-whatsapp\"></i></a>",
+      "selector": "#whatsapp-btn",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

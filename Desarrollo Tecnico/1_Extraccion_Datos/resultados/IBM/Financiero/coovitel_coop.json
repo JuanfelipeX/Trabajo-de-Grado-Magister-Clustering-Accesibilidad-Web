@@ -1,0 +1,2145 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://coovitel.coop/",
+  "titulo": "Inicio - COOVITEL",
+  "elementos_dom": 694,
+  "fecha": "2026-12-14T21:56:54.664Z",
+  "conteos": {
+    "potentialviolation": 41,
+    "manual": 3,
+    "potentialrecommendation": 11,
+    "recommendation": 8,
+    "violation": 11
+  },
+  "resultados": [
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 2296,
+        "width": 1920
+      },
+      "snippet": "<html class=\"js\" prefix=\"og: https://ogp.me/ns#\" lang=\"es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%20class%3D%5C%22js%5C%22%20prefix%3D%5C%22og%3A%20https%3A%2F%2Fogp.me%2Fns%23%5C%22%20lang%3D%5C%22es%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "meta_viewport_zoomable",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/meta[26]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_zoomable",
+      "message": "Confirm the 'meta[name=viewport]' with \" user-scalable=0\" can be zoomed by user",
+      "messageArgs": [
+        " user-scalable=0"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<meta content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" name=\"viewport\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/meta_viewport_zoomable.html#%7B%22message%22%3A%22Confirm%20the%20'meta%5Bname%3Dviewport%5D'%20with%20%5C%22%20user-scalable%3D0%5C%22%20can%20be%20zoomed%20by%20user%22%2C%22snippet%22%3A%22%3Cmeta%20content%3D%5C%22width%3Ddevice-width%2C%20initial-scale%3D1.0%2C%20maximum-scale%3D1.0%2C%20user-scalable%3D0%5C%22%20name%3D%5C%22viewport%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_zoomable%22%2C%22ruleId%22%3A%22meta_viewport_zoomable%22%2C%22msgArgs%22%3A%5B%22%20user-scalable%3D0%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '¡ Más de una razón para ser nuestro asociado!' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "¡ Más de una razón para ser nuestro asociado!"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 11,
+        "height": 33,
+        "width": 1140
+      },
+      "snippet": "<div id=\"et-info\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%C2%A1%20M%C3%A1s%20de%20una%20raz%C3%B3n%20para%20ser%20nuestro%20asociado!'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22et-info%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%C2%A1%20M%C3%A1s%20de%20una%20raz%C3%B3n%20para%20ser%20nuestro%20asociado!%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]",
+        "aria": "/document[1]/list[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 43,
+        "height": 83,
+        "width": 1140
+      },
+      "snippet": "<ul class=\"menu\" id=\"et-secondary-nav\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cul%20class%3D%5C%22menu%5C%22%20id%3D%5C%22et-secondary-nav%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 885,
+        "top": 49,
+        "height": 72,
+        "width": 300
+      },
+      "snippet": "<a href=\"https://coovitel.coop/sucursal-virtual/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fsucursal-virtual%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 394,
+        "top": 170,
+        "height": 18,
+        "width": 156
+      },
+      "snippet": "<a href=\"https://coovitel.coop/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner Discapacidad' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner Discapacidad"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(0px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow n2-ss-slide-52 n2-ss-slide-active\" data-title=\"Banner Discapacidad\" data-slide-public-id=\"1\" data-id=\"52\" data-slide-duration=\"0\" data-first=\"1\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner%20Discapacidad'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(0px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20n2-ss-slide-52%20n2-ss-slide-active%5C%22%20data-title%3D%5C%22Banner%20Discapacidad%5C%22%20data-slide-public-id%3D%5C%221%5C%22%20data-id%3D%5C%2252%5C%22%20data-slide-duration%3D%5C%220%5C%22%20data-first%3D%5C%221%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner%20Discapacidad%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/article[1]/note[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner Discapacidad' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner Discapacidad"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner%20Discapacidad'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner%20Discapacidad%22%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 20,
+        "top": 229,
+        "height": 580,
+        "width": 1880
+      },
+      "snippet": "<div class=\"n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-NC02e9oTknqm-inner\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-section-main-content%20n2-ss-layer-with-background%20n2-ss-layer-content%20n2-ow%20n-uc-NC02e9oTknqm-inner%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 618,
+        "height": 61,
+        "width": 491
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/wp-content/uploads/2026/11/Acuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F11%2FAcuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 618,
+        "height": 61,
+        "width": 491
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/wp-content/uploads/2026/11/Acuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F11%2FAcuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 618,
+        "height": 61,
+        "width": 491
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/wp-content/uploads/2026/11/Acuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F11%2FAcuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 618,
+        "height": 61,
+        "width": 491
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/wp-content/uploads/2026/11/Acuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F11%2FAcuerdo-Nro-377-de-2022-Modificacion-DEL-COMITE-Y-DEL-FONDO-DE-SOLIDARIDAD.pdf%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 116,
+        "top": 618,
+        "height": 61,
+        "width": 442
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/formulario-solicitud-hijos-con-discapacidad/\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fformulario-solicitud-hijos-con-discapacidad%2F%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 116,
+        "top": 618,
+        "height": 61,
+        "width": 442
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/formulario-solicitud-hijos-con-discapacidad/\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fformulario-solicitud-hijos-con-discapacidad%2F%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 116,
+        "top": 618,
+        "height": 61,
+        "width": 442
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/formulario-solicitud-hijos-con-discapacidad/\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fformulario-solicitud-hijos-con-discapacidad%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[3]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 116,
+        "top": 618,
+        "height": 61,
+        "width": 442
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/formulario-solicitud-hijos-con-discapacidad/\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fformulario-solicitud-hijos-con-discapacidad%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 116,
+        "top": 618,
+        "height": 61,
+        "width": 442
+      },
+      "snippet": "<a tabindex=\"0\" href=\"https://coovitel.coop/formulario-solicitud-hijos-con-discapacidad/\" target=\"_blank\" class=\"n2-style-045828099768d4ac603380a61391080a-heading  n2-ow \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fformulario-solicitud-hijos-con-discapacidad%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22n2-style-045828099768d4ac603380a61391080a-heading%20%20n2-ow%20%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/article[1]/generic[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner_PáginaWEB_NovedadCaída_23-11-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner_PáginaWEB_NovedadCaída_23-11-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-50\" data-title=\"Banner_PáginaWEB_NovedadCaída_23-11-2026\" aria-hidden=\"true\" data-slide-public-id=\"2\" data-id=\"50\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner_P%C3%A1ginaWEB_NovedadCa%C3%ADda_23-11-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-50%5C%22%20data-title%3D%5C%22Banner_P%C3%A1ginaWEB_NovedadCa%C3%ADda_23-11-2026%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%222%5C%22%20data-id%3D%5C%2250%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner_P%C3%A1ginaWEB_NovedadCa%C3%ADda_23-11-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/article[1]/generic[11]/note[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner_PáginaWEB_NovedadCaída_23-11-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner_PáginaWEB_NovedadCaída_23-11-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner_P%C3%A1ginaWEB_NovedadCa%C3%ADda_23-11-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner_P%C3%A1ginaWEB_NovedadCa%C3%ADda_23-11-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]",
+        "aria": "/document[1]/article[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'banner-regalos-actualizado' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "banner-regalos-actualizado"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-47\" data-force-pointer=\"\" data-n2click=\"url\" data-target=\"_blank\" role=\"button\" tabindex=\"-1\" data-href=\"https://fidelizacion.coovitel.coop/\" data-haslink=\"1\" data-title=\"banner-regalos-actualizado\" aria-hidden=\"true\" data-slide-public-id=\"3\" data-id=\"47\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'banner-regalos-actualizado'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-47%5C%22%20data-force-pointer%3D%5C%22%5C%22%20data-n2click%3D%5C%22url%5C%22%20data-target%3D%5C%22_blank%5C%22%20role%3D%5C%22button%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-href%3D%5C%22https%3A%2F%2Ffidelizacion.coovitel.coop%2F%5C%22%20data-haslink%3D%5C%221%5C%22%20data-title%3D%5C%22banner-regalos-actualizado%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%223%5C%22%20data-id%3D%5C%2247%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22banner-regalos-actualizado%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]",
+        "aria": "/document[1]/article[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'banner-regalos-actualizado' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "banner-regalos-actualizado"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'banner-regalos-actualizado'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22banner-regalos-actualizado%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]",
+        "aria": "/document[1]/article[1]/generic[12]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner-web' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner-web"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-46\" data-title=\"Banner-web\" aria-hidden=\"true\" data-slide-public-id=\"4\" data-id=\"46\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner-web'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-46%5C%22%20data-title%3D%5C%22Banner-web%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%224%5C%22%20data-id%3D%5C%2246%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner-web%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]",
+        "aria": "/document[1]/article[1]/generic[12]/note[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner-web' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner-web"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner-web'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner-web%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]",
+        "aria": "/document[1]/article[1]/generic[13]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'banner_reglamento-407' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "banner_reglamento-407"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-44\" data-title=\"banner_reglamento-407\" aria-hidden=\"true\" data-slide-public-id=\"5\" data-id=\"44\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'banner_reglamento-407'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-44%5C%22%20data-title%3D%5C%22banner_reglamento-407%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%225%5C%22%20data-id%3D%5C%2244%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22banner_reglamento-407%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]",
+        "aria": "/document[1]/article[1]/generic[13]/note[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'banner_reglamento-407' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "banner_reglamento-407"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'banner_reglamento-407'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22banner_reglamento-407%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]",
+        "aria": "/document[1]/article[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner_ASCOOP' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner_ASCOOP"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-43\" data-force-pointer=\"\" data-n2click=\"url\" data-target=\"_blank\" role=\"button\" tabindex=\"-1\" data-href=\"https://coovitel.coop/wp-content/uploads/2026/10/Asistencia-ASCOOP.mp4\" data-haslink=\"1\" data-title=\"Banner_ASCOOP\" aria-hidden=\"true\" data-slide-public-id=\"6\" data-id=\"43\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner_ASCOOP'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-43%5C%22%20data-force-pointer%3D%5C%22%5C%22%20data-n2click%3D%5C%22url%5C%22%20data-target%3D%5C%22_blank%5C%22%20role%3D%5C%22button%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F10%2FAsistencia-ASCOOP.mp4%5C%22%20data-haslink%3D%5C%221%5C%22%20data-title%3D%5C%22Banner_ASCOOP%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%226%5C%22%20data-id%3D%5C%2243%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner_ASCOOP%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]",
+        "aria": "/document[1]/article[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Banner_ASCOOP' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Banner_ASCOOP"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Banner_ASCOOP'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Banner_ASCOOP%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[7]",
+        "aria": "/document[1]/article[1]/generic[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Canales crédito de vehículo COOVITEL OLX V.3 (1)' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Canales crédito de vehículo COOVITEL OLX V.3 (1)"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-41\" data-title=\"Canales crédito de vehículo COOVITEL OLX V.3 (1)\" aria-hidden=\"true\" data-slide-public-id=\"7\" data-id=\"41\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Canales%20cre%CC%81dito%20de%20vehi%CC%81culo%20COOVITEL%20OLX%20V.3%20(1)'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-41%5C%22%20data-title%3D%5C%22Canales%20cre%CC%81dito%20de%20vehi%CC%81culo%20COOVITEL%20OLX%20V.3%20(1)%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%227%5C%22%20data-id%3D%5C%2241%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Canales%20cre%CC%81dito%20de%20vehi%CC%81culo%20COOVITEL%20OLX%20V.3%20(1)%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[7]/div[1]",
+        "aria": "/document[1]/article[1]/generic[14]/note[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Canales crédito de vehículo COOVITEL OLX V.3 (1)' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Canales crédito de vehículo COOVITEL OLX V.3 (1)"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Canales%20cre%CC%81dito%20de%20vehi%CC%81culo%20COOVITEL%20OLX%20V.3%20(1)'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Canales%20cre%CC%81dito%20de%20vehi%CC%81culo%20COOVITEL%20OLX%20V.3%20(1)%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[8]",
+        "aria": "/document[1]/article[1]/generic[15]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '28-05-2026_RiesgodeSuplantaciónBanner_V3' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "28-05-2026_RiesgodeSuplantaciónBanner_V3"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-28\" data-title=\"28-05-2026_RiesgodeSuplantaciónBanner_V3\" aria-hidden=\"true\" data-slide-public-id=\"8\" data-id=\"28\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'28-05-2026_RiesgodeSuplantacio%CC%81nBanner_V3'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-28%5C%22%20data-title%3D%5C%2228-05-2026_RiesgodeSuplantacio%CC%81nBanner_V3%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%228%5C%22%20data-id%3D%5C%2228%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2228-05-2026_RiesgodeSuplantacio%CC%81nBanner_V3%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[8]/div[1]",
+        "aria": "/document[1]/article[1]/generic[15]/note[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '28-05-2026_RiesgodeSuplantaciónBanner_V3' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "28-05-2026_RiesgodeSuplantaciónBanner_V3"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"-1\" class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'28-05-2026_RiesgodeSuplantacio%CC%81nBanner_V3'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2228-05-2026_RiesgodeSuplantacio%CC%81nBanner_V3%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[9]",
+        "aria": "/document[1]/article[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'BannerVideoGestión_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "BannerVideoGestión_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-21\" data-force-pointer=\"\" data-n2click=\"url\" role=\"button\" tabindex=\"-1\" data-href=\"https://informedegestion2025video.coovitel.coop/\" data-haslink=\"1\" data-title=\"BannerVideoGestión_V1_04-05-2026\" aria-hidden=\"true\" data-slide-public-id=\"9\" data-id=\"21\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'BannerVideoGestio%CC%81n_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-21%5C%22%20data-force-pointer%3D%5C%22%5C%22%20data-n2click%3D%5C%22url%5C%22%20role%3D%5C%22button%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-href%3D%5C%22https%3A%2F%2Finformedegestion2025video.coovitel.coop%2F%5C%22%20data-haslink%3D%5C%221%5C%22%20data-title%3D%5C%22BannerVideoGestio%CC%81n_V1_04-05-2026%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%229%5C%22%20data-id%3D%5C%2221%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22BannerVideoGestio%CC%81n_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[9]/div[1]",
+        "aria": "/document[1]/article[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'BannerVideoGestión_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "BannerVideoGestión_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'BannerVideoGestio%CC%81n_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22BannerVideoGestio%CC%81n_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[10]",
+        "aria": "/document[1]/article[1]/button[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'BannerInformeGestión_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "BannerInformeGestión_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-20\" data-force-pointer=\"\" data-n2click=\"url\" role=\"button\" tabindex=\"-1\" data-href=\"https://coovitel.coop/wp-content/uploads/2026/10/INFORME-DE-GESTION-2025-AJUSTES-06-OCTUBRE-DIGITAL.pdf\" data-haslink=\"1\" data-title=\"BannerInformeGestión_V1_04-05-2026\" aria-hidden=\"true\" data-slide-public-id=\"10\" data-id=\"20\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'BannerInformeGestio%CC%81n_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-20%5C%22%20data-force-pointer%3D%5C%22%5C%22%20data-n2click%3D%5C%22url%5C%22%20role%3D%5C%22button%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F10%2FINFORME-DE-GESTION-2025-AJUSTES-06-OCTUBRE-DIGITAL.pdf%5C%22%20data-haslink%3D%5C%221%5C%22%20data-title%3D%5C%22BannerInformeGestio%CC%81n_V1_04-05-2026%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%2210%5C%22%20data-id%3D%5C%2220%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22BannerInformeGestio%CC%81n_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[10]/div[1]",
+        "aria": "/document[1]/article[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'BannerInformeGestión_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "BannerInformeGestión_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'BannerInformeGestio%CC%81n_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22BannerInformeGestio%CC%81n_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[11]",
+        "aria": "/document[1]/article[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'ComunicaciónBannerCalificadora_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "ComunicaciónBannerCalificadora_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div style=\"transform: translate3d(-100000px, 0px, 0px); width: 1920px; height: 600px;\" class=\"n2-ss-slide n2-ow  n2-ss-slide-22\" data-force-pointer=\"\" data-n2click=\"url\" role=\"button\" tabindex=\"-1\" data-href=\"https://coovitel.coop/wp-content/uploads/2026/04/Comunicado-de-prensa-coovitel-Fortaleza.pdf\" data-haslink=\"1\" data-title=\"ComunicaciónBannerCalificadora_V1_04-05-2026\" aria-hidden=\"true\" data-slide-public-id=\"11\" data-id=\"22\" data-slide-duration=\"0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Comunicacio%CC%81nBannerCalificadora_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22transform%3A%20translate3d(-100000px%2C%200px%2C%200px)%3B%20width%3A%201920px%3B%20height%3A%20600px%3B%5C%22%20class%3D%5C%22n2-ss-slide%20n2-ow%20%20n2-ss-slide-22%5C%22%20data-force-pointer%3D%5C%22%5C%22%20data-n2click%3D%5C%22url%5C%22%20role%3D%5C%22button%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F04%2FComunicado-de-prensa-coovitel-Fortaleza.pdf%5C%22%20data-haslink%3D%5C%221%5C%22%20data-title%3D%5C%22Comunicacio%CC%81nBannerCalificadora_V1_04-05-2026%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-public-id%3D%5C%2211%5C%22%20data-id%3D%5C%2222%5C%22%20data-slide-duration%3D%5C%220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Comunicacio%CC%81nBannerCalificadora_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[11]/div[1]",
+        "aria": "/document[1]/article[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'ComunicaciónBannerCalificadora_V1_04-05-2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "ComunicaciónBannerCalificadora_V1_04-05-2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -100000,
+        "top": 219,
+        "height": 600,
+        "width": 1920
+      },
+      "snippet": "<div class=\"n2-ss-slide--focus\" role=\"note\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Comunicacio%CC%81nBannerCalificadora_V1_04-05-2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22n2-ss-slide--focus%5C%22%20role%3D%5C%22note%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Comunicacio%CC%81nBannerCalificadora_V1_04-05-2026%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/article[1]/button[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1869,
+        "top": 234,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<div tabindex=\"0\" data-play-label=\"Iniciar reproducción automática\" data-pause-label=\"Pausar reproducción automática\" aria-label=\"Pausar reproducción automática\" role=\"button\" class=\"n2-ss-widget n2-style-228b666d236736f6d904cf8066b78129-heading nextend-autoplay n2-ow-all nextend-autoplay-image\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20data-play-label%3D%5C%22Iniciar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20data-pause-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20aria-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-228b666d236736f6d904cf8066b78129-heading%20nextend-autoplay%20n2-ow-all%20nextend-autoplay-image%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/article[1]/button[6]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1869,
+        "top": 234,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<div tabindex=\"0\" data-play-label=\"Iniciar reproducción automática\" data-pause-label=\"Pausar reproducción automática\" aria-label=\"Pausar reproducción automática\" role=\"button\" class=\"n2-ss-widget n2-style-228b666d236736f6d904cf8066b78129-heading nextend-autoplay n2-ow-all nextend-autoplay-image\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20data-play-label%3D%5C%22Iniciar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20data-pause-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20aria-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-228b666d236736f6d904cf8066b78129-heading%20nextend-autoplay%20n2-ow-all%20nextend-autoplay-image%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/article[1]/button[6]"
+      },
+      "ruleTime": 154,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1869,
+        "top": 234,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<div tabindex=\"0\" data-play-label=\"Iniciar reproducción automática\" data-pause-label=\"Pausar reproducción automática\" aria-label=\"Pausar reproducción automática\" role=\"button\" class=\"n2-ss-widget n2-style-228b666d236736f6d904cf8066b78129-heading nextend-autoplay n2-ow-all nextend-autoplay-image\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20data-play-label%3D%5C%22Iniciar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20data-pause-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20aria-label%3D%5C%22Pausar%20reproducci%C3%B3n%20autom%C3%A1tica%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-228b666d236736f6d904cf8066b78129-heading%20nextend-autoplay%20n2-ow-all%20nextend-autoplay-image%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/article[1]/button[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 504,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<div tabindex=\"0\" aria-label=\"previous arrow\" role=\"button\" id=\"n2-ss-4-arrow-previous\" data-hide-mobileportrait=\"1\" class=\"n2-ss-widget n2-style-97f7ea221aedcbf3bc6569120c540fba-heading nextend-arrow n2-ow-all nextend-arrow-previous  nextend-arrow-animated-fade\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22previous%20arrow%5C%22%20role%3D%5C%22button%5C%22%20id%3D%5C%22n2-ss-4-arrow-previous%5C%22%20data-hide-mobileportrait%3D%5C%221%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-97f7ea221aedcbf3bc6569120c540fba-heading%20nextend-arrow%20n2-ow-all%20nextend-arrow-previous%20%20nextend-arrow-animated-fade%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/article[1]/button[7]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 504,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<div tabindex=\"0\" aria-label=\"previous arrow\" role=\"button\" id=\"n2-ss-4-arrow-previous\" data-hide-mobileportrait=\"1\" class=\"n2-ss-widget n2-style-97f7ea221aedcbf3bc6569120c540fba-heading nextend-arrow n2-ow-all nextend-arrow-previous  nextend-arrow-animated-fade\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22previous%20arrow%5C%22%20role%3D%5C%22button%5C%22%20id%3D%5C%22n2-ss-4-arrow-previous%5C%22%20data-hide-mobileportrait%3D%5C%221%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-97f7ea221aedcbf3bc6569120c540fba-heading%20nextend-arrow%20n2-ow-all%20nextend-arrow-previous%20%20nextend-arrow-animated-fade%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/article[1]/button[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1875,
+        "top": 504,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<div tabindex=\"0\" aria-label=\"next arrow\" role=\"button\" id=\"n2-ss-4-arrow-next\" data-hide-mobileportrait=\"1\" class=\"n2-ss-widget n2-style-97f7ea221aedcbf3bc6569120c540fba-heading nextend-arrow n2-ow-all nextend-arrow-next  nextend-arrow-animated-fade\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22next%20arrow%5C%22%20role%3D%5C%22button%5C%22%20id%3D%5C%22n2-ss-4-arrow-next%5C%22%20data-hide-mobileportrait%3D%5C%221%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-97f7ea221aedcbf3bc6569120c540fba-heading%20nextend-arrow%20n2-ow-all%20nextend-arrow-next%20%20nextend-arrow-animated-fade%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ss3-force-full-width[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/article[1]/button[8]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1875,
+        "top": 504,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<div tabindex=\"0\" aria-label=\"next arrow\" role=\"button\" id=\"n2-ss-4-arrow-next\" data-hide-mobileportrait=\"1\" class=\"n2-ss-widget n2-style-97f7ea221aedcbf3bc6569120c540fba-heading nextend-arrow n2-ow-all nextend-arrow-next  nextend-arrow-animated-fade\" style=\"--widget-offset:15px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22next%20arrow%5C%22%20role%3D%5C%22button%5C%22%20id%3D%5C%22n2-ss-4-arrow-next%5C%22%20data-hide-mobileportrait%3D%5C%221%5C%22%20class%3D%5C%22n2-ss-widget%20n2-style-97f7ea221aedcbf3bc6569120c540fba-heading%20nextend-arrow%20n2-ow-all%20nextend-arrow-next%20%20nextend-arrow-animated-fade%5C%22%20style%3D%5C%22--widget-offset%3A15px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/article[1]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 835,
+        "height": 20,
+        "width": 1080
+      },
+      "snippet": "<p style=\"text-align: center;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22text-align%3A%20center%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/span[1]/img[1]",
+        "aria": "/document[1]/article[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 925,
+        "height": 511,
+        "width": 908
+      },
+      "snippet": "<img data-ll-status=\"loaded\" srcset=\"https://coovitel.coop/wp-content/uploads/2026/03/Comunicacion-Canales-de-Contacto_17-03-2026_V.1.png 1920w, https://coovitel.coop/wp-content/uploads/2026/03/Comunicacion-Canales-de-Contacto_17-03-2026_V.1-1280x720.png 1280w, https://coovitel.coop/wp-content/uploads/2026/03/Comunicacion-Canales-de-Contacto_17-03-2026_V.1-980x551.png 980w, https://coovitel.coop/wp-content/uploads/2026/03/Comunicacion-Canales-de-Contacto_17-03-2026_V.1-480x270.png 480w\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw\" class=\"wp-image-6634 lazyloaded\" title=\"Comunicación Canales de Contacto_17-03-2026_V.1.\" alt=\"\" src=\"https://coovitel.coop/wp-content/uploads/2026/03/Comunicacion-Canales-de-Contacto_17-03-2026_V.1.png\" height=\"1080\" width=\"1920\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20data-ll-status%3D%5C%22loaded%5C%22%20srcset%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F03%2FComunicacion-Canales-de-Contacto_17-03-2026_V.1.png%201920w%2C%20https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F03%2FComunicacion-Canales-de-Contacto_17-03-2026_V.1-1280x720.png%201280w%2C%20https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F03%2FComunicacion-Canales-de-Contacto_17-03-2026_V.1-980x551.png%20980w%2C%20https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F03%2FComunicacion-Canales-de-Contacto_17-03-2026_V.1-480x270.png%20480w%5C%22%20sizes%3D%5C%22(min-width%3A%200px)%20and%20(max-width%3A%20480px)%20480px%2C%20(min-width%3A%20481px)%20and%20(max-width%3A%20980px)%20980px%2C%20(min-width%3A%20981px)%20and%20(max-width%3A%201280px)%201280px%2C%20(min-width%3A%201281px)%201920px%2C%20100vw%5C%22%20class%3D%5C%22wp-image-6634%20lazyloaded%5C%22%20title%3D%5C%22Comunicacio%CC%81n%20Canales%20de%20Contacto_17-03-2026_V.1.%5C%22%20alt%3D%5C%22%5C%22%20src%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F03%2FComunicacion-Canales-de-Contacto_17-03-2026_V.1.png%5C%22%20height%3D%5C%221080%5C%22%20width%3D%5C%221920%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/span[1]/img[1]",
+        "aria": "/document[1]/article[1]/img[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1217,
+        "top": 925,
+        "height": 624,
+        "width": 499
+      },
+      "snippet": "<img data-ll-status=\"loaded\" srcset=\"https://coovitel.coop/wp-content/uploads/2026/05/ComunicacionCalificadoraP.Natural_V2_20-04-2026.webp 1080w, https://coovitel.coop/wp-content/uploads/2026/05/ComunicacionCalificadoraP.Natural_V2_20-04-2026-980x1225.webp 980w, https://coovitel.coop/wp-content/uploads/2026/05/ComunicacionCalificadoraP.Natural_V2_20-04-2026-480x600.webp 480w\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1080px, 100vw\" class=\"wp-image-6677 lazyloaded\" title=\"ComunicaciónCalificadoraP.Natural_V2_20-04-2026\" alt=\"\" src=\"https://coovitel.coop/wp-content/uploads/2026/05/ComunicacionCalificadoraP.Natural_V2_20-04-2026.webp\" height=\"1350\" width=\"1080\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20data-ll-status%3D%5C%22loaded%5C%22%20srcset%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F05%2FComunicacionCalificadoraP.Natural_V2_20-04-2026.webp%201080w%2C%20https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F05%2FComunicacionCalificadoraP.Natural_V2_20-04-2026-980x1225.webp%20980w%2C%20https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F05%2FComunicacionCalificadoraP.Natural_V2_20-04-2026-480x600.webp%20480w%5C%22%20sizes%3D%5C%22(min-width%3A%200px)%20and%20(max-width%3A%20480px)%20480px%2C%20(min-width%3A%20481px)%20and%20(max-width%3A%20980px)%20980px%2C%20(min-width%3A%20981px)%201080px%2C%20100vw%5C%22%20class%3D%5C%22wp-image-6677%20lazyloaded%5C%22%20title%3D%5C%22Comunicacio%CC%81nCalificadoraP.Natural_V2_20-04-2026%5C%22%20alt%3D%5C%22%5C%22%20src%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fwp-content%2Fuploads%2F2026%2F05%2FComunicacionCalificadoraP.Natural_V2_20-04-2026.webp%5C%22%20height%3D%5C%221350%5C%22%20width%3D%5C%221080%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_misuse",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"contentinfo\" role is present without an element with \"main\" role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1603,
+        "height": 693,
+        "width": 1920
+      },
+      "snippet": "<footer class=\"et-l et-l--footer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_misuse.html#%7B%22message%22%3A%22Element%20with%20%5C%22contentinfo%5C%22%20role%20is%20present%20without%20an%20element%20with%20%5C%22main%5C%22%20role%22%2C%22snippet%22%3A%22%3Cfooter%20class%3D%5C%22et-l%20et-l--footer%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_contentinfo_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 1746,
+        "height": 18,
+        "width": 126
+      },
+      "snippet": "<a href=\"https://coovitel.coop/contacto/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fcontacto%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/p[2]/span[9]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[9]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 1785,
+        "height": 14,
+        "width": 74
+      },
+      "snippet": "<a style=\"color: #ffffff;\" href=\"https://coovitel.coop/crediseguros/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3A%20%23ffffff%3B%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fcrediseguros%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/p[2]/span[10]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[10]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 1799,
+        "height": 14,
+        "width": 106
+      },
+      "snippet": "<a style=\"color: #ffffff;\" href=\"https://coovitel.coop/compra-de-cartera/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3A%20%23ffffff%3B%5C%22%20href%3D%5C%22https%3A%2F%2Fcoovitel.coop%2Fcompra-de-cartera%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 610,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://confecoop.coop/home/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fconfecoop.coop%2Fhome%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 610,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://confecoop.coop/home/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fconfecoop.coop%2Fhome%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 800,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://ascoop.coop/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fascoop.coop%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 800,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://ascoop.coop/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fascoop.coop%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[4]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 990,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.fogacoop.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fogacoop.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[4]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 990,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.fogacoop.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fogacoop.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[5]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1180,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://www.supersolidaria.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fwww.supersolidaria.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/footer[1]/div[1]/div[2]/div[3]/div[5]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1180,
+        "top": 2122,
+        "height": 150,
+        "width": 131
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://www.supersolidaria.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fwww.supersolidaria.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10,
+        "top": 1020,
+        "height": 50,
+        "width": 50
+      },
+      "snippet": "<svg viewBox=\"0 0 1024 1024\" height=\"50px\" width=\"50px\" style=\"pointer-events:none; display:block; height:50px; width:50px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20viewBox%3D%5C%220%200%201024%201024%5C%22%20height%3D%5C%2250px%5C%22%20width%3D%5C%2250px%5C%22%20style%3D%5C%22pointer-events%3Anone%3B%20display%3Ablock%3B%20height%3A50px%3B%20width%3A50px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/summary[1]",
+        "aria": "/document[1]/group[1]"
+      },
+      "ruleTime": 174,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1843,
+        "top": 883,
+        "height": 67,
+        "width": 67
+      },
+      "snippet": "<summary aria-label=\"Abrir opciones de AvalPay\" class=\"btn-flotante2 btn-float\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Csummary%20aria-label%3D%5C%22Abrir%20opciones%20de%20AvalPay%5C%22%20class%3D%5C%22btn-flotante2%20btn-float%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/div[1]",
+        "aria": "/document[1]/group[1]/menu[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1678,
+        "top": 834,
+        "height": 106,
+        "width": 232
+      },
+      "snippet": "<div aria-label=\"Opciones de AvalPay\" role=\"menu\" class=\"avalpay-choice-menu\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Opciones%20de%20AvalPay%5C%22%20role%3D%5C%22menu%5C%22%20class%3D%5C%22avalpay-choice-menu%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_keyboard_handler_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/div[1]",
+        "aria": "/document[1]/group[1]/menu[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_keyboard_access",
+      "message": "Verify the <div> element with \"menu\" role has keyboard access",
+      "messageArgs": [
+        "div",
+        "menu"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1678,
+        "top": 834,
+        "height": 106,
+        "width": 232
+      },
+      "snippet": "<div aria-label=\"Opciones de AvalPay\" role=\"menu\" class=\"avalpay-choice-menu\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_keyboard_handler_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cdiv%3E%20element%20with%20%5C%22menu%5C%22%20role%20has%20keyboard%20access%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Opciones%20de%20AvalPay%5C%22%20role%3D%5C%22menu%5C%22%20class%3D%5C%22avalpay-choice-menu%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_keyboard_access%22%2C%22ruleId%22%3A%22aria_keyboard_handler_exists%22%2C%22msgArgs%22%3A%5B%22div%22%2C%22menu%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/div[1]",
+        "aria": "/document[1]/group[1]/menu[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"menu\" role has more than one tabbable element",
+      "messageArgs": [
+        "menu"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1678,
+        "top": 834,
+        "height": 106,
+        "width": 232
+      },
+      "snippet": "<div aria-label=\"Opciones de AvalPay\" role=\"menu\" class=\"avalpay-choice-menu\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22menu%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Opciones%20de%20AvalPay%5C%22%20role%3D%5C%22menu%5C%22%20class%3D%5C%22avalpay-choice-menu%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22menu%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/div[1]/a[1]",
+        "aria": "/document[1]/group[1]/menu[1]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1687,
+        "top": 843,
+        "height": 44,
+        "width": 214
+      },
+      "snippet": "<a role=\"menuitem\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://micrositios.avalpaycenter.com/coovitel-ma\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20role%3D%5C%22menuitem%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fmicrositios.avalpaycenter.com%2Fcoovitel-ma%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[1]/div[1]/a[2]",
+        "aria": "/document[1]/group[1]/menu[1]/menuitem[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1687,
+        "top": 887,
+        "height": 44,
+        "width": 214
+      },
+      "snippet": "<a role=\"menuitem\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.avalpaycenter.com/wps/portal/portal-de-pagos/web/pagos-aval\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20role%3D%5C%22menuitem%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.avalpaycenter.com%2Fwps%2Fportal%2Fportal-de-pagos%2Fweb%2Fpagos-aval%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[2]/summary[1]",
+        "aria": "/document[1]/group[2]"
+      },
+      "ruleTime": 191,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1843,
+        "top": 983,
+        "height": 88,
+        "width": 67
+      },
+      "snippet": "<summary aria-label=\"Abrir opciones para tarjetahabientes\" class=\"btn-tarjeta-habitantes btn-float\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Csummary%20aria-label%3D%5C%22Abrir%20opciones%20para%20tarjetahabientes%5C%22%20class%3D%5C%22btn-tarjeta-habitantes%20btn-float%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[2]/div[1]",
+        "aria": "/document[1]/group[2]/menu[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1678,
+        "top": 998,
+        "height": 62,
+        "width": 232
+      },
+      "snippet": "<div aria-label=\"Opciones para tarjetahabientes\" role=\"menu\" class=\"tarjeta-habitantes-choice-menu\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Opciones%20para%20tarjetahabientes%5C%22%20role%3D%5C%22menu%5C%22%20class%3D%5C%22tarjeta-habitantes-choice-menu%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_keyboard_handler_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[2]/div[1]",
+        "aria": "/document[1]/group[2]/menu[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_keyboard_access",
+      "message": "Verify the <div> element with \"menu\" role has keyboard access",
+      "messageArgs": [
+        "div",
+        "menu"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1678,
+        "top": 998,
+        "height": 62,
+        "width": 232
+      },
+      "snippet": "<div aria-label=\"Opciones para tarjetahabientes\" role=\"menu\" class=\"tarjeta-habitantes-choice-menu\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_keyboard_handler_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cdiv%3E%20element%20with%20%5C%22menu%5C%22%20role%20has%20keyboard%20access%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Opciones%20para%20tarjetahabientes%5C%22%20role%3D%5C%22menu%5C%22%20class%3D%5C%22tarjeta-habitantes-choice-menu%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_keyboard_access%22%2C%22ruleId%22%3A%22aria_keyboard_handler_exists%22%2C%22msgArgs%22%3A%5B%22div%22%2C%22menu%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[2]/div[1]/a[1]",
+        "aria": "/document[1]/group[2]/menu[1]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1687,
+        "top": 1007,
+        "height": 44,
+        "width": 214
+      },
+      "snippet": "<a role=\"menuitem\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://portalempresarial.redcoopcentral.com:8446/PortalEmpresarial/login?entity=00000037\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20role%3D%5C%22menuitem%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fportalempresarial.redcoopcentral.com%3A8446%2FPortalEmpresarial%2Flogin%3Fentity%3D00000037%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/details[2]/div[1]/a[1]",
+        "aria": "/document[1]/group[2]/menu[1]/menuitem[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1687,
+        "top": 1007,
+        "height": 44,
+        "width": 214
+      },
+      "snippet": "<a role=\"menuitem\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://portalempresarial.redcoopcentral.com:8446/PortalEmpresarial/login?entity=00000037\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20role%3D%5C%22menuitem%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fportalempresarial.redcoopcentral.com%3A8446%2FPortalEmpresarial%2Flogin%3Fentity%3D00000037%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

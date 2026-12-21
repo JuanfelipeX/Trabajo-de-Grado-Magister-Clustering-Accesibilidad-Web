@@ -1,0 +1,378 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Radioacktiva, la emisora rock de Colombia %",
+  "url_final": "https://www.radioacktiva.com/",
+  "fecha": "2026-12-16T10:38:06.450Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form method=\"get\" id=\"searchForm\" onsubmit=\"wpSearch(event);\">\n                            <i...</form>",
+      "selector": "#searchForm",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.I.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has role of \"button\" but does not have a name available to an accessibility API. Valid names are: element content, aria-label , aria-labelledby .",
+      "context": "<i role=\"button\" class=\"fa-solid fa-magnifying-glass\" onclick=\"wpSearch(event, 'search')\"></i>",
+      "selector": "#searchForm > i:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input id=\"search\" type=\"search\" name=\"s\" placeholder=\"Buscar...\" autocomplete=\"off\" value=\"\">",
+      "selector": "#search",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.I.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has role of \"button\" but does not have a name available to an accessibility API. Valid names are: element content, aria-label , aria-labelledby .",
+      "context": "<i role=\"button\" class=\"fa-solid fa-xmark js-search\"></i>",
+      "selector": "#searchForm > i:nth-child(3)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a id=\"search-link\" href=\"https://www.radioacktiva.com\"></a>",
+      "selector": "#search-link",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input id=\"search_h\" type=\"search\" name=\"s\" placeholder=\"Buscar...\" value=\"\">",
+      "selector": "#search_h",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://www.radioacktiva.com/2026/john-lennon-la-historia-y-el-significado-de-happy-xmas-war-is-over-425705.html\">\n                              ...</a>",
+      "selector": "#main > div > div > div:nth-child(9) > section > div > div > div:nth-child(1) > div > div > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.84:1. Recommendation:  change background to #d63e3d.",
+      "context": "<a class=\"text-primary-color\" href=\"https://www.radioacktiva.com/lista-r20ck\">Ver toda la lista</a>",
+      "selector": "#main > div > div > div:nth-child(14) > section > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(7) > span > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe loading=\"lazy\" class=\"video\" src=\"https://www.youtube.com/embed/l-Jhc8CbQNQ?rel=0&amp;showinfo=0&amp;controls=1&amp;enablejsapi=1\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen...",
+      "selector": "#l-Jhc8CbQNQ",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.62:1. Recommendation:  change text colour to #1f0000.",
+      "context": "<div class=\"date\">01/10/2026</div>",
+      "selector": "#main > div > div > div:nth-child(16) > section > div:nth-child(3) > a > div",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.62:1. Recommendation:  change text colour to #1f0000.",
+      "context": "<div class=\"date\">10/09/2026</div>",
+      "selector": "#main > div > div > div:nth-child(16) > section > div:nth-child(4) > div > div:nth-child(1) > a > div > div:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.62:1. Recommendation:  change text colour to #1f0000.",
+      "context": "<div class=\"date\">15/09/2026</div>",
+      "selector": "#main > div > div > div:nth-child(16) > section > div:nth-child(4) > div > div:nth-child(2) > a > div > div:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.62:1. Recommendation:  change text colour to #1f0000.",
+      "context": "<div class=\"date\">03/09/2026</div>",
+      "selector": "#main > div > div > div:nth-child(16) > section > div:nth-child(4) > div > div:nth-child(3) > a > div > div:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.62:1. Recommendation:  change text colour to #1f0000.",
+      "context": "<div class=\"date\">20/04/2026</div>",
+      "selector": "#main > div > div > div:nth-child(16) > section > div:nth-child(4) > div > div:nth-child(4) > a > div > div:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"https://www.radioacktiva.com/contacta\">Contacta</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"https://www.radioacktiva.com/emisoras\">Emisoras</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"https://www.radioacktiva.com/aviso-legal\">Aviso Legal</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(3)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"https://www.radioacktiva.com/politica-de-privacidad\">Política de Privacidad</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(4)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"https://www.radioacktiva.com/politica-de-cookies\">Política de Cookies</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(5)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.83:1. Recommendation:  change text colour to #121212.",
+      "context": "<a href=\"#\" rel=\"nofollow\" onclick=\"Didomi.preferences.show();return false;\">Configuración de Cookies</a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div > a:nth-child(6)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe src=\"https://www.prisacom.com/comunes/piecomun-v9/i-pie-comun-enlaces.html\" width=\"993\" height=\"281\" frameborder=\"0\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\"></iframe>",
+      "selector": "#capa-webs-grupo > div > iframe",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"http://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.radioacktiva.com%2F\" id=\"facebook-btn\" target=\"_blank\" rel=\"noopener noreferrer\" alt=\"Facebook Share\" class=\"nofancybox\"> <i class=\"fa-brands fa-faceboo...</a>",
+      "selector": "#facebook-btn",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://api.whatsapp.com/send?text=Inicio%20https%3A%2F%2Fwww.radioacktiva.com%2F\" id=\"whatsapp-btn\" target=\"_blank\" rel=\"noopener noreferrer\" alt=\"WhatsApp Share\"><i class=\"fa fa-whatsapp\"></i></a>",
+      "selector": "#whatsapp-btn",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\" frameborder=\"0\" id=\"101553d5f619fb8\" width=\"0\" height=\"0\" src=\"about:blank\" name=\"__pb_locator__\" style=\"display: none; height: 0px; width: 0px; border: 0px;\"></iframe>",
+      "selector": "#101553d5f619fb8",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://x.bidswitch.net/sync?ssp=triton&amp;stn=RADIO_ACTIVA&amp;gdpr=0&amp;gdpr_consent=undefined\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(38)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://match.adsrvr.org/track/cmf/generic?ttd_pid=tpqk5an&amp;ttd_puid=RADIO_ACTIVA&amp;gdpr=0&amp;gdpr_consent=undefined\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(39)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://synchroscript.deliveryengine.adswizz.com/getUID?curl=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Daw%26uid%3D%24%7BUID%7D%26pubId%3D7853\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(40)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://ums.acuityplatform.com/tum?umid=133&amp;uid=76423355-43f1-4be6-84d3-8432bb789254&amp;rurl=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Dacu%26uid%3D___AUID___%26pubId%3D7853\" width=\"0\" height=\"0\" clas...",
+      "selector": "html > body > img:nth-child(41)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://rtb.adentifi.com/CookieSyncTriton?redirect=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Dadt%26uid%3D%24UID%26pubId%3D7853\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(42)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://pixel-sync.sitescout.com/dmp/pixelSync?nid=107&amp;gdpr=0&amp;gdpr_consent=undefined&amp;redir=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Dcto%26uid%3D%7BuserId%7D%26pubId%3D7853\" width=\"0\" height=\"...",
+      "selector": "html > body > img:nth-child(43)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://cm.g.doubleclick.net/pixel?google_nid=triton&amp;google_sc&amp;google_cm&amp;stn=RADIO_ACTIVA\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(44)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://ssbsync.smartadserver.com/api/sync?callerId=85&amp;gdpr=0&amp;gdpr_consent=undefined\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(45)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://ad.turn.com/r/cs?pid=58&amp;redir=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Damb%26uid%3D%23USER_ID%23%26pubId%3D7853\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(46)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://sync.adotmob.com/cookie/triton?gdpr=0&amp;gdpr_consent=undefined&amp;r=https%3A%2F%2Fyield-op-idsync.live.streamtheworld.com%2Fpixel.gif%3Fpartner%3Ddot%26uid%3D%7Bamob_user_id%7D%26pubId%3D7853\" width=\"0\" height=\"0\" class=\"triton-p...",
+      "selector": "html > body > img:nth-child(47)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://tritondigital-match.dotomi.com/match/bounce/current?networkId=69627&amp;version=1\" width=\"0\" height=\"0\" class=\"triton-pixel\">",
+      "selector": "html > body > img:nth-child(48)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe name=\"google_ads_top_frame\" id=\"google_ads_top_frame\" style=\"display: none; position: fixed; left: -999px; top: -999px; width: 0px; height: 0px;\"></iframe>",
+      "selector": "#google_ads_top_frame",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe src=\"https://www.google.com/recaptcha/api2/aframe\" width=\"0\" height=\"0\" style=\"display: none;\"></iframe>",
+      "selector": "html > body > iframe:nth-child(51)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

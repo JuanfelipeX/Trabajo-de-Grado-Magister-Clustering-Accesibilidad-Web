@@ -1,19 +1,12 @@
 # Herramientas instaladas localmente (IBM Equal Access + puppeteer)
 .herramientas/
 
-# Reportes crudos de cada herramienta (más de 1 GB) y copias de las fuentes: se quedan en el computador
-resultados/Pa11y/
-resultados/Lighthouse/
-resultados/IBM/
-resultados/estabilidad/Pa11y/
-resultados/estabilidad/Lighthouse/
-resultados/estabilidad/IBM/
-
-# Archivos de trabajo del agente
-resultados/log_*.txt
+# Archivos temporales del agente
 *.tmp
 
-# Lo que SÍ se sube: descartes.csv, resumen.csv, estructura.csv y estabilidad/*.csv (los listados están en sitios_a_evaluar/)
+# SÍ se suben: los reportes de Pa11y, Lighthouse e IBM (resultados/<herramienta>/<sector>/),
+# los de la prueba de estabilidad, log_extraccion.txt, descartes.csv, resumen.csv y estructura.csv
+# (los listados están en sitios_a_evaluar/)
 
 # Señales del ciclo de revisión (relanzar o terminar la extracción)
 sitios_a_evaluar/relanzar.txt

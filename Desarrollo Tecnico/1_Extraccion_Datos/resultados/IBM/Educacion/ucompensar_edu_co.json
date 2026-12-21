@@ -1,0 +1,3488 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://ucompensar.edu.co/",
+  "titulo": "UCompensar | Educación Superior en Colombia",
+  "elementos_dom": 2041,
+  "fecha": "2026-12-15T02:32:47.130Z",
+  "conteos": {
+    "manual": 16,
+    "potentialviolation": 46,
+    "potentialrecommendation": 23,
+    "violation": 28,
+    "recommendation": 4
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[3]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,400&family=Rokkitt:wght@400;700&display=swap\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20rel%3D%5C%22stylesheet%5C%22%20href%3D%5C%22https%3A%2F%2Ffonts.googleapis.com%2Fcss2%3Ffamily%3DRoboto%3Aital%2Cwght%400%2C300%3B0%2C400%3B0%2C500%3B0%2C700%3B0%2C900%3B1%2C400%26family%3DRokkitt%3Awght%40400%3B700%26display%3Dswap%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[4]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 10,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link crossorigin=\"anonymous\" integrity=\"sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20crossorigin%3D%5C%22anonymous%5C%22%20integrity%3D%5C%22sha384-Gn5384xqQ1aoWXA%2B058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW%2FdAiS6JXm%5C%22%20href%3D%5C%22https%3A%2F%2Fmaxcdn.bootstrapcdn.com%2Fbootstrap%2F4.0.0%2Fcss%2Fbootstrap.min.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 0,
+        "height": 96,
+        "width": 336
+      },
+      "snippet": "<a class=\"cmp-logo\" href=\"https://ucompensar.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22cmp-logo%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 581,
+        "top": 58,
+        "height": 92,
+        "width": 110
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/nuestra-institucion/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fnuestra-institucion%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 731,
+        "top": 58,
+        "height": 92,
+        "width": 173
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/inscripciones/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Finscripciones%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 944,
+        "top": 58,
+        "height": 92,
+        "width": 89
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/facultades/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Ffacultades%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1072,
+        "top": 58,
+        "height": 92,
+        "width": 89
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/programas-ucompensar/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fprogramas-ucompensar%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1201,
+        "top": 58,
+        "height": 92,
+        "width": 117
+      },
+      "snippet": "<a href=\"https://admisiones.ucompensar.edu.co/recorrido-campus-68/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fadmisiones.ucompensar.edu.co%2Frecorrido-campus-68%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1357,
+        "top": 58,
+        "height": 92,
+        "width": 47
+      },
+      "snippet": "<a href=\"/sena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fsena%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/ul[1]/li[7]/a[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[7]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1444,
+        "top": 58,
+        "height": 92,
+        "width": 130
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/zona-financiera-ucompensar/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fzona-financiera-ucompensar%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 865,
+        "top": 32,
+        "height": 17,
+        "width": 75
+      },
+      "snippet": "<a href=\"/inscripciones/paso-a-paso/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Finscripciones%2Fpaso-a-paso%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 33,
+        "height": 17,
+        "width": 157
+      },
+      "snippet": "<a href=\"https://solucionesempresariales.ucompensar.edu.co/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsolucionesempresariales.ucompensar.edu.co%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 33,
+        "height": 17,
+        "width": 157
+      },
+      "snippet": "<a href=\"https://solucionesempresariales.ucompensar.edu.co/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsolucionesempresariales.ucompensar.edu.co%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1165,
+        "top": 33,
+        "height": 17,
+        "width": 64
+      },
+      "snippet": "<a href=\"/graduados/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fgraduados%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[6]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1514,
+        "top": 27,
+        "height": 29,
+        "width": 125
+      },
+      "snippet": "<a href=\"https://www.elempleo.com/co/sitio-empresarial/ucompensar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.elempleo.com%2Fco%2Fsitio-empresarial%2Fucompensar%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/list[2]/listitem[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.14 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "2.14",
+        11,
+        400,
+        "#ffffff",
+        "#ff9900",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1514,
+        "top": 27,
+        "height": 29,
+        "width": 125
+      },
+      "snippet": "<a href=\"https://www.elempleo.com/co/sitio-empresarial/ucompensar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.14%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.elempleo.com%2Fco%2Fsitio-empresarial%2Fucompensar%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.14%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23ff9900%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "style_background_decorative",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/sr7-module[1]/sr7-content[1]/sr7-slide[2]/sr7-img[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify the CSS background image does not convey important information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 227,
+        "top": 134,
+        "height": 605,
+        "width": 1452
+      },
+      "snippet": "<sr7-img style=\"overflow: visible; padding: 0px; width: 1452px; height: 605px; z-index: 8; position: absolute; transform-origin: 50% 50%; display: block; background: url(\"https://ucompensar.edu.co/wp-content/uploads/2026/12/Prima-2027-FONDO.webp\") 50% 50% / cover no-repeat transparent; left: 234px; top: -27.5px; translate: none; rotate: none; scale: none; visibility: visible; opacity: 1; transform: translate(0px, 0px); pointer-events: auto;\" data-need-color-bg=\"false\" aria-hidden=\"true\" class=\"sr7-layer\" id=\"SR7_1_1-260-8\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_background_decorative.html#%7B%22message%22%3A%22Verify%20the%20CSS%20background%20image%20does%20not%20convey%20important%20information%22%2C%22snippet%22%3A%22%3Csr7-img%20style%3D%5C%22overflow%3A%20visible%3B%20padding%3A%200px%3B%20width%3A%201452px%3B%20height%3A%20605px%3B%20z-index%3A%208%3B%20position%3A%20absolute%3B%20transform-origin%3A%2050%25%2050%25%3B%20display%3A%20block%3B%20background%3A%20url(%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F12%2FPrima-2027-FONDO.webp%5C%22)%2050%25%2050%25%20%2F%20cover%20no-repeat%20transparent%3B%20left%3A%20234px%3B%20top%3A%20-27.5px%3B%20translate%3A%20none%3B%20rotate%3A%20none%3B%20scale%3A%20none%3B%20visibility%3A%20visible%3B%20opacity%3A%201%3B%20transform%3A%20translate(0px%2C%200px)%3B%20pointer-events%3A%20auto%3B%5C%22%20data-need-color-bg%3D%5C%22false%5C%22%20aria-hidden%3D%5C%22true%5C%22%20class%3D%5C%22sr7-layer%5C%22%20id%3D%5C%22SR7_1_1-260-8%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_background_decorative%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_background_decorative",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/sr7-module[1]/sr7-content[1]/sr7-slide[2]/sr7-img[2]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify the CSS background image does not convey important information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 226,
+        "height": 502,
+        "width": 519
+      },
+      "snippet": "<sr7-img style=\"overflow: visible; padding: 0px; width: 519px; height: 502px; z-index: 9; position: absolute; transform-origin: 50% 50%; display: block; background: url(\"https://ucompensar.edu.co/wp-content/uploads/2026/12/Prima-2027-img.webp\") 50% 50% / cover no-repeat transparent; left: 301px; top: 65px; translate: none; rotate: none; scale: none; visibility: visible; opacity: 1; transform: translate(0px, 0px); pointer-events: auto;\" data-need-color-bg=\"false\" aria-hidden=\"true\" class=\"sr7-layer\" id=\"SR7_1_1-260-13\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_background_decorative.html#%7B%22message%22%3A%22Verify%20the%20CSS%20background%20image%20does%20not%20convey%20important%20information%22%2C%22snippet%22%3A%22%3Csr7-img%20style%3D%5C%22overflow%3A%20visible%3B%20padding%3A%200px%3B%20width%3A%20519px%3B%20height%3A%20502px%3B%20z-index%3A%209%3B%20position%3A%20absolute%3B%20transform-origin%3A%2050%25%2050%25%3B%20display%3A%20block%3B%20background%3A%20url(%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F12%2FPrima-2027-img.webp%5C%22)%2050%25%2050%25%20%2F%20cover%20no-repeat%20transparent%3B%20left%3A%20301px%3B%20top%3A%2065px%3B%20translate%3A%20none%3B%20rotate%3A%20none%3B%20scale%3A%20none%3B%20visibility%3A%20visible%3B%20opacity%3A%201%3B%20transform%3A%20translate(0px%2C%200px)%3B%20pointer-events%3A%20auto%3B%5C%22%20data-need-color-bg%3D%5C%22false%5C%22%20aria-hidden%3D%5C%22true%5C%22%20class%3D%5C%22sr7-layer%5C%22%20id%3D%5C%22SR7_1_1-260-13%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_background_decorative%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_background_decorative",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/sr7-module[1]/sr7-content[1]/sr7-slide[2]/sr7-img[3]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify the CSS background image does not convey important information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1031,
+        "top": 216,
+        "height": 442,
+        "width": 486
+      },
+      "snippet": "<sr7-img style=\"overflow: visible; padding: 0px; width: 486px; height: 442px; z-index: 10; position: absolute; transform-origin: 50% 50%; display: block; background: url(\"https://ucompensar.edu.co/wp-content/uploads/2026/12/Prima-2027-Recurso.webp\") 50% 50% / cover no-repeat transparent; left: 1038px; top: 55px; translate: none; rotate: none; scale: none; visibility: visible; opacity: 1; transform: translate(0px, 0px); pointer-events: auto;\" data-need-color-bg=\"false\" aria-hidden=\"true\" class=\"sr7-layer\" id=\"SR7_1_1-260-16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_background_decorative.html#%7B%22message%22%3A%22Verify%20the%20CSS%20background%20image%20does%20not%20convey%20important%20information%22%2C%22snippet%22%3A%22%3Csr7-img%20style%3D%5C%22overflow%3A%20visible%3B%20padding%3A%200px%3B%20width%3A%20486px%3B%20height%3A%20442px%3B%20z-index%3A%2010%3B%20position%3A%20absolute%3B%20transform-origin%3A%2050%25%2050%25%3B%20display%3A%20block%3B%20background%3A%20url(%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F12%2FPrima-2027-Recurso.webp%5C%22)%2050%25%2050%25%20%2F%20cover%20no-repeat%20transparent%3B%20left%3A%201038px%3B%20top%3A%2055px%3B%20translate%3A%20none%3B%20rotate%3A%20none%3B%20scale%3A%20none%3B%20visibility%3A%20visible%3B%20opacity%3A%201%3B%20transform%3A%20translate(0px%2C%200px)%3B%20pointer-events%3A%20auto%3B%5C%22%20data-need-color-bg%3D%5C%22false%5C%22%20aria-hidden%3D%5C%22true%5C%22%20class%3D%5C%22sr7-layer%5C%22%20id%3D%5C%22SR7_1_1-260-16%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_background_decorative%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 721,
+        "height": 500,
+        "width": 1920
+      },
+      "snippet": "<iframe marginwidth=\"0\" marginheight=\"0\" frameborder=\"0\" height=\"500\" width=\"100%\" src=\"https://admisiones.ucompensar.edu.co/formulario/programas-home/formulario-home-100.html\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20marginwidth%3D%5C%220%5C%22%20marginheight%3D%5C%220%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22500%5C%22%20width%3D%5C%22100%25%5C%22%20src%3D%5C%22https%3A%2F%2Fadmisiones.ucompensar.edu.co%2Fformulario%2Fprogramas-home%2Fformulario-home-100.html%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/main[1]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1143,
+        "top": 1292,
+        "height": 321,
+        "width": 370
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/article[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 393,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/de-las-aulas-a-la-farmacia-ucompensar-y-cruz-verde-fortalecen-la-formacion-del-talento-farmaceutico/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fde-las-aulas-a-la-farmacia-ucompensar-y-cruz-verde-fortalecen-la-formacion-del-talento-farmaceutico%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/article[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 393,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/de-las-aulas-a-la-farmacia-ucompensar-y-cruz-verde-fortalecen-la-formacion-del-talento-farmaceutico/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fde-las-aulas-a-la-farmacia-ucompensar-y-cruz-verde-fortalecen-la-formacion-del-talento-farmaceutico%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/article[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.16 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "4.16",
+        11,
+        400,
+        "#ffffff",
+        "#f70d28",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 418,
+        "top": 2091,
+        "height": 15,
+        "width": 192
+      },
+      "snippet": "<a class=\"category-ucompensar-en-los-medios\" href=\"https://ucompensar.edu.co/noticias/ucompensar-en-los-medios/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.16%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22category-ucompensar-en-los-medios%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fnoticias%2Fucompensar-en-los-medios%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.16%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23f70d28%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 956,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/las-empresas-no-quiebran-por-falta-de-ventas-sino-por-falta-de-flujo-de-caja/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Flas-empresas-no-quiebran-por-falta-de-ventas-sino-por-falta-de-flujo-de-caja%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 956,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/las-empresas-no-quiebran-por-falta-de-ventas-sino-por-falta-de-flujo-de-caja/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Flas-empresas-no-quiebran-por-falta-de-ventas-sino-por-falta-de-flujo-de-caja%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.16 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "4.16",
+        11,
+        400,
+        "#ffffff",
+        "#f70d28",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 981,
+        "top": 2061,
+        "height": 15,
+        "width": 192
+      },
+      "snippet": "<a class=\"category-ucompensar-en-los-medios\" href=\"https://ucompensar.edu.co/noticias/ucompensar-en-los-medios/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.16%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22category-ucompensar-en-los-medios%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fnoticias%2Fucompensar-en-los-medios%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.16%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23f70d28%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1237,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/ucompensar-stereo-celebra-cinco-anos-haciendo-sonar-las-ideas/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fucompensar-stereo-celebra-cinco-anos-haciendo-sonar-las-ideas%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1237,
+        "top": 1762,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/ucompensar-stereo-celebra-cinco-anos-haciendo-sonar-las-ideas/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fucompensar-stereo-celebra-cinco-anos-haciendo-sonar-las-ideas%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[2]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.16 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "4.16",
+        11,
+        400,
+        "#ffffff",
+        "#f70d28",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1262,
+        "top": 1846,
+        "height": 15,
+        "width": 192
+      },
+      "snippet": "<a class=\"category-ucompensar-en-los-medios\" href=\"https://ucompensar.edu.co/noticias/ucompensar-en-los-medios/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.16%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22category-ucompensar-en-los-medios%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fnoticias%2Fucompensar-en-los-medios%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.16%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23f70d28%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[4]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1237,
+        "top": 1977,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/educacion-arte-ciencia-el-laboratorio-que-esta-transformando-el-aprendizaje/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Feducacion-arte-ciencia-el-laboratorio-que-esta-transformando-el-aprendizaje%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1237,
+        "top": 1977,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a href=\"https://ucompensar.edu.co/educacion-arte-ciencia-el-laboratorio-que-esta-transformando-el-aprendizaje/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Feducacion-arte-ciencia-el-laboratorio-que-esta-transformando-el-aprendizaje%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/article[3]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[4]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.16 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "4.16",
+        11,
+        400,
+        "#ffffff",
+        "#f70d28",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1262,
+        "top": 2036,
+        "height": 15,
+        "width": 192
+      },
+      "snippet": "<a class=\"category-ucompensar-en-los-medios\" href=\"https://ucompensar.edu.co/noticias/ucompensar-en-los-medios/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.16%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22category-ucompensar-en-los-medios%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fnoticias%2Fucompensar-en-los-medios%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.16%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23f70d28%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 2889,
+        "height": 762,
+        "width": 1920
+      },
+      "snippet": "<div style=\"background-image:url(https://ucompensar.edu.co/wp-content/uploads/2021/07/comunidad-ucompensar.jpg);\" class=\"event-block\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background-image%3Aurl(https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2021%2F07%2Fcomunidad-ucompensar.jpg)%3B%5C%22%20class%3D%5C%22event-block%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/heading[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 40px and weight of 900",
+      "messageArgs": [
+        "1.00",
+        40,
+        900
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 260,
+        "top": 2965,
+        "height": 43,
+        "width": 454
+      },
+      "snippet": "<h2 class=\"h3\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2040px%20and%20weight%20of%20900%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22h3%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C40%2C900%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/main[1]/paragraph[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        18,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 260,
+        "top": 3019,
+        "height": 96,
+        "width": 454
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[1]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1000,
+        "top": 3156,
+        "height": 32,
+        "width": 220
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[2]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1342,
+        "top": 3156,
+        "height": 32,
+        "width": 101
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[3]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1000,
+        "top": 3269,
+        "height": 32,
+        "width": 216
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[4]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1342,
+        "top": 3269,
+        "height": 32,
+        "width": 179
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[5]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1000,
+        "top": 3382,
+        "height": 32,
+        "width": 176
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[6]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1342,
+        "top": 3382,
+        "height": 32,
+        "width": 171
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[7]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[7]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 24px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        24,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1000,
+        "top": 3482,
+        "height": 64,
+        "width": 254
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2024px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C24%2C400%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/p[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 4851,
+        "height": 14,
+        "width": 242
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"mailto:notificacionesjudiciales@ucompensar.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Anotificacionesjudiciales%40ucompensar.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/p[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.65 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "2.65",
+        12,
+        400,
+        "#ff6600",
+        "#4e5357",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 4851,
+        "height": 14,
+        "width": 242
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"mailto:notificacionesjudiciales@ucompensar.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.65%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Anotificacionesjudiciales%40ucompensar.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.65%22%2C12%2C400%2C%22%23ff6600%22%2C%22%234e5357%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 498,
+        "top": 4887,
+        "height": 25,
+        "width": 30
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.facebook.com/UCompensar/\" class=\"menu-item menu-item-type-custom menu-item-object-custom\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FUCompensar%2F%5C%22%20class%3D%5C%22menu-item%20menu-item-type-custom%20menu-item-object-custom%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 532,
+        "top": 4887,
+        "height": 25,
+        "width": 30
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/ucompensar/\" class=\"menu-item menu-item-type-custom menu-item-object-custom\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fucompensar%2F%5C%22%20class%3D%5C%22menu-item%20menu-item-type-custom%20menu-item-object-custom%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 567,
+        "top": 4887,
+        "height": 25,
+        "width": 30
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.linkedin.com/school/fundaci%C3%B3n-universitaria-compensar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fschool%2Ffundaci%25C3%25B3n-universitaria-compensar%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 601,
+        "top": 4887,
+        "height": 25,
+        "width": 30
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.tiktok.com/@ucompensar\" class=\"menu-item menu-item-type-custom menu-item-object-custom\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40ucompensar%5C%22%20class%3D%5C%22menu-item%20menu-item-type-custom%20menu-item-object-custom%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 636,
+        "top": 4887,
+        "height": 25,
+        "width": 30
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/channel/UCfzWXgwqgfFbAGHtoUVMGnA\" class=\"menu-item menu-item-type-custom menu-item-object-custom\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCfzWXgwqgfFbAGHtoUVMGnA%5C%22%20class%3D%5C%22menu-item%20menu-item-type-custom%20menu-item-object-custom%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 4985,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2026/02/resolucion-347-cd-derechos-pecuniarios-2026-v2-firmado.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fresolucion-347-cd-derechos-pecuniarios-2026-v2-firmado.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 4985,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2026/02/resolucion-347-cd-derechos-pecuniarios-2026-v2-firmado.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fresolucion-347-cd-derechos-pecuniarios-2026-v2-firmado.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5038,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/05/Resolucion-5996-del-3-05-2024.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F05%2FResolucion-5996-del-3-05-2024.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5038,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/05/Resolucion-5996-del-3-05-2024.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F05%2FResolucion-5996-del-3-05-2024.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5091,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2023/08/Reglamento-estudiantil-v2.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2023%2F08%2FReglamento-estudiantil-v2.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5091,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2023/08/Reglamento-estudiantil-v2.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2023%2F08%2FReglamento-estudiantil-v2.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5144,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2022/07/Reglamento-Docente-ucompensar.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2022%2F07%2FReglamento-Docente-ucompensar.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5144,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2022/07/Reglamento-Docente-ucompensar.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2022%2F07%2FReglamento-Docente-ucompensar.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5197,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2021/06/POL-PBU-04-Politica-Bienestar-Universitario.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2021%2F06%2FPOL-PBU-04-Politica-Bienestar-Universitario.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 253,
+        "top": 5197,
+        "height": 52,
+        "width": 530
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2021/06/POL-PBU-04-Politica-Bienestar-Universitario.pdf\" style=\"display: block; padding: 10px 0; font-size: 13px; color: #fff; text-decoration: none;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2021%2F06%2FPOL-PBU-04-Politica-Bienestar-Universitario.pdf%5C%22%20style%3D%5C%22display%3A%20block%3B%20padding%3A%2010px%200%3B%20font-size%3A%2013px%3B%20color%3A%20%23fff%3B%20text-decoration%3A%20none%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/h5[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 700",
+      "messageArgs": [
+        "3.08",
+        16,
+        700,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 4690,
+        "height": 21,
+        "width": 200
+      },
+      "snippet": "<h5 style=\"white-space:nowrap; margin:0 0 10px 0; font-size:16px; font-weight:700; line-height:1.3; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch5%20style%3D%5C%22white-space%3Anowrap%3B%20margin%3A0%200%2010px%200%3B%20font-size%3A16px%3B%20font-weight%3A700%3B%20line-height%3A1.3%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C16%2C700%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 4720,
+        "height": 36,
+        "width": 200
+      },
+      "snippet": "<p style=\"margin:0 0 10px 0; font-size:14px; line-height:1.5; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22margin%3A0%200%2010px%200%3B%20font-size%3A14px%3B%20line-height%3A1.5%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 700",
+      "messageArgs": [
+        "3.08",
+        12,
+        700,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 4722,
+        "height": 14,
+        "width": 77
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C700%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 4777,
+        "height": 54,
+        "width": 200
+      },
+      "snippet": "<p style=\"margin:0; font-size:14px; line-height:1.5; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22margin%3A0%3B%20font-size%3A14px%3B%20line-height%3A1.5%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 700",
+      "messageArgs": [
+        "3.08",
+        12,
+        700,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 4779,
+        "height": 14,
+        "width": 51
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C700%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 856,
+        "top": 4797,
+        "height": 14,
+        "width": 54
+      },
+      "snippet": "<a style=\"color:inherit; text-decoration:none;\" href=\"tel:+576013380666\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3Ainherit%3B%20text-decoration%3Anone%3B%5C%22%20href%3D%5C%22tel%3A%2B576013380666%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 856,
+        "top": 4815,
+        "height": 14,
+        "width": 54
+      },
+      "snippet": "<a style=\"color:inherit; text-decoration:none;\" href=\"tel:+576019168565\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3Ainherit%3B%20text-decoration%3Anone%3B%5C%22%20href%3D%5C%22tel%3A%2B576019168565%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/h5[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 700",
+      "messageArgs": [
+        "3.08",
+        16,
+        700,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1053,
+        "top": 4690,
+        "height": 21,
+        "width": 200
+      },
+      "snippet": "<h5 style=\"white-space:nowrap; margin:0 0 10px 0; font-size:16px; font-weight:700; line-height:1.3; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch5%20style%3D%5C%22white-space%3Anowrap%3B%20margin%3A0%200%2010px%200%3B%20font-size%3A16px%3B%20font-weight%3A700%3B%20line-height%3A1.3%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C16%2C700%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1053,
+        "top": 4720,
+        "height": 18,
+        "width": 200
+      },
+      "snippet": "<p style=\"margin:0; font-size:14px; line-height:1.5; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22margin%3A0%3B%20font-size%3A14px%3B%20line-height%3A1.5%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[3]/h5[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 700",
+      "messageArgs": [
+        "3.08",
+        16,
+        700,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1273,
+        "top": 4690,
+        "height": 21,
+        "width": 200
+      },
+      "snippet": "<h5 style=\"white-space:nowrap; margin:0 0 10px 0; font-size:16px; font-weight:700; line-height:1.3; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch5%20style%3D%5C%22white-space%3Anowrap%3B%20margin%3A0%200%2010px%200%3B%20font-size%3A16px%3B%20font-weight%3A700%3B%20line-height%3A1.3%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C16%2C700%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[3]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.08 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.08",
+        12,
+        400,
+        "#cccccc",
+        "#707070",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1273,
+        "top": 4720,
+        "height": 18,
+        "width": 200
+      },
+      "snippet": "<p style=\"margin:0; font-size:14px; line-height:1.5; color:inherit;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22margin%3A0%3B%20font-size%3A14px%3B%20line-height%3A1.5%3B%20color%3Ainherit%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.08%22%2C12%2C400%2C%22%23cccccc%22%2C%22%23707070%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1103,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1103,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1103,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-9001-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1123,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1123,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1123,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-UCOMPENSAR-5555-2024-11-06.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1143,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1143,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1143,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER728688-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 12,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 4877,
+        "height": 13,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2024/12/FUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2024%2F12%2FFUNDACION-UNIVERSITARIA-COMPENSAR-CS-CER1075680-Cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1183,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2026/11/ucompensar-cs-cer1112120-cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F11%2Fucompensar-cs-cer1112120-cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1183,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2026/11/ucompensar-cs-cer1112120-cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F11%2Fucompensar-cs-cer1112120-cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1183,
+        "top": 4877,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/wp-content/uploads/2026/11/ucompensar-cs-cer1112120-cert.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fwp-content%2Fuploads%2F2026%2F11%2Fucompensar-cs-cer1112120-cert.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1203,
+        "top": 4877,
+        "height": 15,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/pdf/documentos/QM-certificate.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fpdf%2Fdocumentos%2FQM-certificate.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1203,
+        "top": 4877,
+        "height": 15,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/pdf/documentos/QM-certificate.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fpdf%2Fdocumentos%2FQM-certificate.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1203,
+        "top": 4877,
+        "height": 15,
+        "width": 0
+      },
+      "snippet": "<a style=\"display:block; line-height:0;\" rel=\"noopener\" target=\"_blank\" href=\"https://ucompensar.edu.co/pdf/documentos/QM-certificate.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22display%3Ablock%3B%20line-height%3A0%3B%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fucompensar.edu.co%2Fpdf%2Fdocumentos%2FQM-certificate.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/h6[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.65 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 500",
+      "messageArgs": [
+        "2.65",
+        18,
+        500,
+        "#ff6600",
+        "#4e5357",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 67,
+        "top": 5306,
+        "height": 22,
+        "width": 1772
+      },
+      "snippet": "<h6>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.65%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Ch6%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.65%22%2C18%2C500%2C%22%23ff6600%22%2C%22%234e5357%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 767,
+        "top": 5336,
+        "height": 14,
+        "width": 127
+      },
+      "snippet": "<a href=\"https://recurso.ucompensar.edu.co/hubspot/pqrsf.html\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Frecurso.ucompensar.edu.co%2Fhubspot%2Fpqrsf.html%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1189,
+        "top": 5329,
+        "height": 29,
+        "width": 78
+      },
+      "snippet": "<a href=\"https://etica.ucompensar.edu.co/inicio/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fetica.ucompensar.edu.co%2Finicio%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.14 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "2.14",
+        11,
+        400,
+        "#ffffff",
+        "#ff9900",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1189,
+        "top": 5329,
+        "height": 29,
+        "width": 78
+      },
+      "snippet": "<a href=\"https://etica.ucompensar.edu.co/inicio/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.14%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fetica.ucompensar.edu.co%2Finicio%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.14%22%2C11%2C400%2C%22%23ffffff%22%2C%22%23ff9900%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 50,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 465,
+        "height": 150,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Abrir emisora UCompensar Stereo\" onclick=\"document.getElementById('ucStereoSidebar').classList.toggle('open')\" class=\"uc-stereo-toggle\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20emisora%20UCompensar%20Stereo%5C%22%20onclick%3D%5C%22document.getElementById('ucStereoSidebar').classList.toggle('open')%5C%22%20class%3D%5C%22uc-stereo-toggle%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -240,
+        "top": 391,
+        "height": 300,
+        "width": 240
+      },
+      "snippet": "<div class=\"uc-stereo-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22uc-stereo-content%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -139,
+        "top": 432,
+        "height": 38,
+        "width": 38
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'UCompensar' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "UCompensar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -220,
+        "top": 498,
+        "height": 45,
+        "width": 200
+      },
+      "snippet": "<div class=\"uc-stereo-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'UCompensar'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22uc-stereo-title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22UCompensar%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/div[2]/br[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Stereo' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Stereo"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -68,
+        "top": 498,
+        "height": 22,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Stereo'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Stereo%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -220,
+        "top": 611,
+        "height": 54,
+        "width": 200
+      },
+      "snippet": "<a class=\"uc-stereo-btn\" rel=\"noopener\" target=\"_blank\" href=\"https://emisora.ucompensar.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uc-stereo-btn%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Femisora.ucompensar.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -220,
+        "top": 611,
+        "height": 54,
+        "width": 200
+      },
+      "snippet": "<a class=\"uc-stereo-btn\" rel=\"noopener\" target=\"_blank\" href=\"https://emisora.ucompensar.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uc-stereo-btn%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Femisora.ucompensar.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -220,
+        "top": 611,
+        "height": 54,
+        "width": 200
+      },
+      "snippet": "<a class=\"uc-stereo-btn\" rel=\"noopener\" target=\"_blank\" href=\"https://emisora.ucompensar.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uc-stereo-btn%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Femisora.ucompensar.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -220,
+        "top": 611,
+        "height": 54,
+        "width": 200
+      },
+      "snippet": "<a class=\"uc-stereo-btn\" rel=\"noopener\" target=\"_blank\" href=\"https://emisora.ucompensar.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uc-stereo-btn%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Femisora.ucompensar.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]/svg[1]",
+        "aria": "/document[1]/link[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -177,
+        "top": 630,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]",
+        "aria": "/document[1]/dialog[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 672,
+        "top": 100,
+        "height": 579,
+        "width": 576
+      },
+      "snippet": "<div tabindex=\"0\" class=\"pum-content popmake-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22pum-content%20popmake-content%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/dialog[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 735,
+        "top": 362,
+        "height": 22,
+        "width": 450
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://admisiones.ucompensar.edu.co/prima-2026/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.ucompensar.edu.co%2Fprima-2026%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/dialog[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 735,
+        "top": 362,
+        "height": 22,
+        "width": 450
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://admisiones.ucompensar.edu.co/prima-2026/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.ucompensar.edu.co%2Fprima-2026%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/dialog[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 735,
+        "top": 362,
+        "height": 22,
+        "width": 450
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://admisiones.ucompensar.edu.co/prima-2026/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.ucompensar.edu.co%2Fprima-2026%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/button[1]",
+        "aria": "/document[1]/dialog[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1229,
+        "top": 100,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<button aria-label=\"Cerrar\" class=\"pum-close popmake-close\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Cerrar%5C%22%20class%3D%5C%22pum-close%20popmake-close%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/button[1]",
+        "aria": "/document[1]/dialog[1]/button[1]"
+      },
+      "ruleTime": 27,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"button\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "button",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1229,
+        "top": 100,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<button aria-label=\"Cerrar\" class=\"pum-close popmake-close\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22button%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Cerrar%5C%22%20class%3D%5C%22pum-close%20popmake-close%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22button%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[56]/iframe[1]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1638,
+        "top": 827,
+        "height": 253,
+        "width": 282
+      },
+      "snippet": "<iframe data-test-id=\"chat-widget-iframe\" allowfullscreen=\"\" title=\"Chat Widget\" id=\"hubspot-conversations-iframe\" src=\"https://app.hubspot.com/conversations-visitor/50275560/threads/utk/58057115e3de46aa9c5d60f1ff38c454?uuid=015e87b152c14eb9aeed0cfc80b926e7&mobile=false&mobileSafari=false&hideWelcomeMessage=false&hstc=&domain=ucompensar.edu.co&inApp53=false&messagesUtk=58057115e3de46aa9c5d60f1ff38c454&url=https%3A%2F%2Fucompensar.edu.co%2F&inline=false&isFullscreen=false&globalCookieOptOut=&isFirstVisitorSession=true&isAttachmentDisabled=false&isInitialInputFocusDisabled=false&enableWidgetCookieBanner=false&isInCMS=false&hideScrollToButton=true&isIOSMobile=false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-test-id%3D%5C%22chat-widget-iframe%5C%22%20allowfullscreen%3D%5C%22%5C%22%20title%3D%5C%22Chat%20Widget%5C%22%20id%3D%5C%22hubspot-conversations-iframe%5C%22%20src%3D%5C%22https%3A%2F%2Fapp.hubspot.com%2Fconversations-visitor%2F50275560%2Fthreads%2Futk%2F58057115e3de46aa9c5d60f1ff38c454%3Fuuid%3D015e87b152c14eb9aeed0cfc80b926e7%26mobile%3Dfalse%26mobileSafari%3Dfalse%26hideWelcomeMessage%3Dfalse%26hstc%3D%26domain%3Ducompensar.edu.co%26inApp53%3Dfalse%26messagesUtk%3D58057115e3de46aa9c5d60f1ff38c454%26url%3Dhttps%253A%252F%252Fucompensar.edu.co%252F%26inline%3Dfalse%26isFullscreen%3Dfalse%26globalCookieOptOut%3D%26isFirstVisitorSession%3Dtrue%26isAttachmentDisabled%3Dfalse%26isInitialInputFocusDisabled%3Dfalse%26enableWidgetCookieBanner%3Dfalse%26isInCMS%3Dfalse%26hideScrollToButton%3Dtrue%26isIOSMobile%3Dfalse%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[56]/iframe[1]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1638,
+        "top": 827,
+        "height": 253,
+        "width": 282
+      },
+      "snippet": "<iframe data-test-id=\"chat-widget-iframe\" allowfullscreen=\"\" title=\"Chat Widget\" id=\"hubspot-conversations-iframe\" src=\"https://app.hubspot.com/conversations-visitor/50275560/threads/utk/58057115e3de46aa9c5d60f1ff38c454?uuid=015e87b152c14eb9aeed0cfc80b926e7&mobile=false&mobileSafari=false&hideWelcomeMessage=false&hstc=&domain=ucompensar.edu.co&inApp53=false&messagesUtk=58057115e3de46aa9c5d60f1ff38c454&url=https%3A%2F%2Fucompensar.edu.co%2F&inline=false&isFullscreen=false&globalCookieOptOut=&isFirstVisitorSession=true&isAttachmentDisabled=false&isInitialInputFocusDisabled=false&enableWidgetCookieBanner=false&isInCMS=false&hideScrollToButton=true&isIOSMobile=false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ciframe%20data-test-id%3D%5C%22chat-widget-iframe%5C%22%20allowfullscreen%3D%5C%22%5C%22%20title%3D%5C%22Chat%20Widget%5C%22%20id%3D%5C%22hubspot-conversations-iframe%5C%22%20src%3D%5C%22https%3A%2F%2Fapp.hubspot.com%2Fconversations-visitor%2F50275560%2Fthreads%2Futk%2F58057115e3de46aa9c5d60f1ff38c454%3Fuuid%3D015e87b152c14eb9aeed0cfc80b926e7%26mobile%3Dfalse%26mobileSafari%3Dfalse%26hideWelcomeMessage%3Dfalse%26hstc%3D%26domain%3Ducompensar.edu.co%26inApp53%3Dfalse%26messagesUtk%3D58057115e3de46aa9c5d60f1ff38c454%26url%3Dhttps%253A%252F%252Fucompensar.edu.co%252F%26inline%3Dfalse%26isFullscreen%3Dfalse%26globalCookieOptOut%3D%26isFirstVisitorSession%3Dtrue%26isAttachmentDisabled%3Dfalse%26isInitialInputFocusDisabled%3Dfalse%26enableWidgetCookieBanner%3Dfalse%26isInCMS%3Dfalse%26hideScrollToButton%3Dtrue%26isIOSMobile%3Dfalse%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[56]/iframe[1]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 54,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1638,
+        "top": 827,
+        "height": 253,
+        "width": 282
+      },
+      "snippet": "<iframe data-test-id=\"chat-widget-iframe\" allowfullscreen=\"\" title=\"Chat Widget\" id=\"hubspot-conversations-iframe\" src=\"https://app.hubspot.com/conversations-visitor/50275560/threads/utk/58057115e3de46aa9c5d60f1ff38c454?uuid=015e87b152c14eb9aeed0cfc80b926e7&mobile=false&mobileSafari=false&hideWelcomeMessage=false&hstc=&domain=ucompensar.edu.co&inApp53=false&messagesUtk=58057115e3de46aa9c5d60f1ff38c454&url=https%3A%2F%2Fucompensar.edu.co%2F&inline=false&isFullscreen=false&globalCookieOptOut=&isFirstVisitorSession=true&isAttachmentDisabled=false&isInitialInputFocusDisabled=false&enableWidgetCookieBanner=false&isInCMS=false&hideScrollToButton=true&isIOSMobile=false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-test-id%3D%5C%22chat-widget-iframe%5C%22%20allowfullscreen%3D%5C%22%5C%22%20title%3D%5C%22Chat%20Widget%5C%22%20id%3D%5C%22hubspot-conversations-iframe%5C%22%20src%3D%5C%22https%3A%2F%2Fapp.hubspot.com%2Fconversations-visitor%2F50275560%2Fthreads%2Futk%2F58057115e3de46aa9c5d60f1ff38c454%3Fuuid%3D015e87b152c14eb9aeed0cfc80b926e7%26mobile%3Dfalse%26mobileSafari%3Dfalse%26hideWelcomeMessage%3Dfalse%26hstc%3D%26domain%3Ducompensar.edu.co%26inApp53%3Dfalse%26messagesUtk%3D58057115e3de46aa9c5d60f1ff38c454%26url%3Dhttps%253A%252F%252Fucompensar.edu.co%252F%26inline%3Dfalse%26isFullscreen%3Dfalse%26globalCookieOptOut%3D%26isFirstVisitorSession%3Dtrue%26isAttachmentDisabled%3Dfalse%26isInitialInputFocusDisabled%3Dfalse%26enableWidgetCookieBanner%3Dfalse%26isInCMS%3Dfalse%26hideScrollToButton%3Dtrue%26isIOSMobile%3Dfalse%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

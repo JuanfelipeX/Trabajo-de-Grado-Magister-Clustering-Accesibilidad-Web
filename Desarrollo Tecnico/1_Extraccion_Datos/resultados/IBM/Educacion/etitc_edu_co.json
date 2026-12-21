@@ -1,0 +1,3675 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.etitc.edu.co/es/",
+  "titulo": "Escuela Tecnológica Instituto Técnico Central",
+  "elementos_dom": 2400,
+  "fecha": "2026-12-14T22:05:47.632Z",
+  "conteos": {
+    "manual": 8,
+    "potentialviolation": 62,
+    "violation": 24,
+    "potentialrecommendation": 24,
+    "recommendation": 7
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[3]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link type=\"text/css\" rel=\"stylesheet\" href=\"/vendor/animated-event-calendar/dist/simple-calendar.css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20type%3D%5C%22text%2Fcss%5C%22%20rel%3D%5C%22stylesheet%5C%22%20href%3D%5C%22%2Fvendor%2Fanimated-event-calendar%2Fdist%2Fsimple-calendar.css%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[5]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link href=\"/build/app.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22%2Fbuild%2Fapp.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]",
+        "aria": "/document[1]/navigation[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1881,
+        "top": 183,
+        "height": 504,
+        "width": 40
+      },
+      "snippet": "<nav style=\"top: 182.703px;\" class=\"cross__navigation\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20style%3D%5C%22top%3A%20182.703px%3B%5C%22%20class%3D%5C%22cross__navigation%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/img[1]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[1]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1895,
+        "top": 198,
+        "height": 77,
+        "width": 11
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Botón servicios\" src=\"/uploads/images/products/5f34530fa9e7e530162054.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Bot%C3%B3n%20servicios%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f34530fa9e7e530162054.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/img[2]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[1]/link[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1892,
+        "top": 290,
+        "height": 17,
+        "width": 17
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Icono servicios\" src=\"/uploads/images/products/5f3450cb6454a608855769.png\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Icono%20servicios%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f3450cb6454a608855769.png%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/img[1]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[2]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1895,
+        "top": 338,
+        "height": 67,
+        "width": 11
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Botón eventos\" src=\"/uploads/images/products/5f345332b2d1e836736813.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Bot%C3%B3n%20eventos%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f345332b2d1e836736813.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/img[2]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[2]/link[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1892,
+        "top": 419,
+        "height": 18,
+        "width": 17
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Icono eventos\" src=\"/uploads/images/products/5f3451e7e7567508689906.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Icono%20eventos%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f3451e7e7567508689906.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/img[1]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[3]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1895,
+        "top": 467,
+        "height": 71,
+        "width": 11
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Botón noticias\" src=\"/uploads/images/products/5f3453c3769f7833009035.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Bot%C3%B3n%20noticias%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f3453c3769f7833009035.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/img[2]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[3]/link[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1892,
+        "top": 554,
+        "height": 14,
+        "width": 17
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Icono noticias\" src=\"/uploads/images/products/5f345274e5bd0931901774.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Icono%20noticias%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f345274e5bd0931901774.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]/img[1]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[4]/link[1]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1895,
+        "top": 600,
+        "height": 39,
+        "width": 11
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Botón chat\" src=\"/uploads/images/products/5f472648b46f8729440470.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Bot%C3%B3n%20chat%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f472648b46f8729440470.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]/img[2]",
+        "aria": "/document[1]/navigation[2]/list[1]/listitem[4]/link[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1892,
+        "top": 656,
+        "height": 14,
+        "width": 17
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Icono chat\" src=\"/uploads/images/products/5f472668ae52c652372239.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Icono%20chat%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f472668ae52c652372239.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 17,
+        "height": 19,
+        "width": 95
+      },
+      "snippet": "<a href=\"https://www.gov.co/\" target=\"blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2F%5C%22%20target%3D%5C%22blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[2]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 17,
+        "height": 19,
+        "width": 95
+      },
+      "snippet": "<a href=\"https://www.gov.co/\" target=\"blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2F%5C%22%20target%3D%5C%22blank%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/banner[2]/link[2]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 110,
+        "top": 14,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a class=\" pvid-55250 cid-956\" title=\"Ir a English version\" href=\"w3-propertyvalue-55250.html\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22%20pvid-55250%20cid-956%5C%22%20title%3D%5C%22Ir%20a%20English%20version%5C%22%20href%3D%5C%22w3-propertyvalue-55250.html%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 8,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 56,
+        "height": 35,
+        "width": 335
+      },
+      "snippet": "<a href=\"/es/page/leytransparencia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fleytransparencia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 15.36px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        15.36,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 56,
+        "height": 35,
+        "width": 335
+      },
+      "snippet": "<a href=\"/es/page/leytransparencia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015.36px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fleytransparencia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C15.36%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 350,
+        "top": 56,
+        "height": 35,
+        "width": 261
+      },
+      "snippet": "<a href=\"/es/page/atencionciudadano\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fatencionciudadano%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 15.36px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        15.36,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 350,
+        "top": 56,
+        "height": 35,
+        "width": 261
+      },
+      "snippet": "<a href=\"/es/page/atencionciudadano\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015.36px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fatencionciudadano%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C15.36%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 610,
+        "top": 56,
+        "height": 35,
+        "width": 77
+      },
+      "snippet": "<a href=\"/es/page/participa\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fparticipa%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 15.36px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        15.36,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 610,
+        "top": 56,
+        "height": 35,
+        "width": 77
+      },
+      "snippet": "<a href=\"/es/page/participa\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015.36px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fparticipa%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C15.36%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 686,
+        "top": 56,
+        "height": 35,
+        "width": 68
+      },
+      "snippet": "<a href=\"https://intranet.etitc.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fintranet.etitc.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[2]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 15.36px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        15.36,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 686,
+        "top": 56,
+        "height": 35,
+        "width": 68
+      },
+      "snippet": "<a href=\"https://intranet.etitc.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015.36px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fintranet.etitc.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C15.36%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 8,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://twitter.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 8,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://twitter.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 49,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.facebook.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 49,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.facebook.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 89,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 89,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 130,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/etitc/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fetitc%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[4]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 130,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/etitc/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fetitc%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 170,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.linkedin.com/school/escuela-tecnol%C3%B3gica-instituto-t%C3%A9cnico-central/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fschool%2Fescuela-tecnol%25C3%25B3gica-instituto-t%25C3%25A9cnico-central%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[2]/list[2]/listitem[5]/link[1]"
+      },
+      "ruleTime": 8,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 170,
+        "top": 100,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.linkedin.com/school/escuela-tecnol%C3%B3gica-instituto-t%C3%A9cnico-central/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fschool%2Fescuela-tecnol%25C3%25B3gica-instituto-t%25C3%25A9cnico-central%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 207,
+        "top": 92,
+        "height": 45,
+        "width": 620
+      },
+      "snippet": "<nav class=\"top-links\" id=\"top-links__left\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22top-links%5C%22%20id%3D%5C%22top-links__left%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 207,
+        "top": 92,
+        "height": 45,
+        "width": 620
+      },
+      "snippet": "<nav class=\"top-links\" id=\"top-links__left\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22top-links%5C%22%20id%3D%5C%22top-links__left%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 207,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/aspirantes\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Faspirantes%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.12 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.12",
+        14.9952,
+        400,
+        "#ffffff",
+        "#9ebe3d",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 207,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/aspirantes\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Faspirantes%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.12%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%239ebe3d%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 413,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 413,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.50",
+        14.9952,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 413,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.50%22%2C14.9952%2C400%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 620,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/egresados\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Fegresados%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.96 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.96",
+        14.9952,
+        400,
+        "#ffffff",
+        "#7ca23e",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 620,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/egresados\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.96%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Fegresados%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.96%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%237ca23e%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 137,
+        "height": 47,
+        "width": 826
+      },
+      "snippet": "<nav class=\"main-menu\" id=\"main-menu__left\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22main-menu%5C%22%20id%3D%5C%22main-menu__left%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 137,
+        "height": 47,
+        "width": 826
+      },
+      "snippet": "<nav class=\"main-menu\" id=\"main-menu__left\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22main-menu%5C%22%20id%3D%5C%22main-menu__left%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 137,
+        "height": 47,
+        "width": 276
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[1]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 149,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 276,
+        "top": 137,
+        "height": 47,
+        "width": 276
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 290,
+        "top": 149,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 551,
+        "top": 137,
+        "height": 47,
+        "width": 276
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[1]/div[2]/nav[1]/ul[1]/li[3]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[2]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 149,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[2]/a[1]",
+        "aria": "/document[1]/banner[2]/link[3]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 841,
+        "top": 183,
+        "height": 19,
+        "width": 239
+      },
+      "snippet": "<a href=\"/es/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[2]/a[1]/img[1]",
+        "aria": "/document[1]/banner[2]/link[3]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 841,
+        "top": 107,
+        "height": 176,
+        "width": 239
+      },
+      "snippet": "<img longdesc=\"\" alt=\"Logo ITC\" src=\"/uploads/images/products/69f3a467d4261606450120.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22Logo%20ITC%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F69f3a467d4261606450120.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 92,
+        "height": 46,
+        "width": 620
+      },
+      "snippet": "<nav class=\"top-links\" id=\"top-links__right\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22top-links%5C%22%20id%3D%5C%22top-links__right%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 92,
+        "height": 46,
+        "width": 620
+      },
+      "snippet": "<nav class=\"top-links\" id=\"top-links__right\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22top-links%5C%22%20id%3D%5C%22top-links__right%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "3.50",
+        14.9952,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.50%22%2C14.9952%2C400%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1301,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/administrativos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Fadministrativos%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.22 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "4.22",
+        14.9952,
+        400,
+        "#ffffff",
+        "#5a873f",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1301,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/administrativos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.22%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Fadministrativos%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.22%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%235a873f%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[3]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1508,
+        "top": 92,
+        "height": 45,
+        "width": 207
+      },
+      "snippet": "<a href=\"/es/inicio/empresario\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Finicio%2Fempresario%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/banner[2]/textbox[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1715,
+        "top": 92,
+        "height": 45,
+        "width": 136
+      },
+      "snippet": "<input id=\"header-search-d\" placeholder=\"Buscar\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cinput%20id%3D%5C%22header-search-d%5C%22%20placeholder%3D%5C%22Buscar%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/banner[2]/textbox[1]"
+      },
+      "ruleTime": 28,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1715,
+        "top": 92,
+        "height": 45,
+        "width": 136
+      },
+      "snippet": "<input id=\"header-search-d\" placeholder=\"Buscar\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cinput%20id%3D%5C%22header-search-d%5C%22%20placeholder%3D%5C%22Buscar%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/banner[2]/textbox[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_placeholder_only",
+      "message": "The ‘placeholder’ is the only visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1715,
+        "top": 92,
+        "height": 45,
+        "width": 136
+      },
+      "snippet": "<input id=\"header-search-d\" placeholder=\"Buscar\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20%E2%80%98placeholder%E2%80%99%20is%20the%20only%20visible%20label%22%2C%22snippet%22%3A%22%3Cinput%20id%3D%5C%22header-search-d%5C%22%20placeholder%3D%5C%22Buscar%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_placeholder_only%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[2]/button[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 92,
+        "height": 45,
+        "width": 45
+      },
+      "snippet": "<button onclick=\"googleSearchD()\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22googleSearchD()%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[2]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 92,
+        "height": 45,
+        "width": 45
+      },
+      "snippet": "<button onclick=\"googleSearchD()\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22googleSearchD()%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[2]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 92,
+        "height": 45,
+        "width": 45
+      },
+      "snippet": "<button onclick=\"googleSearchD()\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22googleSearchD()%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[2]/button[1]"
+      },
+      "ruleTime": 21,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 92,
+        "height": 45,
+        "width": 45
+      },
+      "snippet": "<button onclick=\"googleSearchD()\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22googleSearchD()%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/banner[2]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 13.9968px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        13.9968,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 92,
+        "height": 45,
+        "width": 69
+      },
+      "snippet": "<a href=\"/en/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013.9968px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fen%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C13.9968%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 138,
+        "height": 47,
+        "width": 826
+      },
+      "snippet": "<nav class=\"main-menu\" id=\"main-menu__right\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22main-menu%5C%22%20id%3D%5C%22main-menu__right%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 138,
+        "height": 47,
+        "width": 826
+      },
+      "snippet": "<nav class=\"main-menu\" id=\"main-menu__right\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22main-menu%5C%22%20id%3D%5C%22main-menu__right%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 138,
+        "height": 47,
+        "width": 276
+      },
+      "snippet": "<a href=\"/es/page/orii\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Forii%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]/ul[1]/li[1]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1110,
+        "top": 150,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1370,
+        "top": 138,
+        "height": 47,
+        "width": 276
+      },
+      "snippet": "<a href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]/ul[1]/li[2]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1385,
+        "top": 150,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[3]/section[3]/div[2]/nav[1]/ul[1]/li[3]/a[1]/span[1]",
+        "aria": "/document[1]/banner[2]/navigation[4]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.85 with its background is less than the WCAG AA minimum requirements for text of size 14.9952px and weight of 400",
+      "messageArgs": [
+        "2.85",
+        14.9952,
+        400,
+        "#ffffff",
+        "#999999",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1660,
+        "top": 150,
+        "height": 23,
+        "width": 229
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.85%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014.9952px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.85%22%2C14.9952%2C400%2C%22%23ffffff%22%2C%22%23999999%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 72,
+        "top": 947,
+        "height": 89,
+        "width": 411
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://soytransparente.etitc.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsoytransparente.etitc.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 72,
+        "top": 947,
+        "height": 89,
+        "width": 411
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://soytransparente.etitc.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsoytransparente.etitc.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 485,
+        "top": 947,
+        "height": 89,
+        "width": 281
+      },
+      "snippet": "<a href=\"/es/page/blog-rector\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fblog-rector%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[2]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 600,
+        "top": 947,
+        "height": 54,
+        "width": 51
+      },
+      "snippet": "<img longdesc=\"/es/page/blog-rector\" alt=\"Icono blog del rector\" src=\"/uploads/images/products/5f2456e084d87203874373.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%2Fes%2Fpage%2Fblog-rector%5C%22%20alt%3D%5C%22Icono%20blog%20del%20rector%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f2456e084d87203874373.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[3]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 768,
+        "top": 947,
+        "height": 89,
+        "width": 327
+      },
+      "snippet": "<a href=\"/es/page/rendicion-cuentas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Frendicion-cuentas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[3]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[3]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 909,
+        "top": 947,
+        "height": 54,
+        "width": 45
+      },
+      "snippet": "<img longdesc=\"/es/page/rendicion-cuentas\" alt=\"Icono rendición de cuentas\" src=\"/uploads/images/products/5f245704cae83920932646.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%2Fes%2Fpage%2Frendicion-cuentas%5C%22%20alt%3D%5C%22Icono%20rendici%C3%B3n%20de%20cuentas%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f245704cae83920932646.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1096,
+        "top": 947,
+        "height": 89,
+        "width": 400
+      },
+      "snippet": "<a href=\"/es/page/nosotros&transformacion\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fes%2Fpage%2Fnosotros%26transformacion%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[4]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[4]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1267,
+        "top": 947,
+        "height": 54,
+        "width": 58
+      },
+      "snippet": "<img longdesc=\"/es/page/nosotros&transformacion\" alt=\"Informacion\" src=\"/uploads/images/products/5f245767625eb474674399.svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%2Fes%2Fpage%2Fnosotros%26transformacion%5C%22%20alt%3D%5C%22Informacion%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F5f245767625eb474674399.svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1498,
+        "top": 947,
+        "height": 89,
+        "width": 351
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.emitc.co/radio/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.emitc.co%2Fradio%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1498,
+        "top": 947,
+        "height": 89,
+        "width": 351
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.emitc.co/radio/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.emitc.co%2Fradio%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<section style=\"background-image: url(/uploads/images/products/6b0fa1e57c120415408818.jpg)\" class=\"page-content\" id=\"home-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20style%3D%5C%22background-image%3A%20url(%2Fuploads%2Fimages%2Fproducts%2F6b0fa1e57c120415408818.jpg)%5C%22%20class%3D%5C%22page-content%5C%22%20id%3D%5C%22home-content%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 1140,
+        "height": 30,
+        "width": 1891
+      },
+      "snippet": "<nav class=\"menu-footer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22menu-footer%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 290,
+        "top": 1140,
+        "height": 30,
+        "width": 223
+      },
+      "snippet": "<a href=\"/archives/directoriopersonal.pdf\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Farchives%2Fdirectoriopersonal.pdf%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 290,
+        "top": 1140,
+        "height": 30,
+        "width": 223
+      },
+      "snippet": "<a href=\"/archives/directoriopersonal.pdf\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Farchives%2Fdirectoriopersonal.pdf%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 513,
+        "top": 1140,
+        "height": 30,
+        "width": 278
+      },
+      "snippet": "<a href=\"http://ninos.itc.edu.co/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22http%3A%2F%2Fninos.itc.edu.co%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Escuela Tecnológica Instituto Técnico Central' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Escuela Tecnológica Instituto Técnico Central"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1238,
+        "height": 33,
+        "width": 621
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Escuela%20Tecnol%C3%B3gica%20Instituto%20T%C3%A9cnico%20Central'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Escuela%20Tecnol%C3%B3gica%20Instituto%20T%C3%A9cnico%20Central%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1289,
+        "height": 19,
+        "width": 270
+      },
+      "snippet": "<a title=\"Ver más\" target=\"_blank\" href=\"/archives/res204762026.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ver%20m%C3%A1s%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2Farchives%2Fres204762026.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1289,
+        "height": 19,
+        "width": 270
+      },
+      "snippet": "<a title=\"Ver más\" target=\"_blank\" href=\"/archives/res204762026.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ver%20m%C3%A1s%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2Farchives%2Fres204762026.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Dirección: Calle 13 # 16 - 74. Bogotá, Colombia' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Dirección: Calle 13 # 16 - 74. Bogotá, Colombia"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1326,
+        "height": 139,
+        "width": 621
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Direcci%C3%B3n%3A%20Calle%2013%20%23%2016%20-%2074.%C2%A0Bogot%C3%A1%2C%20Colombia'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Direcci%C3%B3n%3A%20Calle%2013%20%23%2016%20-%2074.%C2%A0Bogot%C3%A1%2C%20Colombia%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[3]/br[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Código Postal para la República de Colombia: 111411' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Código Postal para la República de Colombia: 111411"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 806,
+        "top": 1328,
+        "height": 19,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'C%C3%B3digo%20Postal%20para%20la%20Rep%C3%BAblica%20de%20Colombia%3A%C2%A0111411'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22C%C3%B3digo%20Postal%20para%20la%20Rep%C3%BAblica%20de%20Colombia%3A%C2%A0111411%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[3]/br[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Teléfono Conmutador: +57(601) 344 3000' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Teléfono Conmutador: +57(601) 344 3000"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 847,
+        "top": 1351,
+        "height": 19,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Tel%C3%A9fono%20Conmutador%3A%20%2B57(601)%20344%203000'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Tel%C3%A9fono%20Conmutador%3A%20%2B57(601)%20344%203000%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a facebook\" target=\"_blank\" href=\"https://www.facebook.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20facebook%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 525,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a instagram\" target=\"_blank\" href=\"https://www.instagram.com/etitc/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20instagram%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fetitc%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 562,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a twitter\" target=\"_blank\" href=\"https://twitter.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20twitter%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 599,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a youtube\" target=\"_blank\" href=\"https://www.youtube.com/etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20youtube%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fetitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[5]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 636,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a linkedin\" target=\"_blank\" href=\"https://www.linkedin.com/school/escuela-tecnol%C3%B3gica-instituto-t%C3%A9cnico-central/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20linkedin%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fschool%2Fescuela-tecnol%25C3%25B3gica-instituto-t%25C3%25A9cnico-central%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[6]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 673,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a tiktok\" target=\"_blank\" href=\"https://www.tiktok.com/@etitc\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20tiktok%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40etitc%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[5]/a[7]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 710,
+        "top": 1580,
+        "height": 19,
+        "width": 37
+      },
+      "snippet": "<a title=\"Ir a Canal en WhatsApp\" target=\"_blank\" href=\"https://whatsapp.com/channel/0029Va06UXaAO7ROU13wjv0R\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20a%20Canal%20en%20WhatsApp%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029Va06UXaAO7ROU13wjv0R%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 1635,
+        "height": 19,
+        "width": 280
+      },
+      "snippet": "<a title=\"Ver política\" target=\"_blank\" href=\"https://www.etitc.edu.co/es/page/nosotros&seguridad-portal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ver%20pol%C3%ADtica%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.etitc.edu.co%2Fes%2Fpage%2Fnosotros%26seguridad-portal%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[6]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 1635,
+        "height": 19,
+        "width": 58
+      },
+      "snippet": "<a title=\"Ir al SIAC\" target=\"_blank\" href=\"https://siac.itc.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ir%20al%20SIAC%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsiac.itc.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[1]/p[6]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1635,
+        "height": 19,
+        "width": 93
+      },
+      "snippet": "<a title=\"Ver mapa\" target=\"_blank\" href=\"https://www.etitc.edu.co/es/mapa-sitio\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ver%20mapa%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.etitc.edu.co%2Fes%2Fmapa-sitio%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[2]/img[1]",
+        "aria": "/document[1]/contentinfo[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1138,
+        "top": 1238,
+        "height": 97,
+        "width": 296
+      },
+      "snippet": "<img longdesc=\"\" alt=\"imagen\" src=\"/uploads/images/products/60d64b52ce480094402153.svg\" class=\"w-100 h-auto mb-2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22imagen%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F60d64b52ce480094402153.svg%5C%22%20class%3D%5C%22w-100%20h-auto%20mb-2%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_longdesc_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[1]/div[2]/div[1]/div[2]/img[2]",
+        "aria": "/document[1]/contentinfo[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file designated by the 'longdesc' attribute contains valid HTML content (file extension not recognized)",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1138,
+        "top": 1342,
+        "height": 140,
+        "width": 296
+      },
+      "snippet": "<img longdesc=\"\" alt=\"certificado icontec\" src=\"/uploads/images/products/6009afa5b7f81980049547.png\" class=\"w-100 h-auto mb-2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_longdesc_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20designated%20by%20the%20'longdesc'%20attribute%20contains%20valid%20HTML%20content%20(file%20extension%20not%20recognized)%22%2C%22snippet%22%3A%22%3Cimg%20longdesc%3D%5C%22%5C%22%20alt%3D%5C%22certificado%20icontec%5C%22%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F6009afa5b7f81980049547.png%5C%22%20class%3D%5C%22w-100%20h-auto%20mb-2%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_longdesc_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[2]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1702,
+        "height": 90,
+        "width": 1920
+      },
+      "snippet": "<section class=\"footer__bottom align-items-center justify-content-md-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20class%3D%5C%22footer__bottom%20align-items-center%20justify-content-md-between%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/section[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1382,
+        "top": 1817,
+        "height": 21,
+        "width": 134
+      },
+      "snippet": "<a class=\"text-white\" target=\"_blank\" href=\"https://www.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'X' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "X"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<div class=\"popUpItc container-box view\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'X'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22popUpItc%20container-box%20view%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22X%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'X' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "X"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 384,
+        "top": 114,
+        "height": 853,
+        "width": 1152
+      },
+      "snippet": "<div class=\"box\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'X'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22box%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22X%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/a[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1498,
+        "top": 124,
+        "height": 29,
+        "width": 29
+      },
+      "snippet": "<a class=\"close close-popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22close%20close-popup%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/a[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 19.2px and weight of 700",
+      "messageArgs": [
+        "1.57",
+        19.2,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1498,
+        "top": 124,
+        "height": 29,
+        "width": 29
+      },
+      "snippet": "<a class=\"close close-popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2019.2px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22close%20close-popup%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.57%22%2C19.2%2C700%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[425]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 500,
+        "height": 18,
+        "width": 1076
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.etitc.edu.co/es/noticia/218\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.etitc.edu.co%2Fes%2Fnoticia%2F218%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[425]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 500,
+        "height": 18,
+        "width": 1076
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.etitc.edu.co/es/noticia/218\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.etitc.edu.co%2Fes%2Fnoticia%2F218%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[425]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 500,
+        "height": 18,
+        "width": 1076
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.etitc.edu.co/es/noticia/218\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.etitc.edu.co%2Fes%2Fnoticia%2F218%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/a[1]/img[1]",
+        "aria": "/document[1]/link[425]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 153,
+        "height": 717,
+        "width": 1076
+      },
+      "snippet": "<img src=\"/uploads/images/products/6b1f5372e3703535903752.jpg\" class=\"w-100\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22%2Fuploads%2Fimages%2Fproducts%2F6b1f5372e3703535903752.jpg%5C%22%20class%3D%5C%22w-100%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Continuar' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Continuar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 869,
+        "height": 59,
+        "width": 1076
+      },
+      "snippet": "<div class=\"text-center pt-4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Continuar'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22text-center%20pt-4%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Continuar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 893,
+        "height": 35,
+        "width": 132
+      },
+      "snippet": "<a class=\"btn close-popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20close-popup%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.20 with its background is less than the WCAG AA minimum requirements for text of size 15.4px and weight of 700",
+      "messageArgs": [
+        "2.20",
+        15.4,
+        700,
+        "#ffffff",
+        "#8fbe29",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 893,
+        "height": 35,
+        "width": 132
+      },
+      "snippet": "<a class=\"btn close-popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015.4px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20close-popup%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.20%22%2C15.4%2C700%2C%22%23ffffff%22%2C%22%238fbe29%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/img[1]",
+        "aria": "/document[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 384,
+        "top": 956,
+        "height": 11,
+        "width": 1152
+      },
+      "snippet": "<img src=\"/images/border-popup.png\" class=\"borde\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22%2Fimages%2Fborder-popup.png%5C%22%20class%3D%5C%22borde%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1053,
+        "top": 104,
+        "height": 50,
+        "width": 134
+      },
+      "snippet": "<button id=\"onesignal-slidedown-allow-button\" class=\"align-right primary slidedown-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22onesignal-slidedown-allow-button%5C%22%20class%3D%5C%22align-right%20primary%20slidedown-button%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/button[4]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1053,
+        "top": 104,
+        "height": 50,
+        "width": 134
+      },
+      "snippet": "<button id=\"onesignal-slidedown-allow-button\" class=\"align-right primary slidedown-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22onesignal-slidedown-allow-button%5C%22%20class%3D%5C%22align-right%20primary%20slidedown-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/button[5]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 904,
+        "top": 104,
+        "height": 50,
+        "width": 138
+      },
+      "snippet": "<button id=\"onesignal-slidedown-cancel-button\" class=\"align-right secondary slidedown-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22onesignal-slidedown-cancel-button%5C%22%20class%3D%5C%22align-right%20secondary%20slidedown-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

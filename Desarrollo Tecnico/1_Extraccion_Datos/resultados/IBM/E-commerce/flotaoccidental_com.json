@@ -1,0 +1,2806 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.flotaoccidental.com/",
+  "titulo": "Inicio - Flota Occidental",
+  "elementos_dom": 777,
+  "fecha": "2026-12-16T10:28:45.894Z",
+  "conteos": {
+    "manual": 9,
+    "potentialviolation": 33,
+    "recommendation": 1,
+    "violation": 22,
+    "potentialrecommendation": 31
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style id=\"wp-img-auto-sizes-contain-inline-css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20id%3D%5C%22wp-img-auto-sizes-contain-inline-css%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[10]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 17,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://www.flotaoccidental.com/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.14.0\" id=\"astra-theme-css-css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fwp-content%2Fthemes%2Fastra%2Fassets%2Fcss%2Fminified%2Fmain.min.css%3Fver%3D4.14.0%5C%22%20id%3D%5C%22astra-theme-css-css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 21,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 692,
+        "top": 29,
+        "height": 40,
+        "width": 56
+      },
+      "snippet": "<a class=\"menu-link\" aria-current=\"page\" href=\"https://www.flotaoccidental.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20aria-current%3D%5C%22page%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[1]/a[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 707,
+        "top": 39,
+        "height": 21,
+        "width": 26
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 26 21\" height=\"21\" width=\"26\" class=\"menu__linkIcon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2026%2021%5C%22%20height%3D%5C%2221%5C%22%20width%3D%5C%2226%5C%22%20class%3D%5C%22menu__linkIcon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 748,
+        "top": 29,
+        "height": 40,
+        "width": 181
+      },
+      "snippet": "<a class=\"menu-link\" href=\"#\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22%23%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[2]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 903,
+        "top": 44,
+        "height": 11,
+        "width": 11
+      },
+      "snippet": "<svg y=\"0px\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" x=\"0px\" width=\"26px\" viewBox=\"57 35.171 26 16.043\" version=\"1.1\" height=\"16.043px\" enable-background=\"new 57 35.171 26 16.043\" class=\"ast-arrow-svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20y%3D%5C%220px%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xml%3Aspace%3D%5C%22preserve%5C%22%20x%3D%5C%220px%5C%22%20width%3D%5C%2226px%5C%22%20viewBox%3D%5C%2257%2035.171%2026%2016.043%5C%22%20version%3D%5C%221.1%5C%22%20height%3D%5C%2216.043px%5C%22%20enable-background%3D%5C%22new%2057%2035.171%2026%2016.043%5C%22%20class%3D%5C%22ast-arrow-svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 929,
+        "top": 29,
+        "height": 40,
+        "width": 97
+      },
+      "snippet": "<a class=\"menu-link\" href=\"#\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22%23%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[3]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1000,
+        "top": 44,
+        "height": 11,
+        "width": 11
+      },
+      "snippet": "<svg y=\"0px\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" x=\"0px\" width=\"26px\" viewBox=\"57 35.171 26 16.043\" version=\"1.1\" height=\"16.043px\" enable-background=\"new 57 35.171 26 16.043\" class=\"ast-arrow-svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20y%3D%5C%220px%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xml%3Aspace%3D%5C%22preserve%5C%22%20x%3D%5C%220px%5C%22%20width%3D%5C%2226px%5C%22%20viewBox%3D%5C%2257%2035.171%2026%2016.043%5C%22%20version%3D%5C%221.1%5C%22%20height%3D%5C%2216.043px%5C%22%20enable-background%3D%5C%22new%2057%2035.171%2026%2016.043%5C%22%20class%3D%5C%22ast-arrow-svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1026,
+        "top": 29,
+        "height": 40,
+        "width": 104
+      },
+      "snippet": "<a class=\"menu-link\" href=\"#\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22%23%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[4]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1104,
+        "top": 44,
+        "height": 11,
+        "width": 11
+      },
+      "snippet": "<svg y=\"0px\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" x=\"0px\" width=\"26px\" viewBox=\"57 35.171 26 16.043\" version=\"1.1\" height=\"16.043px\" enable-background=\"new 57 35.171 26 16.043\" class=\"ast-arrow-svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20y%3D%5C%220px%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xml%3Aspace%3D%5C%22preserve%5C%22%20x%3D%5C%220px%5C%22%20width%3D%5C%2226px%5C%22%20viewBox%3D%5C%2257%2035.171%2026%2016.043%5C%22%20version%3D%5C%221.1%5C%22%20height%3D%5C%2216.043px%5C%22%20enable-background%3D%5C%22new%2057%2035.171%2026%2016.043%5C%22%20class%3D%5C%22ast-arrow-svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1297,
+        "top": 29,
+        "height": 40,
+        "width": 95
+      },
+      "snippet": "<a class=\"menu-link\" href=\"#\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22%23%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[6]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[6]/link[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1366,
+        "top": 44,
+        "height": 11,
+        "width": 11
+      },
+      "snippet": "<svg y=\"0px\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\" x=\"0px\" width=\"26px\" viewBox=\"57 35.171 26 16.043\" version=\"1.1\" height=\"16.043px\" enable-background=\"new 57 35.171 26 16.043\" class=\"ast-arrow-svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20y%3D%5C%220px%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xml%3Aspace%3D%5C%22preserve%5C%22%20x%3D%5C%220px%5C%22%20width%3D%5C%2226px%5C%22%20viewBox%3D%5C%2257%2035.171%2026%2016.043%5C%22%20version%3D%5C%221.1%5C%22%20height%3D%5C%2216.043px%5C%22%20enable-background%3D%5C%22new%2057%2035.171%2026%2016.043%5C%22%20class%3D%5C%22ast-arrow-svg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 48,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 98,
+        "height": 520,
+        "width": 557
+      },
+      "snippet": "<iframe title=\"Compra\" src=\"https://www.flotaoccidental.com/formulario/compra.php\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20title%3D%5C%22Compra%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fformulario%2Fcompra.php%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 520,
+        "width": 557
+      },
+      "snippet": "<html lang=\"es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%20lang%3D%5C%22es%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 520,
+        "width": 557
+      },
+      "snippet": "<body class=\"p-3 gradient\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cbody%20class%3D%5C%22p-3%20gradient%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 144,
+        "top": 18,
+        "height": 44,
+        "width": 165
+      },
+      "snippet": "<button onclick=\"clickroundtrip()\" class=\"button button--pill button--current\" id=\"button--round-tripInput\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22clickroundtrip()%5C%22%20class%3D%5C%22button%20button--pill%20button--current%5C%22%20id%3D%5C%22button--round-tripInput%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/button[1]"
+      },
+      "ruleTime": 125,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 144,
+        "top": 18,
+        "height": 44,
+        "width": 165
+      },
+      "snippet": "<button onclick=\"clickroundtrip()\" class=\"button button--pill button--current\" id=\"button--round-tripInput\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22clickroundtrip()%5C%22%20class%3D%5C%22button%20button--pill%20button--current%5C%22%20id%3D%5C%22button--round-tripInput%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 327,
+        "top": 18,
+        "height": 44,
+        "width": 87
+      },
+      "snippet": "<button onclick=\"clickoneway()\" class=\"button button--pill\" id=\"button--one-wayInput\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22clickoneway()%5C%22%20class%3D%5C%22button%20button--pill%5C%22%20id%3D%5C%22button--one-wayInput%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/button[2]"
+      },
+      "ruleTime": 110,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 327,
+        "top": 18,
+        "height": 44,
+        "width": 87
+      },
+      "snippet": "<button onclick=\"clickoneway()\" class=\"button button--pill\" id=\"button--one-wayInput\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22clickoneway()%5C%22%20class%3D%5C%22button%20button--pill%5C%22%20id%3D%5C%22button--one-wayInput%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[1]/label[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.92",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 62,
+        "height": 26,
+        "width": 500
+      },
+      "snippet": "<label for=\"origenCompra\" class=\"mb-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Clabel%20for%3D%5C%22origenCompra%5C%22%20class%3D%5C%22mb-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "input_fields_grouped",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[1]/select[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/combobox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Use the <fieldset> element to group logically related input elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 93,
+        "height": 42,
+        "width": 500
+      },
+      "snippet": "<select onchange=\"destinosCompra(this.value)\" name=\"origenCompra\" id=\"origenCompra\" class=\"input\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_fields_grouped.html#%7B%22message%22%3A%22Use%20the%20%3Cfieldset%3E%20element%20to%20group%20logically%20related%20input%20elements%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22destinosCompra(this.value)%5C%22%20name%3D%5C%22origenCompra%5C%22%20id%3D%5C%22origenCompra%5C%22%20class%3D%5C%22input%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22input_fields_grouped%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_onchange_review",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[1]/select[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/combobox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warning",
+      "message": "Confirm that the user is advised if, due to a change of element value, a form automatically submits, a new window opens, or a change in focus occurs",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 93,
+        "height": 42,
+        "width": 500
+      },
+      "snippet": "<select onchange=\"destinosCompra(this.value)\" name=\"origenCompra\" id=\"origenCompra\" class=\"input\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_onchange_review.html#%7B%22message%22%3A%22Confirm%20that%20the%20user%20is%20advised%20if%2C%20due%20to%20a%20change%20of%20element%20value%2C%20a%20form%20automatically%20submits%2C%20a%20new%20window%20opens%2C%20or%20a%20change%20in%20focus%20occurs%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22destinosCompra(this.value)%5C%22%20name%3D%5C%22origenCompra%5C%22%20id%3D%5C%22origenCompra%5C%22%20class%3D%5C%22input%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warning%22%2C%22ruleId%22%3A%22input_onchange_review%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_select_review",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[1]/select[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/combobox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that no change of context or action occurs when selection options in this component receive focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 93,
+        "height": 42,
+        "width": 500
+      },
+      "snippet": "<select onchange=\"destinosCompra(this.value)\" name=\"origenCompra\" id=\"origenCompra\" class=\"input\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_select_review.html#%7B%22message%22%3A%22Verify%20that%20no%20change%20of%20context%20or%20action%20occurs%20when%20selection%20options%20in%20this%20component%20receive%20focus%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22destinosCompra(this.value)%5C%22%20name%3D%5C%22origenCompra%5C%22%20id%3D%5C%22origenCompra%5C%22%20class%3D%5C%22input%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_select_review%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "select_options_grouped",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[1]/select[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/combobox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Group of related options may need <optgroup>",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 93,
+        "height": 42,
+        "width": 500
+      },
+      "snippet": "<select onchange=\"destinosCompra(this.value)\" name=\"origenCompra\" id=\"origenCompra\" class=\"input\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/select_options_grouped.html#%7B%22message%22%3A%22Group%20of%20related%20options%20may%20need%20%3Coptgroup%3E%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22destinosCompra(this.value)%5C%22%20name%3D%5C%22origenCompra%5C%22%20id%3D%5C%22origenCompra%5C%22%20class%3D%5C%22input%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22select_options_grouped%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[2]/label[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.92",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 135,
+        "height": 26,
+        "width": 500
+      },
+      "snippet": "<label for=\"destinoCompra\" class=\"mb-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Clabel%20for%3D%5C%22destinoCompra%5C%22%20class%3D%5C%22mb-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "input_fields_grouped",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[2]/select[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/combobox[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Use the <fieldset> element to group logically related input elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 166,
+        "height": 42,
+        "width": 500
+      },
+      "snippet": "<select name=\"destinoCompra\" id=\"destinoCompra\" class=\"input\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_fields_grouped.html#%7B%22message%22%3A%22Use%20the%20%3Cfieldset%3E%20element%20to%20group%20logically%20related%20input%20elements%22%2C%22snippet%22%3A%22%3Cselect%20name%3D%5C%22destinoCompra%5C%22%20id%3D%5C%22destinoCompra%5C%22%20class%3D%5C%22input%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22input_fields_grouped%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[3]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Fecha de salida' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Fecha de salida"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 208,
+        "height": 77,
+        "width": 500
+      },
+      "snippet": "<div class=\"inputGroup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Fecha%20de%20salida'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22inputGroup%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Fecha%20de%20salida%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[3]/label[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.92",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 208,
+        "height": 26,
+        "width": 500
+      },
+      "snippet": "<label for=\"fechaCompra\" class=\"mb-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Clabel%20for%3D%5C%22fechaCompra%5C%22%20class%3D%5C%22mb-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[4]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Fecha de regreso' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Fecha de regreso"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 284,
+        "height": 77,
+        "width": 500
+      },
+      "snippet": "<div class=\"inputGroup returnInput\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Fecha%20de%20regreso'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22inputGroup%20returnInput%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Fecha%20de%20regreso%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[4]/label[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.92",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 284,
+        "height": 26,
+        "width": 500
+      },
+      "snippet": "<label for=\"fechaRegreso\" class=\"mb-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Clabel%20for%3D%5C%22fechaRegreso%5C%22%20class%3D%5C%22mb-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[5]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 29,
+        "top": 370,
+        "height": 44,
+        "width": 500
+      },
+      "snippet": "<div class=\"dFlex justifyContent--center\" style=\"margin-top: 10px\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22dFlex%20justifyContent--center%5C%22%20style%3D%5C%22margin-top%3A%2010px%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/form[1]/div[5]/button[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/form[1]/button[1]"
+      },
+      "ruleTime": 79,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 213,
+        "top": 370,
+        "height": 44,
+        "width": 132
+      },
+      "snippet": "<button class=\"button button--primary\" id=\"enviar\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22button%20button--primary%5C%22%20id%3D%5C%22enviar%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 117,
+        "top": 424,
+        "height": 22,
+        "width": 279
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.flotaoccidental.co/cliente/consultadatos\" class=\"white\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.co%2Fcliente%2Fconsultadatos%5C%22%20class%3D%5C%22white%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 400",
+      "messageArgs": [
+        "3.92",
+        18,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 117,
+        "top": 424,
+        "height": 22,
+        "width": 279
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.flotaoccidental.co/cliente/consultadatos\" class=\"white\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.co%2Fcliente%2Fconsultadatos%5C%22%20class%3D%5C%22white%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C18%2C400%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 395,
+        "top": 424,
+        "height": 22,
+        "width": 46
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.flotaoccidental.co/cliente/consultadatos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.co%2Fcliente%2Fconsultadatos%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/iframe[1]/html[1]/body[1]/section[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/document[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        18,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 395,
+        "top": 424,
+        "height": 22,
+        "width": 46
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.flotaoccidental.co/cliente/consultadatos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.co%2Fcliente%2Fconsultadatos%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C400%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 557,
+        "top": 98,
+        "height": 520,
+        "width": 1357
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 557,
+        "top": 98,
+        "height": 520,
+        "width": 1357
+      },
+      "snippet": "<a target=\"_blank\" class=\"full-section-link\" href=\"https://wa.me/+573102593490\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22full-section-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwa.me%2F%2B573102593490%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 557,
+        "top": 98,
+        "height": 520,
+        "width": 1357
+      },
+      "snippet": "<a target=\"_blank\" class=\"full-section-link\" href=\"https://wa.me/+573102593490\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22full-section-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwa.me%2F%2B573102593490%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[2]/graphics-document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 505,
+        "top": 826,
+        "height": 70,
+        "width": 70
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 70 70\" height=\"70\" width=\"70\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2070%2070%5C%22%20height%3D%5C%2270%5C%22%20width%3D%5C%2270%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 715,
+        "top": 826,
+        "height": 70,
+        "width": 70
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 70 70\" height=\"70\" width=\"70\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2070%2070%5C%22%20height%3D%5C%2270%5C%22%20width%3D%5C%2270%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 925,
+        "top": 826,
+        "height": 70,
+        "width": 70
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 70 70\" height=\"70\" width=\"70\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2070%2070%5C%22%20height%3D%5C%2270%5C%22%20width%3D%5C%2270%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1135,
+        "top": 826,
+        "height": 70,
+        "width": 70
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 70 70\" height=\"70\" width=\"70\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2070%2070%5C%22%20height%3D%5C%2270%5C%22%20width%3D%5C%2270%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1345,
+        "top": 826,
+        "height": 70,
+        "width": 70
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 70 70\" height=\"70\" width=\"70\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2070%2070%5C%22%20height%3D%5C%2270%5C%22%20width%3D%5C%2270%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 415,
+        "top": 1276,
+        "height": 250,
+        "width": 250
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 34px and weight of 700",
+      "messageArgs": [
+        "1.26",
+        34,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 483,
+        "top": 1472,
+        "height": 34,
+        "width": 116
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2034px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.26%22%2C34%2C700%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 695,
+        "top": 1276,
+        "height": 250,
+        "width": 250
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 34px and weight of 700",
+      "messageArgs": [
+        "1.26",
+        34,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 755,
+        "top": 1472,
+        "height": 34,
+        "width": 132
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2034px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.26%22%2C34%2C700%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 1276,
+        "height": 250,
+        "width": 250
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[9]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 34px and weight of 700",
+      "messageArgs": [
+        "1.26",
+        34,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1046,
+        "top": 1472,
+        "height": 34,
+        "width": 110
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2034px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.26%22%2C34%2C700%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1255,
+        "top": 1276,
+        "height": 250,
+        "width": 250
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[10]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 34px and weight of 700",
+      "messageArgs": [
+        "1.26",
+        34,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1326,
+        "top": 1472,
+        "height": 34,
+        "width": 109
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2034px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.26%22%2C34%2C700%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[4]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1631,
+        "height": 281,
+        "width": 1920
+      },
+      "snippet": "<section data-settings=\"{\"background_background\":\"classic\"}\" data-e-type=\"section\" data-element_type=\"section\" data-id=\"3b462ab\" class=\"elementor-section elementor-top-section elementor-element elementor-element-3b462ab elementor-section-full_width elementor-section-height-default elementor-section-height-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20data-settings%3D%5C%22%7B%5C%22background_background%5C%22%3A%5C%22classic%5C%22%7D%5C%22%20data-e-type%3D%5C%22section%5C%22%20data-element_type%3D%5C%22section%5C%22%20data-id%3D%5C%223b462ab%5C%22%20class%3D%5C%22elementor-section%20elementor-top-section%20elementor-element%20elementor-element-3b462ab%20elementor-section-full_width%20elementor-section-height-default%20elementor-section-height-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[11]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 466,
+        "top": 1792,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 24 24\" height=\"24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2224%5C%22%20width%3D%5C%2224%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[11]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 16px and weight of 500",
+      "messageArgs": [
+        "3.92",
+        16,
+        500
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 505,
+        "top": 1796,
+        "height": 16,
+        "width": 62
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C16%2C500%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h4[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.94 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.94",
+        18,
+        700,
+        "#ee0407",
+        "#010f4f",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2655,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<h4>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.94%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch4%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.94%22%2C18%2C700%2C%22%23ee0407%22%2C%22%23010f4f%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2691,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573104494444\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573104494444%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 49,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2691,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573104494444\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573104494444%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2723,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573233086184\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573233086184%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[2]"
+      },
+      "ruleTime": 15,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2723,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573233086184\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573233086184%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2755,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573128324711\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573128324711%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]/link[3]"
+      },
+      "ruleTime": 16,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2755,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://api.whatsapp.com/send?phone=573128324711\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573128324711%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2819,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"tel:6063211651\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22tel%3A6063211651%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2851,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"tel:3105079999\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22tel%3A3105079999%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2883,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"mailto:servicioalcliente@flotaoccidental.com\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22mailto%3Aservicioalcliente%40flotaoccidental.com%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2915,
+        "height": 22,
+        "width": 367
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"mailto:servicioalcliente@flotaoccidental.com\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22mailto%3Aservicioalcliente%40flotaoccidental.com%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/h4[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.94 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "3.94",
+        18,
+        700,
+        "#ee0407",
+        "#010f4f",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2655,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<h4>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.94%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch4%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.94%22%2C18%2C700%2C%22%23ee0407%22%2C%22%23010f4f%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[1]"
+      },
+      "ruleTime": 17,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2691,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<a href=\"https://flotaoccidental.co/horarios\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fflotaoccidental.co%2Fhorarios%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[2]"
+      },
+      "ruleTime": 15,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2723,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<a href=\"https://www.flotaoccidental.com/mensajeria/\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fmensajeria%2F%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[3]"
+      },
+      "ruleTime": 16,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2755,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<a href=\"https://www.flotaoccidental.com/politicas-de-viaje/\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fpoliticas-de-viaje%2F%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[4]"
+      },
+      "ruleTime": 13,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2787,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<a href=\"https://www.flotaoccidental.com/taquillas/\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Ftaquillas%2F%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/a[6]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 2851,
+        "height": 22,
+        "width": 202
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.flotaoccidental.com/contrato-de-transporte/\" class=\"footerItems\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fcontrato-de-transporte%2F%5C%22%20class%3D%5C%22footerItems%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1287,
+        "top": 2695,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<a class=\"ast-builder-social-element ast-inline-flex ast-facebook footer-social-item\" style=\"--color: #557dbc; --background-color: transparent;\" rel=\"noopener noreferrer\" target=\"_blank\" aria-label=\"Facebook\" href=\"https://www.facebook.com/flotaoccidental/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22ast-builder-social-element%20ast-inline-flex%20ast-facebook%20footer-social-item%5C%22%20style%3D%5C%22--color%3A%20%23557dbc%3B%20--background-color%3A%20transparent%3B%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20aria-label%3D%5C%22Facebook%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fflotaoccidental%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1337,
+        "top": 2695,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<a class=\"ast-builder-social-element ast-inline-flex ast-instagram footer-social-item\" style=\"--color: #8a3ab9; --background-color: transparent;\" rel=\"noopener noreferrer\" target=\"_blank\" aria-label=\"Instagram\" href=\"https://www.instagram.com/flotaoccidental/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22ast-builder-social-element%20ast-inline-flex%20ast-instagram%20footer-social-item%5C%22%20style%3D%5C%22--color%3A%20%238a3ab9%3B%20--background-color%3A%20transparent%3B%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20aria-label%3D%5C%22Instagram%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fflotaoccidental%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1387,
+        "top": 2695,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<a class=\"ast-builder-social-element ast-inline-flex ast-twitter footer-social-item\" style=\"--color: #7acdee; --background-color: transparent;\" rel=\"noopener noreferrer\" target=\"_blank\" aria-label=\"Twitter\" href=\"https://twitter.com/flotaoccidental\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22ast-builder-social-element%20ast-inline-flex%20ast-twitter%20footer-social-item%5C%22%20style%3D%5C%22--color%3A%20%237acdee%3B%20--background-color%3A%20transparent%3B%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20aria-label%3D%5C%22Twitter%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Fflotaoccidental%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1437,
+        "top": 2695,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<a class=\"ast-builder-social-element ast-inline-flex ast-youtube footer-social-item\" style=\"--color: #e96651; --background-color: transparent;\" rel=\"noopener noreferrer\" target=\"_blank\" aria-label=\"YouTube\" href=\"https://www.youtube.com/channel/UC414YojUaU0p9m8IlSuVTaQ\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22ast-builder-social-element%20ast-inline-flex%20ast-youtube%20footer-social-item%5C%22%20style%3D%5C%22--color%3A%20%23e96651%3B%20--background-color%3A%20transparent%3B%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20aria-label%3D%5C%22YouTube%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUC414YojUaU0p9m8IlSuVTaQ%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 117,
+        "top": 3026,
+        "height": 18,
+        "width": 102
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.pandoradigital.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.pandoradigital.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.92 with its background is less than the WCAG AA minimum requirements for text of size 15px and weight of 400",
+      "messageArgs": [
+        "3.92",
+        15,
+        400,
+        "#0182e8",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 117,
+        "top": 3026,
+        "height": 18,
+        "width": 102
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.pandoradigital.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.92%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.pandoradigital.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.92%22%2C15%2C400%2C%22%230182e8%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 921,
+        "top": 3003,
+        "height": 49,
+        "width": 184
+      },
+      "snippet": "<a target=\"_blank\" href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 921,
+        "top": 3003,
+        "height": 49,
+        "width": 184
+      },
+      "snippet": "<a target=\"_blank\" href=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[1]/img[1]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[1]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 921,
+        "top": 3003,
+        "height": 49,
+        "width": 184
+      },
+      "snippet": "<img src=\"https://www.flotaoccidental.com/wp-content/uploads/2026/06/Boreau-Veritas-2026-mini.png\" class=\"lawLogo__logo\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBoreau-Veritas-2026-mini.png%5C%22%20class%3D%5C%22lawLogo__logo%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1115,
+        "top": 3012,
+        "height": 30,
+        "width": 143
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://sedeelectronica.sic.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsedeelectronica.sic.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1267,
+        "top": 3005,
+        "height": 45,
+        "width": 112
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.supertransporte.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.supertransporte.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1389,
+        "top": 3006,
+        "height": 42,
+        "width": 86
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.mintic.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mintic.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1389,
+        "top": 3006,
+        "height": 42,
+        "width": 86
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.mintic.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mintic.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[4]/img[1]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[4]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1389,
+        "top": 3006,
+        "height": 42,
+        "width": 86
+      },
+      "snippet": "<img src=\"https://www.flotaoccidental.com/wp-content/uploads/2025/06/TIC-logo-2025.png\" class=\"lawLogo__logo\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fwp-content%2Fuploads%2F2025%2F06%2FTIC-logo-2025.png%5C%22%20class%3D%5C%22lawLogo__logo%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[5]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1485,
+        "top": 3005,
+        "height": 45,
+        "width": 112
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.runt.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.runt.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[6]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1607,
+        "top": 3005,
+        "height": 45,
+        "width": 54
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://fcm.org.co/simit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ffcm.org.co%2Fsimit%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[7]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1671,
+        "top": 3005,
+        "height": 45,
+        "width": 34
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.mintransporte.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mintransporte.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[8]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1715,
+        "top": 3005,
+        "height": 45,
+        "width": 75
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.ansv.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.ansv.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[1]/section[1]/div[1]/a[9]",
+        "aria": "/document[1]/contentinfo[1]/region[2]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1800,
+        "top": 3005,
+        "height": 45,
+        "width": 50
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.ani.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.ani.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[2]/section[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/region[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1850,
+        "top": 1009,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://wa.me/+573102593490\" class=\"whatsapp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwa.me%2F%2B573102593490%5C%22%20class%3D%5C%22whatsapp%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[2]/section[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/region[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1850,
+        "top": 1009,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://wa.me/+573102593490\" class=\"whatsapp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwa.me%2F%2B573102593490%5C%22%20class%3D%5C%22whatsapp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/aside[2]/section[2]/a[1]/img[1]",
+        "aria": "/document[1]/contentinfo[1]/region[3]/link[1]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1850,
+        "top": 1009,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<img src=\"https://www.flotaoccidental.com/wp-content/uploads/2023/03/WhatsApp.png\" class=\"whatsapp__icon\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Fwww.flotaoccidental.com%2Fwp-content%2Fuploads%2F2023%2F03%2FWhatsApp.png%5C%22%20class%3D%5C%22whatsapp__icon%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

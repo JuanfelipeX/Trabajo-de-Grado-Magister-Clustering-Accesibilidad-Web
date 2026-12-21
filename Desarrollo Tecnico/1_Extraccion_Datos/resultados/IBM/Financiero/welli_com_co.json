@@ -1,0 +1,771 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.welli.com.co/",
+  "titulo": "Welli · Financiación para pacientes de tu clínica | Médicos en toda Colombia",
+  "elementos_dom": 315,
+  "fecha": "2026-12-05T17:24:25.302Z",
+  "conteos": {
+    "manual": 1,
+    "potentialviolation": 9,
+    "recommendation": 1,
+    "violation": 8,
+    "potentialrecommendation": 7
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[11]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link href=\"/_astro/home.BKz4uJl7.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22%2F_astro%2Fhome.BKz4uJl7.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/astro-island[1]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1465,
+        "top": 4,
+        "height": 28,
+        "width": 112
+      },
+      "snippet": "<button class=\"inline-flex h-7 cursor-pointer items-center gap-2 rounded-3xl px-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/30 text-foreground hover:bg-foreground/10\" aria-haspopup=\"dialog\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22inline-flex%20h-7%20cursor-pointer%20items-center%20gap-2%20rounded-3xl%20px-2.5%20text-sm%20font-medium%20outline-none%20focus-visible%3Aring-3%20focus-visible%3Aring-ring%2F30%20text-foreground%20hover%3Abg-foreground%2F10%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/astro-island[1]/a[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 328,
+        "top": 52,
+        "height": 40,
+        "width": 151
+      },
+      "snippet": "<a data-slot=\"popover-trigger\" aria-expanded=\"false\" aria-haspopup=\"dialog\" id=\"base-ui-_r27R_d_\" data-base-ui-click-trigger=\"\" tabindex=\"0\" role=\"button\" class=\"inline-flex w-fit items-center\" aria-label=\"Welli\" href=\"/index.html\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20data-slot%3D%5C%22popover-trigger%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20id%3D%5C%22base-ui-_r27R_d_%5C%22%20data-base-ui-click-trigger%3D%5C%22%5C%22%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22inline-flex%20w-fit%20items-center%5C%22%20aria-label%3D%5C%22Welli%5C%22%20href%3D%5C%22%2Findex.html%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/nav[1]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 495,
+        "top": 56,
+        "height": 32,
+        "width": 99
+      },
+      "snippet": "<a class=\"inline-flex items-center justify-center rounded-full px-3 py-1.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm bg-[#8D73D1] text-white shadow-sm\" aria-current=\"page\" href=\"/index.html\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20justify-center%20rounded-full%20px-3%20py-1.5%20text-xs%20font-semibold%20transition-colors%20sm%3Apx-4%20sm%3Atext-sm%20bg-%5B%238D73D1%5D%20text-white%20shadow-sm%5C%22%20aria-current%3D%5C%22page%5C%22%20href%3D%5C%22%2Findex.html%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/nav[1]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.81 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 600",
+      "messageArgs": [
+        "3.81",
+        14,
+        600,
+        "#ffffff",
+        "#8d73d1",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 495,
+        "top": 56,
+        "height": 32,
+        "width": 99
+      },
+      "snippet": "<a class=\"inline-flex items-center justify-center rounded-full px-3 py-1.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm bg-[#8D73D1] text-white shadow-sm\" aria-current=\"page\" href=\"/index.html\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.81%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20justify-center%20rounded-full%20px-3%20py-1.5%20text-xs%20font-semibold%20transition-colors%20sm%3Apx-4%20sm%3Atext-sm%20bg-%5B%238D73D1%5D%20text-white%20shadow-sm%5C%22%20aria-current%3D%5C%22page%5C%22%20href%3D%5C%22%2Findex.html%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.81%22%2C14%2C600%2C%22%23ffffff%22%2C%22%238d73d1%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/nav[1]/a[2]",
+        "aria": "/document[1]/banner[1]/navigation[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 593,
+        "top": 56,
+        "height": 32,
+        "width": 86
+      },
+      "snippet": "<a class=\"inline-flex items-center justify-center rounded-full px-3 py-1.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm text-foreground/70 hover:text-foreground\" href=\"/clinicas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20justify-center%20rounded-full%20px-3%20py-1.5%20text-xs%20font-semibold%20transition-colors%20sm%3Apx-4%20sm%3Atext-sm%20text-foreground%2F70%20hover%3Atext-foreground%5C%22%20href%3D%5C%22%2Fclinicas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[3]/div[1]/a[2]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1458,
+        "top": 52,
+        "height": 40,
+        "width": 134
+      },
+      "snippet": "<a class=\"group/button cursor-pointer inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/30 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 bg-primary/80 text-primary-foreground hover:bg-primary/70 h-10 gap-1.5 px-4 has-data-[icon=inline-end]:pr-3.5 has-data-[icon=inline-start]:pl-3.5 rounded-xl\" rel=\"noopener\" target=\"_blank\" href=\"/pagar-cuota\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%2Fbutton%20cursor-pointer%20inline-flex%20shrink-0%20items-center%20justify-center%20border%20border-transparent%20bg-clip-padding%20text-sm%20font-medium%20whitespace-nowrap%20transition-all%20outline-none%20select-none%20focus-visible%3Aborder-ring%20focus-visible%3Aring-3%20focus-visible%3Aring-ring%2F30%20active%3Anot-aria-%5Bhaspopup%5D%3Atranslate-y-px%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20aria-invalid%3Aborder-destructive%20aria-invalid%3Aring-3%20aria-invalid%3Aring-destructive%2F20%20dark%3Aaria-invalid%3Aborder-destructive%2F50%20dark%3Aaria-invalid%3Aring-destructive%2F40%20%5B%26_svg%5D%3Apointer-events-none%20%5B%26_svg%5D%3Ashrink-0%20%5B%26_svg%3Anot(%5Bclass*%3D'size-'%5D)%5D%3Asize-4%20bg-primary%2F80%20text-primary-foreground%20hover%3Abg-primary%2F70%20h-10%20gap-1.5%20px-4%20has-data-%5Bicon%3Dinline-end%5D%3Apr-3.5%20has-data-%5Bicon%3Dinline-start%5D%3Apl-3.5%20rounded-xl%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2Fpagar-cuota%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 72px and weight of 700",
+      "messageArgs": [
+        "1.41",
+        72,
+        700,
+        "#ffce00",
+        "#fcf8f5",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 328,
+        "top": 431,
+        "height": 76,
+        "width": 537
+      },
+      "snippet": "<span class=\"block text-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2072px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22block%20text-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C72%2C700%2C%22%23ffce00%22%2C%22%23fcf8f5%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 507,
+        "top": 721,
+        "height": 44,
+        "width": 142
+      },
+      "snippet": "<a class=\"group/button cursor-pointer inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/30 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 border-border bg-background text-primary-foreground hover:bg-muted hover:text-primary-foreground aria-expanded:bg-primary aria-expanded:text-primary-foreground h-11 gap-1.5 px-5 has-data-[icon=inline-end]:pr-4.5 has-data-[icon=inline-start]:pl-4.5 rounded-xl\" rel=\"noopener\" target=\"_blank\" href=\"https://app.welli.com.co/public-payment\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%2Fbutton%20cursor-pointer%20inline-flex%20shrink-0%20items-center%20justify-center%20border%20border-transparent%20bg-clip-padding%20text-sm%20font-medium%20whitespace-nowrap%20transition-all%20outline-none%20select-none%20focus-visible%3Aborder-ring%20focus-visible%3Aring-3%20focus-visible%3Aring-ring%2F30%20active%3Anot-aria-%5Bhaspopup%5D%3Atranslate-y-px%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20aria-invalid%3Aborder-destructive%20aria-invalid%3Aring-3%20aria-invalid%3Aring-destructive%2F20%20dark%3Aaria-invalid%3Aborder-destructive%2F50%20dark%3Aaria-invalid%3Aring-destructive%2F40%20%5B%26_svg%5D%3Apointer-events-none%20%5B%26_svg%5D%3Ashrink-0%20%5B%26_svg%3Anot(%5Bclass*%3D'size-'%5D)%5D%3Asize-4%20border-border%20bg-background%20text-primary-foreground%20hover%3Abg-muted%20hover%3Atext-primary-foreground%20aria-expanded%3Abg-primary%20aria-expanded%3Atext-primary-foreground%20h-11%20gap-1.5%20px-5%20has-data-%5Bicon%3Dinline-end%5D%3Apr-4.5%20has-data-%5Bicon%3Dinline-start%5D%3Apl-4.5%20rounded-xl%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fapp.welli.com.co%2Fpublic-payment%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[2]/div[1]/div[1]/div[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 372,
+        "top": 1314,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[2]/div[2]/div[1]/div[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/graphics-document[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 790,
+        "top": 1314,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[2]/div[3]/div[1]/div[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/graphics-document[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1207,
+        "top": 1314,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[1]/ul[1]/li[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 132,
+        "top": 2226,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.75\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.75%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[1]/ul[1]/li[2]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 132,
+        "top": 2266,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.75\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.75%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[1]/ul[1]/li[3]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/list[1]/listitem[3]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 132,
+        "top": 2306,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.75\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.75%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[2]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'MJ' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "MJ"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 2846,
+        "height": 44,
+        "width": 366
+      },
+      "snippet": "<div class=\"mt-auto flex items-center gap-3\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'MJ'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22mt-auto%20flex%20items-center%20gap-3%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22MJ%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[2]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'María José' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "María José"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 416,
+        "top": 2848,
+        "height": 40,
+        "width": 140
+      },
+      "snippet": "<div>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Mar%C3%ADa%20Jos%C3%A9'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Mar%C3%ADa%20Jos%C3%A9%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'María José' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "María José"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 416,
+        "top": 2848,
+        "height": 20,
+        "width": 140
+      },
+      "snippet": "<div class=\"text-sm font-bold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Mar%C3%ADa%20Jos%C3%A9'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22text-sm%20font-bold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Mar%C3%ADa%20Jos%C3%A9%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[2]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'CA' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "CA"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 778,
+        "top": 2846,
+        "height": 44,
+        "width": 366
+      },
+      "snippet": "<div class=\"mt-auto flex items-center gap-3\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'CA'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22mt-auto%20flex%20items-center%20gap-3%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22CA%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[2]/div[3]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'DR' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "DR"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1195,
+        "top": 2846,
+        "height": 44,
+        "width": 366
+      },
+      "snippet": "<div class=\"mt-auto flex items-center gap-3\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'DR'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22mt-auto%20flex%20items-center%20gap-3%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22DR%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 536,
+        "top": 2986,
+        "height": 477,
+        "width": 848
+      },
+      "snippet": "<a aria-label=\"Reproducir video: Welli en alianza con Medycare\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.youtube.com/watch?v=z6OIR8S3MM4\" class=\"group absolute inset-0 block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Reproducir%20video%3A%20Welli%20en%20alianza%20con%20Medycare%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dz6OIR8S3MM4%5C%22%20class%3D%5C%22group%20absolute%20inset-0%20block%20focus-visible%3Aoutline-none%20focus-visible%3Aring-2%20focus-visible%3Aring-ring%20focus-visible%3Aring-offset-2%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 875,
+        "top": 4890,
+        "height": 32,
+        "width": 171
+      },
+      "snippet": "<a class=\"inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-2 shadow-sm transition-opacity hover:opacity-90\" aria-label=\"Miembro de Colombia Fintech\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://colombiafintech.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20gap-2.5%20rounded-full%20bg-white%20px-4%20py-2%20shadow-sm%20transition-opacity%20hover%3Aopacity-90%5C%22%20aria-label%3D%5C%22Miembro%20de%20Colombia%20Fintech%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fcolombiafintech.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 898,
+        "top": 4946,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a class=\"flex size-9 items-center justify-center rounded-full text-primary-foreground/70 transition-colors hover:bg-primary-foreground/10 hover:text-primary-foreground [&_svg]:size-5\" aria-label=\"LinkedIn de Welli\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.linkedin.com/company/welli\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flex%20size-9%20items-center%20justify-center%20rounded-full%20text-primary-foreground%2F70%20transition-colors%20hover%3Abg-primary-foreground%2F10%20hover%3Atext-primary-foreground%20%5B%26_svg%5D%3Asize-5%5C%22%20aria-label%3D%5C%22LinkedIn%20de%20Welli%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fwelli%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 942,
+        "top": 4946,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a class=\"flex size-9 items-center justify-center rounded-full text-primary-foreground/70 transition-colors hover:bg-primary-foreground/10 hover:text-primary-foreground [&_svg]:size-5\" aria-label=\"Instagram de Welli\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.instagram.com/welli_co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flex%20size-9%20items-center%20justify-center%20rounded-full%20text-primary-foreground%2F70%20transition-colors%20hover%3Abg-primary-foreground%2F10%20hover%3Atext-primary-foreground%20%5B%26_svg%5D%3Asize-5%5C%22%20aria-label%3D%5C%22Instagram%20de%20Welli%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fwelli_co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 986,
+        "top": 4946,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a class=\"flex size-9 items-center justify-center rounded-full text-primary-foreground/70 transition-colors hover:bg-primary-foreground/10 hover:text-primary-foreground [&_svg]:size-5\" aria-label=\"TikTok de Welli\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.tiktok.com/@welli_co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flex%20size-9%20items-center%20justify-center%20rounded-full%20text-primary-foreground%2F70%20transition-colors%20hover%3Abg-primary-foreground%2F10%20hover%3Atext-primary-foreground%20%5B%26_svg%5D%3Asize-5%5C%22%20aria-label%3D%5C%22TikTok%20de%20Welli%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40welli_co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

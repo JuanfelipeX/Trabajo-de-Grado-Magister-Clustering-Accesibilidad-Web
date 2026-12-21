@@ -1,0 +1,1488 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.cafeoma.com/",
+  "titulo": "Café Oma",
+  "elementos_dom": 683,
+  "fecha": "2026-12-13T03:10:42.307Z",
+  "conteos": {
+    "potentialviolation": 9,
+    "manual": 4,
+    "recommendation": 8,
+    "violation": 17,
+    "potentialrecommendation": 12
+  },
+  "resultados": [
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://www.cafeoma.com/wp-content/plugins/convertpro/assets/modules/css/cp-popup.min.css?ver=1.8.10\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fwp-content%2Fplugins%2Fconvertpro%2Fassets%2Fmodules%2Fcss%2Fcp-popup.min.css%3Fver%3D1.8.10%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://www.cafeoma.com/wp-content/plugins/convertpro/assets/modules/css/cp-popup.min.css?ver=1.8.10\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fwp-content%2Fplugins%2Fconvertpro%2Fassets%2Fmodules%2Fcss%2Fcp-popup.min.css%3Fver%3D1.8.10%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 12,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 13,
+        "height": 20,
+        "width": 570
+      },
+      "snippet": "<nav class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none\" aria-label=\"Menú\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22elementor-nav-menu--main%20elementor-nav-menu__container%20elementor-nav-menu--layout-horizontal%20e--pointer-none%5C%22%20aria-label%3D%5C%22Men%C3%BA%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 18,
+      "reasonId": "violation_spacing",
+      "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1159,
+        "top": 13,
+        "height": 20,
+        "width": 161
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://www.cafeoma.com/quejas-y-reclamos-pqr/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Undersized%20target%20%5C%22a%5C%22%20does%20not%20have%20sufficient%20spacing%20of%2012%20CSS%20pixels%20from%20another%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fquejas-y-reclamos-pqr%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22violation_spacing%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1320,
+        "top": 13,
+        "height": 20,
+        "width": 99
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://restcafe-sas.pandape.computrabajo.com/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Frestcafe-sas.pandape.computrabajo.com%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "violation_spacing",
+      "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1320,
+        "top": 13,
+        "height": 20,
+        "width": 99
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://restcafe-sas.pandape.computrabajo.com/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Undersized%20target%20%5C%22a%5C%22%20does%20not%20have%20sufficient%20spacing%20of%2012%20CSS%20pixels%20from%20another%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Frestcafe-sas.pandape.computrabajo.com%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22violation_spacing%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1420,
+        "top": 13,
+        "height": 20,
+        "width": 111
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://empacados.cafeoma.com/category/recetas-con-cafe/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fempacados.cafeoma.com%2Fcategory%2Frecetas-con-cafe%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 395,
+        "top": 59,
+        "height": 71,
+        "width": 157
+      },
+      "snippet": "<a href=\"https://www.cafeoma.com\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/banner[1]/navigation[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 557,
+        "top": 85,
+        "height": 20,
+        "width": 562
+      },
+      "snippet": "<nav class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none\" aria-label=\"Menú\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20class%3D%5C%22elementor-nav-menu--main%20elementor-nav-menu__container%20elementor-nav-menu--layout-horizontal%20e--pointer-none%5C%22%20aria-label%3D%5C%22Men%C3%BA%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[3]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 10,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 681,
+        "top": 85,
+        "height": 20,
+        "width": 154
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://www.cafeoma.com/barras-de-cafe/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fbarras-de-cafe%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[3]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 10,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 834,
+        "top": 85,
+        "height": 20,
+        "width": 97
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://www.cafeoma.com/eventos/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Feventos%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[3]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 8,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 930,
+        "top": 85,
+        "height": 20,
+        "width": 140
+      },
+      "snippet": "<a class=\"elementor-item menu-link\" href=\"https://www.cafeoma.com/contactenos/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22elementor-item%20menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fcontactenos%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/figure[1]",
+        "aria": "/document[1]/main[1]/article[1]/region[1]/generic[1]/group[3]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 143,
+        "height": 528,
+        "width": 1920
+      },
+      "snippet": "<figure class=\"swiper-slide-inner\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22swiper-slide-inner%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 628,
+        "top": 903,
+        "height": 208,
+        "width": 208
+      },
+      "snippet": "<a href=\"/barras-de-cafe/#bebidasfrias\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fbarras-de-cafe%2F%23bebidasfrias%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 856,
+        "top": 903,
+        "height": 208,
+        "width": 208
+      },
+      "snippet": "<a href=\"/barras-de-cafe/#pasteleria\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fbarras-de-cafe%2F%23pasteleria%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1312,
+        "top": 903,
+        "height": 208,
+        "width": 208
+      },
+      "snippet": "<a href=\"/barras-de-cafe/#sandwiches\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fbarras-de-cafe%2F%23sandwiches%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/section[3]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1229,
+        "height": 560,
+        "width": 1920
+      },
+      "snippet": "<section data-settings=\"{\"background_background\":\"classic\"}\" data-e-type=\"section\" data-element_type=\"section\" data-id=\"5fd0ffb\" class=\"elementor-section elementor-top-section elementor-element elementor-element-5fd0ffb elementor-hidden-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20data-settings%3D%5C%22%7B%5C%22background_background%5C%22%3A%5C%22classic%5C%22%7D%5C%22%20data-e-type%3D%5C%22section%5C%22%20data-element_type%3D%5C%22section%5C%22%20data-id%3D%5C%225fd0ffb%5C%22%20class%3D%5C%22elementor-section%20elementor-top-section%20elementor-element%20elementor-element-5fd0ffb%20elementor-hidden-mobile%20elementor-section-boxed%20elementor-section-height-default%20elementor-section-height-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'CONOCE NUESTRAS PROMOCIONES Y LANZAMIENTOS' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "CONOCE NUESTRAS PROMOCIONES Y LANZAMIENTOS"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 1849,
+        "height": 24,
+        "width": 700
+      },
+      "snippet": "<div class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'CONOCE%20NUESTRAS%20PROMOCIONES%20Y%20LANZAMIENTOS'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22CONOCE%20NUESTRAS%20PROMOCIONES%20Y%20LANZAMIENTOS%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_attribute_redundant",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/input[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/textbox[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_redundant",
+      "message": "The ARIA attribute \"aria-required\" is redundant with the HTML attribute \"required\"",
+      "messageArgs": [
+        "aria-required",
+        "required"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 1979,
+        "height": 40,
+        "width": 494
+      },
+      "snippet": "<input type=\"text\" required=\"\" placeholder=\"Nombre y Apellido\" name=\"name-2-3[first_name]\" id=\"b2-4-1\" class=\"bB bG bH bAA bAB bAC bAD bAE bAF bAG bAH bAI bAJ bAK bAL bAM bAN bAO bAP bAQ bAR bAS bAT bAU bAV bAW bAX bCJ bCK bCL bCM bCN bCO bCP bCQ bCR bCS  b2-4-fld b2-fld bf-fld bf-field \" aria-required=\"true\" aria-describedby=\"b2-4-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_attribute_redundant.html#%7B%22message%22%3A%22The%20ARIA%20attribute%20%5C%22aria-required%5C%22%20is%20redundant%20with%20the%20HTML%20attribute%20%5C%22required%5C%22%22%2C%22snippet%22%3A%22%3Cinput%20type%3D%5C%22text%5C%22%20required%3D%5C%22%5C%22%20placeholder%3D%5C%22Nombre%20y%20Apellido%5C%22%20name%3D%5C%22name-2-3%5Bfirst_name%5D%5C%22%20id%3D%5C%22b2-4-1%5C%22%20class%3D%5C%22bB%20bG%20bH%20bAA%20bAB%20bAC%20bAD%20bAE%20bAF%20bAG%20bAH%20bAI%20bAJ%20bAK%20bAL%20bAM%20bAN%20bAO%20bAP%20bAQ%20bAR%20bAS%20bAT%20bAU%20bAV%20bAW%20bAX%20bCJ%20bCK%20bCL%20bCM%20bCN%20bCO%20bCP%20bCQ%20bCR%20bCS%20%20b2-4-fld%20b2-fld%20bf-fld%20bf-field%20%5C%22%20aria-required%3D%5C%22true%5C%22%20aria-describedby%3D%5C%22b2-4-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_redundant%22%2C%22ruleId%22%3A%22aria_attribute_redundant%22%2C%22msgArgs%22%3A%5B%22aria-required%22%2C%22required%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_attribute_redundant",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[2]/div[1]/div[2]/div[1]/input[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/spinbutton[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_redundant",
+      "message": "The ARIA attribute \"aria-required\" is redundant with the HTML attribute \"required\"",
+      "messageArgs": [
+        "aria-required",
+        "required"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 2068,
+        "height": 40,
+        "width": 494
+      },
+      "snippet": "<input type=\"number\" required=\"\" placeholder=\"300-350-0000\" name=\"number-2-7\" id=\"b2-7-1\" class=\"bB bG bH bAA bAB bAC bAD bAE bAF bAG bAH bAI bAJ bAK bAL bAM bAN bAO bAP bAQ bAR bAS bAT bAU bAV bAW bAX bCJ bCK bCL bCM bCN bCO bCP bCQ bCR bCS  b2-7-fld b2-fld bf-fld bf-field \" aria-required=\"true\" aria-describedby=\"b2-7-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_attribute_redundant.html#%7B%22message%22%3A%22The%20ARIA%20attribute%20%5C%22aria-required%5C%22%20is%20redundant%20with%20the%20HTML%20attribute%20%5C%22required%5C%22%22%2C%22snippet%22%3A%22%3Cinput%20type%3D%5C%22number%5C%22%20required%3D%5C%22%5C%22%20placeholder%3D%5C%22300-350-0000%5C%22%20name%3D%5C%22number-2-7%5C%22%20id%3D%5C%22b2-7-1%5C%22%20class%3D%5C%22bB%20bG%20bH%20bAA%20bAB%20bAC%20bAD%20bAE%20bAF%20bAG%20bAH%20bAI%20bAJ%20bAK%20bAL%20bAM%20bAN%20bAO%20bAP%20bAQ%20bAR%20bAS%20bAT%20bAU%20bAV%20bAW%20bAX%20bCJ%20bCK%20bCL%20bCM%20bCN%20bCO%20bCP%20bCQ%20bCR%20bCS%20%20b2-7-fld%20b2-fld%20bf-fld%20bf-field%20%5C%22%20aria-required%3D%5C%22true%5C%22%20aria-describedby%3D%5C%22b2-7-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_redundant%22%2C%22ruleId%22%3A%22aria_attribute_redundant%22%2C%22msgArgs%22%3A%5B%22aria-required%22%2C%22required%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_attribute_redundant",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[3]/div[1]/div[2]/div[1]/input[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/textbox[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_redundant",
+      "message": "The ARIA attribute \"aria-required\" is redundant with the HTML attribute \"required\"",
+      "messageArgs": [
+        "aria-required",
+        "required"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 2157,
+        "height": 40,
+        "width": 494
+      },
+      "snippet": "<input type=\"email\" required=\"\" placeholder=\"Escriba su correo su aquí.\" name=\"email-b2-2\" id=\"b2-2-1\" class=\"bB bG bH bAA bAB bAC bAD bAE bAF bAG bAH bAI bAJ bAK bAL bAM bAN bAO bAP bAQ bAR bAS bAT bAU bAV bAW bAX bCJ bCK bCL bCM bCN bCO bCP bCQ bCR bCS  b2-2-fld b2-fld bf-fld bf-field \" autocomplete=\"email\" aria-required=\"true\" aria-describedby=\"b2-2-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_attribute_redundant.html#%7B%22message%22%3A%22The%20ARIA%20attribute%20%5C%22aria-required%5C%22%20is%20redundant%20with%20the%20HTML%20attribute%20%5C%22required%5C%22%22%2C%22snippet%22%3A%22%3Cinput%20type%3D%5C%22email%5C%22%20required%3D%5C%22%5C%22%20placeholder%3D%5C%22Escriba%20su%20correo%20su%20aqu%C3%AD.%5C%22%20name%3D%5C%22email-b2-2%5C%22%20id%3D%5C%22b2-2-1%5C%22%20class%3D%5C%22bB%20bG%20bH%20bAA%20bAB%20bAC%20bAD%20bAE%20bAF%20bAG%20bAH%20bAI%20bAJ%20bAK%20bAL%20bAM%20bAN%20bAO%20bAP%20bAQ%20bAR%20bAS%20bAT%20bAU%20bAV%20bAW%20bAX%20bCJ%20bCK%20bCL%20bCM%20bCN%20bCO%20bCP%20bCQ%20bCR%20bCS%20%20b2-2-fld%20b2-fld%20bf-fld%20bf-field%20%5C%22%20autocomplete%3D%5C%22email%5C%22%20aria-required%3D%5C%22true%5C%22%20aria-describedby%3D%5C%22b2-2-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_redundant%22%2C%22ruleId%22%3A%22aria_attribute_redundant%22%2C%22msgArgs%22%3A%5B%22aria-required%22%2C%22required%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"b2-1-err-txt\" specified for the ARIA property 'aria-describedby' value is not valid",
+      "messageArgs": [
+        "b2-1-err-txt",
+        "aria-describedby",
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 2221,
+        "height": 36,
+        "width": 494
+      },
+      "snippet": "<button type=\"submit\" name=\"button-b2-1\" class=\"bA bB bC bD bE bF bG bH bI bJ bBN bBO bBP bBQ bBR bBS bCV bCW bCX  b2-1-btn b2-btn bf-btn bf-button  \" aria-describedby=\"b2-1-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22b2-1-err-txt%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-describedby'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22submit%5C%22%20name%3D%5C%22button-b2-1%5C%22%20class%3D%5C%22bA%20bB%20bC%20bD%20bE%20bF%20bG%20bH%20bI%20bJ%20bBN%20bBO%20bBP%20bBQ%20bBR%20bBS%20bCV%20bCW%20bCX%20%20b2-1-btn%20b2-btn%20bf-btn%20bf-button%20%20%5C%22%20aria-describedby%3D%5C%22b2-1-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22b2-1-err-txt%22%2C%22aria-describedby%22%2C%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 17,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 2221,
+        "height": 36,
+        "width": 494
+      },
+      "snippet": "<button type=\"submit\" name=\"button-b2-1\" class=\"bA bB bC bD bE bF bG bH bI bJ bBN bBO bBP bBQ bBR bBS bCV bCW bCX  b2-1-btn b2-btn bf-btn bf-button  \" aria-describedby=\"b2-1-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22submit%5C%22%20name%3D%5C%22button-b2-1%5C%22%20class%3D%5C%22bA%20bB%20bC%20bD%20bE%20bF%20bG%20bH%20bI%20bJ%20bBN%20bBO%20bBP%20bBQ%20bBR%20bBS%20bCV%20bCW%20bCX%20%20b2-1-btn%20b2-btn%20bf-btn%20bf-button%20%20%5C%22%20aria-describedby%3D%5C%22b2-1-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.42 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 700",
+      "messageArgs": [
+        "4.42",
+        14,
+        700,
+        "#ffffff",
+        "#f00a0a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 2221,
+        "height": 36,
+        "width": 494
+      },
+      "snippet": "<button type=\"submit\" name=\"button-b2-1\" class=\"bA bB bC bD bE bF bG bH bI bJ bBN bBO bBP bBQ bBR bBS bCV bCW bCX  b2-1-btn b2-btn bf-btn bf-button  \" aria-describedby=\"b2-1-err-txt\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.42%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22submit%5C%22%20name%3D%5C%22button-b2-1%5C%22%20class%3D%5C%22bA%20bB%20bC%20bD%20bE%20bF%20bG%20bH%20bI%20bJ%20bBN%20bBO%20bBP%20bBQ%20bBR%20bBS%20bCV%20bCW%20bCX%20%20b2-1-btn%20b2-btn%20bf-btn%20bf-button%20%20%5C%22%20aria-describedby%3D%5C%22b2-1-err-txt%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.42%22%2C14%2C700%2C%22%23ffffff%22%2C%22%23f00a0a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 619,
+        "top": 2291,
+        "height": 14,
+        "width": 22
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://www.cafeoma.com/wp-content/uploads/2026/03/Politica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fwp-content%2Fuploads%2F2026%2F03%2FPolitica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 619,
+        "top": 2291,
+        "height": 14,
+        "width": 22
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://www.cafeoma.com/wp-content/uploads/2026/03/Politica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fwp-content%2Fuploads%2F2026%2F03%2FPolitica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.46 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 400",
+      "messageArgs": [
+        "4.46",
+        11,
+        400,
+        "#e40521",
+        "#f6f6f2",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 619,
+        "top": 2291,
+        "height": 14,
+        "width": 22
+      },
+      "snippet": "<a rel=\"noopener\" target=\"_blank\" href=\"https://www.cafeoma.com/wp-content/uploads/2026/03/Politica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.46%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fwp-content%2Fuploads%2F2026%2F03%2FPolitica-de-Tratamiento-de-Datos-Personales-RESTCAFE-S.A.S.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.46%22%2C11%2C400%2C%22%23e40521%22%2C%22%23f6f6f2%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[3]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 2490,
+        "height": 277,
+        "width": 1920
+      },
+      "snippet": "<section data-settings=\"{\"background_background\":\"classic\"}\" data-e-type=\"section\" data-element_type=\"section\" data-id=\"3d659d3\" class=\"elementor-section elementor-top-section elementor-element elementor-element-3d659d3 elementor-section-boxed elementor-section-height-default elementor-section-height-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20data-settings%3D%5C%22%7B%5C%22background_background%5C%22%3A%5C%22classic%5C%22%7D%5C%22%20data-e-type%3D%5C%22section%5C%22%20data-element_type%3D%5C%22section%5C%22%20data-id%3D%5C%223d659d3%5C%22%20class%3D%5C%22elementor-section%20elementor-top-section%20elementor-element%20elementor-element-3d659d3%20elementor-section-boxed%20elementor-section-height-default%20elementor-section-height-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/h4[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 30px and weight of 700",
+      "messageArgs": [
+        "1.08",
+        30,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 901,
+        "top": 2563,
+        "height": 72,
+        "width": 586
+      },
+      "snippet": "<h4 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2030px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Ch4%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.08%22%2C30%2C700%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1073,
+        "top": 2655,
+        "height": 40,
+        "width": 242
+      },
+      "snippet": "<a id=\"btn-irempacados\" target=\"_blank\" href=\"https://empacados.cafeoma.com/\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20id%3D%5C%22btn-irempacados%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fempacados.cafeoma.com%2F%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 400",
+      "messageArgs": [
+        "1.08",
+        18,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1094,
+        "top": 2666,
+        "height": 18,
+        "width": 200
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.08%22%2C18%2C400%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 2968,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.tiktok.com/@cafeoma?_t=8mxeGpftrNd&_r=1\" class=\"elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-5ec1710\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40cafeoma%3F_t%3D8mxeGpftrNd%26_r%3D1%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-%20elementor-repeater-item-5ec1710%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 2968,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.tiktok.com/@cafeoma?_t=8mxeGpftrNd&_r=1\" class=\"elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-5ec1710\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40cafeoma%3F_t%3D8mxeGpftrNd%26_r%3D1%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-%20elementor-repeater-item-5ec1710%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[1]/a[1]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 399,
+        "top": 2977,
+        "height": 18,
+        "width": 18
+      },
+      "snippet": "<svg id=\"icons\" viewBox=\"0 0 512 512\" height=\"800px\" width=\"800px\" fill=\"#000000\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20id%3D%5C%22icons%5C%22%20viewBox%3D%5C%220%200%20512%20512%5C%22%20height%3D%5C%22800px%5C%22%20width%3D%5C%22800px%5C%22%20fill%3D%5C%22%23000000%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 436,
+        "top": 2968,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.facebook.com/cafeomacolombia?mibextid=ZbWKwL\" class=\"elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-98cae4b\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fcafeomacolombia%3Fmibextid%3DZbWKwL%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-facebook%20elementor-repeater-item-98cae4b%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 482,
+        "top": 2968,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/@cafeomacolombia\" class=\"elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-fe0e9e7\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2F%40cafeomacolombia%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-youtube%20elementor-repeater-item-fe0e9e7%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/span[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 528,
+        "top": 2968,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/cafeomacolombia?igsh=MWRoZ2tjY2ZzeXRmag==\" class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-754b8c4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fcafeomacolombia%3Figsh%3DMWRoZ2tjY2ZzeXRmag%3D%3D%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-instagram%20elementor-repeater-item-754b8c4%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 687,
+        "top": 2836,
+        "height": 120,
+        "width": 97
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 687,
+        "top": 2836,
+        "height": 120,
+        "width": 97
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 2836,
+        "height": 180,
+        "width": 147
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 2836,
+        "height": 180,
+        "width": 147
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[2]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 2836,
+        "height": 30,
+        "width": 147
+      },
+      "snippet": "<a class=\"uael-menu-item\" target=\"_blank\" href=\"https://restcafe-sas.pandape.computrabajo.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uael-menu-item%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Frestcafe-sas.pandape.computrabajo.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[2]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 2956,
+        "height": 30,
+        "width": 147
+      },
+      "snippet": "<a class=\"uael-menu-item\" target=\"_blank\" href=\"https://restcafe-sas.pandape.computrabajo.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uael-menu-item%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Frestcafe-sas.pandape.computrabajo.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/nav[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[2]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 2986,
+        "height": 30,
+        "width": 147
+      },
+      "snippet": "<a class=\"uael-menu-item\" target=\"_blank\" href=\"https://proveedores.cafeoma.com/#/login\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uael-menu-item%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fproveedores.cafeoma.com%2F%23%2Flogin%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "navigation",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1158,
+        "top": 2836,
+        "height": 120,
+        "width": 279
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_navigation_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/nav[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"navigation\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1158,
+        "top": 2836,
+        "height": 120,
+        "width": 279
+      },
+      "snippet": "<nav data-full-width=\"\" data-close-icon=\"\" data-toggle-icon=\"\" class=\"uael-nav-menu__layout-vertical uael-nav-menu__submenu-arrow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_navigation_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22navigation%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cnav%20data-full-width%3D%5C%22%5C%22%20data-close-icon%3D%5C%22%5C%22%20data-toggle-icon%3D%5C%22%5C%22%20class%3D%5C%22uael-nav-menu__layout-vertical%20uael-nav-menu__submenu-arrow%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_navigation_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/navigation[3]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1158,
+        "top": 2836,
+        "height": 30,
+        "width": 279
+      },
+      "snippet": "<a class=\"uael-menu-item\" target=\"_blank\" href=\"https://www.cafeoma.com/politica-de-datos\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22uael-menu-item%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cafeoma.com%2Fpolitica-de-datos%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/section[4]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.29 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 400",
+      "messageArgs": [
+        "4.29",
+        13,
+        400,
+        "#7a7a7a",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 3026,
+        "height": 22,
+        "width": 550
+      },
+      "snippet": "<div class=\"elementor-widget-container\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.29%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22elementor-widget-container%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.29%22%2C13%2C400%2C%22%237a7a7a%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    }
+  ]
+}

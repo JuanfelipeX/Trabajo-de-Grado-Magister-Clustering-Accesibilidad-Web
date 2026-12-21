@@ -1,0 +1,2986 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://juliandco.com.co/",
+  "titulo": "Joyería Online en Colombia – Juli & Co",
+  "elementos_dom": 1982,
+  "fecha": "2026-12-05T22:09:57.894Z",
+  "conteos": {
+    "manual": 1,
+    "potentialviolation": 54,
+    "recommendation": 26,
+    "violation": 15,
+    "potentialrecommendation": 7
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 5247,
+        "width": 1920
+      },
+      "snippet": "<html style=\"--announcement-bar-height: 50px; --header-height: 104px; --grp_list_tick_color: #000000; --swiper_dot_color: #303030;\" dir=\"ltr\" lang=\"es\" class=\"js\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Chtml%20style%3D%5C%22--announcement-bar-height%3A%2050px%3B%20--header-height%3A%20104px%3B%20--grp_list_tick_color%3A%20%23000000%3B%20--swiper_dot_color%3A%20%23303030%3B%5C%22%20dir%3D%5C%22ltr%5C%22%20lang%3D%5C%22es%5C%22%20class%3D%5C%22js%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style data-shopify=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20data-shopify%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#MainContent\" class=\"skip-to-content-link button button--primary button--large sr-only\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23MainContent%5C%22%20class%3D%5C%22skip-to-content-link%20button%20button--primary%20button--large%20sr-only%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#MainContent\" class=\"skip-to-content-link button button--primary button--large sr-only\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23MainContent%5C%22%20class%3D%5C%22skip-to-content-link%20button%20button--primary%20button--large%20sr-only%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "form_submit_button_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/loess-localization-form[1]/form[1]",
+        "aria": "/document[1]/form[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify the <form> element has a submit button or an image button",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1087,
+        "top": 10,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<form enctype=\"multipart/form-data\" class=\"shopify-localization-form\" accept-charset=\"UTF-8\" id=\"UtilityBarMergedLanguageForm\" action=\"/localization\" method=\"post\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/form_submit_button_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cform%3E%20element%20has%20a%20submit%20button%20or%20an%20image%20button%22%2C%22snippet%22%3A%22%3Cform%20enctype%3D%5C%22multipart%2Fform-data%5C%22%20class%3D%5C%22shopify-localization-form%5C%22%20accept-charset%3D%5C%22UTF-8%5C%22%20id%3D%5C%22UtilityBarMergedLanguageForm%5C%22%20action%3D%5C%22%2Flocalization%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22form_submit_button_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_form_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/loess-localization-form[1]/form[1]",
+        "aria": "/document[1]/form[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"form\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1087,
+        "top": 10,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<form enctype=\"multipart/form-data\" class=\"shopify-localization-form\" accept-charset=\"UTF-8\" id=\"UtilityBarMergedLanguageForm\" action=\"/localization\" method=\"post\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_form_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22form%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cform%20enctype%3D%5C%22multipart%2Fform-data%5C%22%20class%3D%5C%22shopify-localization-form%5C%22%20accept-charset%3D%5C%22UTF-8%5C%22%20id%3D%5C%22UtilityBarMergedLanguageForm%5C%22%20action%3D%5C%22%2Flocalization%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_form_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/loess-localization-form[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/form[2]/button[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1087,
+        "top": 10,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<button aria-controls=\"UtilityBarMergedLanguageList\" aria-expanded=\"false\" class=\"button button--small button--icon button--plain tap\" type=\"button\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-controls%3D%5C%22UtilityBarMergedLanguageList%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22button%20button--small%20button--icon%20button--plain%20tap%5C%22%20type%3D%5C%22button%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_banner_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]",
+        "aria": "/document[1]/banner[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"banner\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 50,
+        "height": 104,
+        "width": 1920
+      },
+      "snippet": "<header class=\"shopify-section shopify-section-group-header-group shopify-section--header\" id=\"shopify-section-sections--20943736144180__header\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_banner_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22banner%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cheader%20class%3D%5C%22shopify-section%20shopify-section-group-header-group%20shopify-section--header%5C%22%20id%3D%5C%22shopify-section-sections--20943736144180__header%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_banner_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_banner_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]",
+        "aria": "/document[1]/banner[1]/banner[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"banner\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 50,
+        "height": 104,
+        "width": 1920
+      },
+      "snippet": "<loess-header role=\"banner\" class=\"section header header--transparent block color-custom\" transparent=\"\" sticky=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_banner_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22banner%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cloess-header%20role%3D%5C%22banner%5C%22%20class%3D%5C%22section%20header%20header--transparent%20block%20color-custom%5C%22%20transparent%3D%5C%22%5C%22%20sticky%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_banner_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/heading[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 72,
+        "height": 60,
+        "width": 90
+      },
+      "snippet": "<a class=\"h3\" href=\"/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22h3%5C%22%20href%3D%5C%22%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/heading[1]/link[1]"
+      },
+      "ruleTime": 18,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 72,
+        "height": 60,
+        "width": 90
+      },
+      "snippet": "<a class=\"h3\" href=\"/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22h3%5C%22%20href%3D%5C%22%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 330,
+        "top": 95,
+        "height": 20,
+        "width": 61
+      },
+      "snippet": "<a data-title=\"Bodas\" aria-expanded=\"false\" aria-controls=\"MainMenu-1\" class=\"menu-list-item  has-dropdown caption\" href=\"/collections/bodas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Bodas%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-1%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%2Fcollections%2Fbodas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16.8,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 330,
+        "top": 95,
+        "height": 20,
+        "width": 61
+      },
+      "snippet": "<a data-title=\"Bodas\" aria-expanded=\"false\" aria-controls=\"MainMenu-1\" class=\"menu-list-item  has-dropdown caption\" href=\"/collections/bodas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Bodas%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-1%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%2Fcollections%2Fbodas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 416,
+        "top": 95,
+        "height": 20,
+        "width": 103
+      },
+      "snippet": "<a class=\"menu-list-item  caption\" href=\"https://juliandco.com.co/pages/disena-tu-anillo?stage=Select+Setting&isSWS=true&sort=PRICE-ASC\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-list-item%20%20caption%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fpages%2Fdisena-tu-anillo%3Fstage%3DSelect%2BSetting%26isSWS%3Dtrue%26sort%3DPRICE-ASC%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16.8,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 416,
+        "top": 95,
+        "height": 20,
+        "width": 103
+      },
+      "snippet": "<a class=\"menu-list-item  caption\" href=\"https://juliandco.com.co/pages/disena-tu-anillo?stage=Select+Setting&isSWS=true&sort=PRICE-ASC\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-list-item%20%20caption%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fpages%2Fdisena-tu-anillo%3Fstage%3DSelect%2BSetting%26isSWS%3Dtrue%26sort%3DPRICE-ASC%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 544,
+        "top": 95,
+        "height": 20,
+        "width": 66
+      },
+      "snippet": "<a data-title=\"Joyería\" aria-expanded=\"false\" aria-controls=\"MainMenu-3\" class=\"menu-list-item  has-dropdown caption\" href=\"/collections/joyeria\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Joyer%C3%ADa%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-3%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%2Fcollections%2Fjoyeria%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16.8,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 544,
+        "top": 95,
+        "height": 20,
+        "width": 66
+      },
+      "snippet": "<a data-title=\"Joyería\" aria-expanded=\"false\" aria-controls=\"MainMenu-3\" class=\"menu-list-item  has-dropdown caption\" href=\"/collections/joyeria\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Joyer%C3%ADa%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-3%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%2Fcollections%2Fjoyeria%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 635,
+        "top": 95,
+        "height": 20,
+        "width": 251
+      },
+      "snippet": "<a data-title=\"Piedras Preciosas y Semipreciosas \" aria-expanded=\"false\" aria-controls=\"MainMenu-4\" class=\"menu-list-item  has-dropdown caption\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Piedras%20Preciosas%20y%20Semipreciosas%20%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-4%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16.8,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 635,
+        "top": 95,
+        "height": 20,
+        "width": 251
+      },
+      "snippet": "<a data-title=\"Piedras Preciosas y Semipreciosas \" aria-expanded=\"false\" aria-controls=\"MainMenu-4\" class=\"menu-list-item  has-dropdown caption\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Piedras%20Preciosas%20y%20Semipreciosas%20%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-4%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 910,
+        "top": 95,
+        "height": 20,
+        "width": 123
+      },
+      "snippet": "<a data-title=\"Sobre Nosotros \" aria-expanded=\"false\" aria-controls=\"MainMenu-5\" class=\"menu-list-item  has-dropdown caption\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Sobre%20Nosotros%20%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-5%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16.8,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 910,
+        "top": 95,
+        "height": 20,
+        "width": 123
+      },
+      "snippet": "<a data-title=\"Sobre Nosotros \" aria-expanded=\"false\" aria-controls=\"MainMenu-5\" class=\"menu-list-item  has-dropdown caption\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ca%20data-title%3D%5C%22Sobre%20Nosotros%20%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22MainMenu-5%5C%22%20class%3D%5C%22menu-list-item%20%20has-dropdown%20caption%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1598,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button target-focus=\"HeaderSearchInput\" aria-controls=\"HeaderSearch\" aria-expanded=\"false\" aria-label=\"Búsqueda\" class=\"header-icons__search  button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20target-focus%3D%5C%22HeaderSearchInput%5C%22%20aria-controls%3D%5C%22HeaderSearch%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-label%3D%5C%22B%C3%BAsqueda%5C%22%20class%3D%5C%22header-icons__search%20%20button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[4]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1598,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button target-focus=\"HeaderSearchInput\" aria-controls=\"HeaderSearch\" aria-expanded=\"false\" aria-label=\"Búsqueda\" class=\"header-icons__search  button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20target-focus%3D%5C%22HeaderSearchInput%5C%22%20aria-controls%3D%5C%22HeaderSearch%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-label%3D%5C%22B%C3%BAsqueda%5C%22%20class%3D%5C%22header-icons__search%20%20button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1598,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button target-focus=\"HeaderSearchInput\" aria-controls=\"HeaderSearch\" aria-expanded=\"false\" aria-label=\"Búsqueda\" class=\"header-icons__search  button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20target-focus%3D%5C%22HeaderSearchInput%5C%22%20aria-controls%3D%5C%22HeaderSearch%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-label%3D%5C%22B%C3%BAsqueda%5C%22%20class%3D%5C%22header-icons__search%20%20button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1647,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<a class=\"header-icons__account hide-mobile tap\" href=\"https://juliandco.com.co/customer_authentication/redirect?locale=es&region_country=CO\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22header-icons__account%20hide-mobile%20tap%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fcustomer_authentication%2Fredirect%3Flocale%3Des%26region_country%3DCO%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[5]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1696,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button aria-label=\"Carrito\" aria-expanded=\"false\" aria-controls=\"CartDrawer\" class=\"button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Carrito%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22CartDrawer%5C%22%20class%3D%5C%22button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[5]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1696,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button aria-label=\"Carrito\" aria-expanded=\"false\" aria-controls=\"CartDrawer\" class=\"button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Carrito%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22CartDrawer%5C%22%20class%3D%5C%22button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/loess-header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/banner[1]/banner[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1696,
+        "top": 90,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button aria-label=\"Carrito\" aria-expanded=\"false\" aria-controls=\"CartDrawer\" class=\"button button--plain tap\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Carrito%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22CartDrawer%5C%22%20class%3D%5C%22button%20button--plain%20tap%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/button[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1838,
+        "top": 1008,
+        "height": 52,
+        "width": 62
+      },
+      "snippet": "<button aria-label=\"Abrir WhatsApp\" class=\"whatsapp-float-btn\" id=\"openDialog\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Abrir%20WhatsApp%5C%22%20class%3D%5C%22whatsapp-float-btn%5C%22%20id%3D%5C%22openDialog%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 698,
+        "height": 44,
+        "width": 213
+      },
+      "snippet": "<a class=\"button button--secondary\" href=\"/collections/anillos-de-compromiso\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22button%20button--secondary%5C%22%20href%3D%5C%22%2Fcollections%2Fanillos-de-compromiso%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.08 with its background is less than the WCAG AA minimum requirements for text of size 16.8px and weight of 400",
+      "messageArgs": [
+        "1.08",
+        16.8,
+        400,
+        "#ffffff",
+        "#f6f6f7",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 698,
+        "height": 44,
+        "width": 213
+      },
+      "snippet": "<a class=\"button button--secondary\" href=\"/collections/anillos-de-compromiso\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.08%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016.8px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22button%20button--secondary%5C%22%20href%3D%5C%22%2Fcollections%2Fanillos-de-compromiso%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.08%22%2C16.8%2C400%2C%22%23ffffff%22%2C%22%23f6f6f7%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[2]/loess-slideshow-buttons[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[7]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1550,
+        "top": 831,
+        "height": 44,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la izquierda\" class=\"slider-buttons__previous button button--secondary button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20izquierda%5C%22%20class%3D%5C%22slider-buttons__previous%20button%20button--secondary%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[2]/loess-slideshow-buttons[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1550,
+        "top": 831,
+        "height": 44,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la izquierda\" class=\"slider-buttons__previous button button--secondary button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20izquierda%5C%22%20class%3D%5C%22slider-buttons__previous%20button%20button--secondary%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[2]/loess-slideshow-buttons[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[8]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1590,
+        "top": 831,
+        "height": 44,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la derecha\" class=\"slider-buttons__next button button--secondary button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20derecha%5C%22%20class%3D%5C%22slider-buttons__next%20button%20button--secondary%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/loess-slideshow[1]/div[1]/div[1]/loess-slideshow-text[2]/div[2]/loess-slideshow-buttons[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1590,
+        "top": 831,
+        "height": 44,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la derecha\" class=\"slider-buttons__next button button--secondary button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20derecha%5C%22%20class%3D%5C%22slider-buttons__next%20button%20button--secondary%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 1431,
+        "height": 44,
+        "width": 140
+      },
+      "snippet": "<a class=\"button  button--secondary\" href=\"/collections/aretes\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22button%20%20button--secondary%5C%22%20href%3D%5C%22%2Fcollections%2Faretes%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[1]/div[1]/div[4]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 1059,
+        "height": 311,
+        "width": 311
+      },
+      "snippet": "<a class=\"promotion-media-block__link\" href=\"https://juliandco.com.co/products/aretes-de-zafiro-con-diamantes-stockholm?_pos=1&_psq=stock&_ss=e&_v=1.0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22promotion-media-block__link%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fproducts%2Faretes-de-zafiro-con-diamantes-stockholm%3F_pos%3D1%26_psq%3Dstock%26_ss%3De%26_v%3D1.0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[1]/div[1]/div[4]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1281,
+        "top": 930,
+        "height": 440,
+        "width": 440
+      },
+      "snippet": "<a class=\"promotion-media-block__link\" href=\"https://juliandco.com.co/products/aretes-de-zafiro-con-diamantes-stockholm?_pos=1&_psq=stock&_ss=e&_v=1.0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22promotion-media-block__link%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fproducts%2Faretes-de-zafiro-con-diamantes-stockholm%3F_pos%3D1%26_psq%3Dstock%26_ss%3De%26_v%3D1.0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[1]/div[1]/div[4]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 1380,
+        "height": 440,
+        "width": 440
+      },
+      "snippet": "<a class=\"promotion-media-block__link\" href=\"https://juliandco.com.co/products/aretes-de-oro-blanco-con-turmalina-auckland?_pos=1&_sid=9dbb5c5fb&_ss=r\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22promotion-media-block__link%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fproducts%2Faretes-de-oro-blanco-con-turmalina-auckland%3F_pos%3D1%26_sid%3D9dbb5c5fb%26_ss%3Dr%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[2]/div[1]/div[1]/div[4]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1410,
+        "top": 1380,
+        "height": 311,
+        "width": 311
+      },
+      "snippet": "<a class=\"promotion-media-block__link\" href=\"https://juliandco.com.co/products/aretes-de-oro-blanco-con-turmalina-auckland?_pos=1&_sid=9dbb5c5fb&_ss=r\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22promotion-media-block__link%5C%22%20href%3D%5C%22https%3A%2F%2Fjuliandco.com.co%2Fproducts%2Faretes-de-oro-blanco-con-turmalina-auckland%3F_pos%3D1%26_sid%3D9dbb5c5fb%26_ss%3Dr%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_content_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/header[1]/div[1]/div[1]/h1[1]",
+        "aria": "/document[1]/main[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Heading element has no descriptive content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 737,
+        "top": 1949,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<h1>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_content_exists.html#%7B%22message%22%3A%22Heading%20element%20has%20no%20descriptive%20content%22%2C%22snippet%22%3A%22%3Ch1%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22heading_content_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_accessiblename_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/header[1]/div[1]/div[1]/h1[1]",
+        "aria": "/document[1]/main[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_accessible_name",
+      "message": "Element <h1> with \"heading\" role has no accessible name",
+      "messageArgs": [
+        "h1",
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 737,
+        "top": 1949,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<h1>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_accessiblename_exists.html#%7B%22message%22%3A%22Element%20%3Ch1%3E%20with%20%5C%22heading%5C%22%20role%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Ch1%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_accessible_name%22%2C%22ruleId%22%3A%22aria_accessiblename_exists%22%2C%22msgArgs%22%3A%5B%22h1%22%2C%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/loess-scroller[1]/div[1]/loess-scroller-buttons[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[14]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1680,
+        "top": 2477,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la derecha\" class=\"slider-buttons__next button button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20derecha%5C%22%20class%3D%5C%22slider-buttons__next%20button%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/loess-scroller[1]/div[1]/loess-scroller-buttons[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1680,
+        "top": 2477,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Diapositiva a la derecha\" class=\"slider-buttons__next button button--icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Diapositiva%20a%20la%20derecha%5C%22%20class%3D%5C%22slider-buttons__next%20button%20button--icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[1]/button[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 335,
+        "top": 2920,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Anillo con esmeralda en oro amarillo - Villa de Leyva\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-1-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Anillo%20con%20esmeralda%20en%20oro%20amarillo%20-%20Villa%20de%20Leyva%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-1-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[1]/button[2]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 335,
+        "top": 2920,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Anillo con esmeralda en oro amarillo - Villa de Leyva\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-1-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Anillo%20con%20esmeralda%20en%20oro%20amarillo%20-%20Villa%20de%20Leyva%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-1-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[2]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[2]/button[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 2875,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Anillo de Oro Amarillo 18K con Aros Entrelazados y Dos Esmeraldas – Salento\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-2-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Anillo%20de%20Oro%20Amarillo%2018K%20con%20Aros%20Entrelazados%20y%20Dos%20Esmeraldas%20%E2%80%93%20Salento%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-2-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[2]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[2]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 2875,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Anillo de Oro Amarillo 18K con Aros Entrelazados y Dos Esmeraldas – Salento\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-2-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Anillo%20de%20Oro%20Amarillo%2018K%20con%20Aros%20Entrelazados%20y%20Dos%20Esmeraldas%20%E2%80%93%20Salento%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-2-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[3]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[3]/button[2]"
+      },
+      "ruleTime": 8,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1300,
+        "top": 2710,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Aretes de oro amarillo 18k con esmeralda natural - Sincelejo\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-3-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Aretes%20de%20oro%20amarillo%2018k%20con%20esmeralda%20natural%20-%20Sincelejo%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-3-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/ul[1]/li[3]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/list[3]/listitem[3]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1300,
+        "top": 2710,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<button aria-label=\"Detalles de producto: Aretes de oro amarillo 18k con esmeralda natural - Sincelejo\" aria-controls=\"ImageHotspotPopup-template--20943735750964__image-hotspots-image-3-1-tablet-and-up\" aria-expanded=\"false\" class=\"hotspot button button--icon tap hide-mobile\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Detalles%20de%20producto%3A%20Aretes%20de%20oro%20amarillo%2018k%20con%20esmeralda%20natural%20-%20Sincelejo%5C%22%20aria-controls%3D%5C%22ImageHotspotPopup-template--20943735750964__image-hotspots-image-3-1-tablet-and-up%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22hotspot%20button%20button--icon%20tap%20hide-mobile%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 219,
+        "top": 3695,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<div tabindex=\"0\" class=\"grp-visually-hidden grp-badge-aggregate-read-all grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-visually-hidden%20grp-badge-aggregate-read-all%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 219,
+        "top": 3695,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<div tabindex=\"0\" class=\"grp-visually-hidden grp-badge-aggregate-read-all grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-visually-hidden%20grp-badge-aggregate-read-all%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Excellent' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Excellent"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 265,
+        "top": 3696,
+        "height": 23,
+        "width": 81
+      },
+      "snippet": "<div class=\"grp-entangle-badge-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Excellent'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grp-entangle-badge-title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Excellent%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 263,
+        "top": 3723,
+        "height": 17,
+        "width": 85
+      },
+      "snippet": "<div data-grp-badge-star-a11y=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" data-grp-a11y-enhanced=\"1\" class=\"grp-entangle-badge-stars grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-badge-star-a11y%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20class%3D%5C%22grp-entangle-badge-stars%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/img[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 263,
+        "top": 3723,
+        "height": 17,
+        "width": 85
+      },
+      "snippet": "<div data-grp-badge-star-a11y=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" data-grp-a11y-enhanced=\"1\" class=\"grp-entangle-badge-stars grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-badge-star-a11y%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20class%3D%5C%22grp-entangle-badge-stars%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3747,
+        "height": 17,
+        "width": 82
+      },
+      "snippet": "<a disabled=\"false\" class=\"grp-hyper-link grp-total-reviews\" href=\"https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJa36-_KaaP44R7jkTb_FNgYk\" onmouseout=\"this.style.color='#303030'\" onmouseover=\"this.style.color='#fe8403'\" style=\"color: #303030;\n      background-color: #ffffff\n      \" rel=\"noreferrer\" aria-describedby=\"opens-in-a-new-window\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20disabled%3D%5C%22false%5C%22%20class%3D%5C%22grp-hyper-link%20grp-total-reviews%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DGoogle%26query_place_id%3DChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%20onmouseout%3D%5C%22this.style.color%3D'%23303030'%5C%22%20onmouseover%3D%5C%22this.style.color%3D'%23fe8403'%5C%22%20style%3D%5C%22color%3A%20%23303030%3B%5Cn%20%20%20%20%20%20background-color%3A%20%23ffffff%5Cn%20%20%20%20%20%20%5C%22%20rel%3D%5C%22noreferrer%5C%22%20aria-describedby%3D%5C%22opens-in-a-new-window%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3747,
+        "height": 17,
+        "width": 82
+      },
+      "snippet": "<a disabled=\"false\" class=\"grp-hyper-link grp-total-reviews\" href=\"https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJa36-_KaaP44R7jkTb_FNgYk\" onmouseout=\"this.style.color='#303030'\" onmouseover=\"this.style.color='#fe8403'\" style=\"color: #303030;\n      background-color: #ffffff\n      \" rel=\"noreferrer\" aria-describedby=\"opens-in-a-new-window\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20disabled%3D%5C%22false%5C%22%20class%3D%5C%22grp-hyper-link%20grp-total-reviews%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DGoogle%26query_place_id%3DChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%20onmouseout%3D%5C%22this.style.color%3D'%23303030'%5C%22%20onmouseover%3D%5C%22this.style.color%3D'%23fe8403'%5C%22%20style%3D%5C%22color%3A%20%23303030%3B%5Cn%20%20%20%20%20%20background-color%3A%20%23ffffff%5Cn%20%20%20%20%20%20%5C%22%20rel%3D%5C%22noreferrer%5C%22%20aria-describedby%3D%5C%22opens-in-a-new-window%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 266,
+        "top": 3773,
+        "height": 28,
+        "width": 80
+      },
+      "snippet": "<svg width=\"80px\" viewBox=\"0 0 272 92\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20width%3D%5C%2280px%5C%22%20viewBox%3D%5C%220%200%20272%2092%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 440,
+        "top": 3649,
+        "height": 182,
+        "width": 295
+      },
+      "snippet": "<div data-grp-card-a11y=\"1\" aria-roledescription=\"Review\" role=\"article\" data-grp-dom-reordered=\"1\" style=\"min-height: 170px; height: auto; margin-top: 0px; background-color: #f6f6f8; color: #303030;  border-radius: 10px;\" class=\"grp-entangle-item grp-entangle-review-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-a11y%3D%5C%221%5C%22%20aria-roledescription%3D%5C%22Review%5C%22%20role%3D%5C%22article%5C%22%20data-grp-dom-reordered%3D%5C%221%5C%22%20style%3D%5C%22min-height%3A%20170px%3B%20height%3A%20auto%3B%20margin-top%3A%200px%3B%20background-color%3A%20%23f6f6f8%3B%20color%3A%20%23303030%3B%20%20border-radius%3A%2010px%3B%5C%22%20class%3D%5C%22grp-entangle-item%20grp-entangle-review-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 460,
+        "top": 3669,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<img data-grp-card-tab-seq=\"1\" tabindex=\"0\" data-grp-reviewer-name=\"Juan Camilo Chisco Rodríguez\" alt=\"Photo of Juan Camilo Chisco Rodríguez\" class=\"grp-entangle-item-head-image--image grp-a11y-tab-stop\" src=\"https://lh3.googleusercontent.com/a/ACg8ocK_ZaRXv2iEMYu1m8yamjetPEzAJBbdNAk-66oQT_jjunorTg\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cimg%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20data-grp-reviewer-name%3D%5C%22Juan%20Camilo%20Chisco%20Rodr%C3%ADguez%5C%22%20alt%3D%5C%22Photo%20of%20Juan%20Camilo%20Chisco%20Rodr%C3%ADguez%5C%22%20class%3D%5C%22grp-entangle-item-head-image--image%20grp-a11y-tab-stop%5C%22%20src%3D%5C%22https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocK_ZaRXv2iEMYu1m8yamjetPEzAJBbdNAk-66oQT_jjunorTg%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'heading' is not a widget role",
+      "messageArgs": [
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 510,
+        "top": 3669,
+        "height": 21,
+        "width": 119
+      },
+      "snippet": "<div aria-level=\"3\" role=\"heading\" id=\"grp-card-name-0\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-head-name grp-mid grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'heading'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20aria-level%3D%5C%223%5C%22%20role%3D%5C%22heading%5C%22%20id%3D%5C%22grp-card-name-0%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-head-name%20grp-mid%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 510,
+        "top": 3689,
+        "height": 19,
+        "width": 72
+      },
+      "snippet": "<div id=\"grp-card-date-0\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-date grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-date-0%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-date%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 698,
+        "top": 3673,
+        "height": 17,
+        "width": 17
+      },
+      "snippet": "<a data-grp-card-tab-seq=\"1\" target=\"blank\" aria-label=\"View this review on Google for Juli & Co | Joyería • Hacienda Santa Bárbara - Bogotá\" rel=\"noreferrer\" href=\"https://www.google.com/maps/contrib/114056049983448458910/place/ChIJa36-_KaaP44R7jkTb_FNgYk\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20data-grp-card-tab-seq%3D%5C%221%5C%22%20target%3D%5C%22blank%5C%22%20aria-label%3D%5C%22View%20this%20review%20on%20Google%20for%20Juli%20%26%20Co%20%7C%20Joyer%C3%ADa%20%E2%80%A2%20Hacienda%20Santa%20B%C3%A1rbara%20-%20Bogot%C3%A1%5C%22%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fcontrib%2F114056049983448458910%2Fplace%2FChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 460,
+        "top": 3721,
+        "height": 17,
+        "width": 255
+      },
+      "snippet": "<div data-grp-card-tab-seq=\"1\" data-grp-a11y-enhanced=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" style=\"display:flex; gap:4px; justify-content:left;\" class=\"grp-entangle-rating grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-tab-seq%3D%5C%221%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20style%3D%5C%22display%3Aflex%3B%20gap%3A4px%3B%20justify-content%3Aleft%3B%5C%22%20class%3D%5C%22grp-entangle-rating%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 460,
+        "top": 3750,
+        "height": 61,
+        "width": 255
+      },
+      "snippet": "<div id=\"grp-card-review-0\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" style=\"text-align: left; font-size: 14px;\" class=\"grp-entangle-item-body-review truncated grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-review-0%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20style%3D%5C%22text-align%3A%20left%3B%20font-size%3A%2014px%3B%5C%22%20class%3D%5C%22grp-entangle-item-body-review%20truncated%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 755,
+        "top": 3649,
+        "height": 170,
+        "width": 295
+      },
+      "snippet": "<div data-grp-card-a11y=\"1\" aria-roledescription=\"Review\" role=\"article\" data-grp-dom-reordered=\"1\" style=\"min-height: 170px; height: auto; margin-top: 0px; background-color: #f6f6f8; color: #303030;  border-radius: 10px;\" class=\"grp-entangle-item grp-entangle-review-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-a11y%3D%5C%221%5C%22%20aria-roledescription%3D%5C%22Review%5C%22%20role%3D%5C%22article%5C%22%20data-grp-dom-reordered%3D%5C%221%5C%22%20style%3D%5C%22min-height%3A%20170px%3B%20height%3A%20auto%3B%20margin-top%3A%200px%3B%20background-color%3A%20%23f6f6f8%3B%20color%3A%20%23303030%3B%20%20border-radius%3A%2010px%3B%5C%22%20class%3D%5C%22grp-entangle-item%20grp-entangle-review-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 775,
+        "top": 3669,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<img data-grp-card-tab-seq=\"1\" tabindex=\"0\" data-grp-reviewer-name=\"Diego Quiroz\" alt=\"Photo of Diego Quiroz\" class=\"grp-entangle-item-head-image--image grp-a11y-tab-stop\" src=\"https://lh3.googleusercontent.com/a-/ALV-UjWbVSZkh2tAvLrBJaIB1DkZO2qVIQbLWdyvF-Sl20nnrjJsT5WQIQ\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cimg%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20data-grp-reviewer-name%3D%5C%22Diego%20Quiroz%5C%22%20alt%3D%5C%22Photo%20of%20Diego%20Quiroz%5C%22%20class%3D%5C%22grp-entangle-item-head-image--image%20grp-a11y-tab-stop%5C%22%20src%3D%5C%22https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjWbVSZkh2tAvLrBJaIB1DkZO2qVIQbLWdyvF-Sl20nnrjJsT5WQIQ%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'heading' is not a widget role",
+      "messageArgs": [
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 825,
+        "top": 3669,
+        "height": 21,
+        "width": 80
+      },
+      "snippet": "<div aria-level=\"3\" role=\"heading\" id=\"grp-card-name-1\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-head-name grp-mid grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'heading'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20aria-level%3D%5C%223%5C%22%20role%3D%5C%22heading%5C%22%20id%3D%5C%22grp-card-name-1%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-head-name%20grp-mid%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 825,
+        "top": 3689,
+        "height": 19,
+        "width": 72
+      },
+      "snippet": "<div id=\"grp-card-date-1\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-date grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-date-1%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-date%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1013,
+        "top": 3673,
+        "height": 17,
+        "width": 17
+      },
+      "snippet": "<a data-grp-card-tab-seq=\"1\" target=\"blank\" aria-label=\"View this review on Google for Juli & Co | Joyería • Hacienda Santa Bárbara - Bogotá\" rel=\"noreferrer\" href=\"https://www.google.com/maps/contrib/116538757124822883865/place/ChIJa36-_KaaP44R7jkTb_FNgYk\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20data-grp-card-tab-seq%3D%5C%221%5C%22%20target%3D%5C%22blank%5C%22%20aria-label%3D%5C%22View%20this%20review%20on%20Google%20for%20Juli%20%26%20Co%20%7C%20Joyer%C3%ADa%20%E2%80%A2%20Hacienda%20Santa%20B%C3%A1rbara%20-%20Bogot%C3%A1%5C%22%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fcontrib%2F116538757124822883865%2Fplace%2FChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 775,
+        "top": 3721,
+        "height": 17,
+        "width": 255
+      },
+      "snippet": "<div data-grp-card-tab-seq=\"1\" data-grp-a11y-enhanced=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" style=\"display:flex; gap:4px; justify-content:left;\" class=\"grp-entangle-rating grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-tab-seq%3D%5C%221%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20style%3D%5C%22display%3Aflex%3B%20gap%3A4px%3B%20justify-content%3Aleft%3B%5C%22%20class%3D%5C%22grp-entangle-rating%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 775,
+        "top": 3750,
+        "height": 21,
+        "width": 255
+      },
+      "snippet": "<div id=\"grp-card-review-1\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" style=\"text-align: left; font-size: 14px;\" class=\"grp-entangle-item-body-review truncated grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-review-1%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20style%3D%5C%22text-align%3A%20left%3B%20font-size%3A%2014px%3B%5C%22%20class%3D%5C%22grp-entangle-item-body-review%20truncated%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1070,
+        "top": 3649,
+        "height": 182,
+        "width": 295
+      },
+      "snippet": "<div data-grp-card-a11y=\"1\" aria-roledescription=\"Review\" role=\"article\" data-grp-dom-reordered=\"1\" style=\"min-height: 170px; height: auto; margin-top: 0px; background-color: #f6f6f8; color: #303030;  border-radius: 10px;\" class=\"grp-entangle-item grp-entangle-review-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-a11y%3D%5C%221%5C%22%20aria-roledescription%3D%5C%22Review%5C%22%20role%3D%5C%22article%5C%22%20data-grp-dom-reordered%3D%5C%221%5C%22%20style%3D%5C%22min-height%3A%20170px%3B%20height%3A%20auto%3B%20margin-top%3A%200px%3B%20background-color%3A%20%23f6f6f8%3B%20color%3A%20%23303030%3B%20%20border-radius%3A%2010px%3B%5C%22%20class%3D%5C%22grp-entangle-item%20grp-entangle-review-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1090,
+        "top": 3669,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<img data-grp-card-tab-seq=\"1\" tabindex=\"0\" data-grp-reviewer-name=\"LUISA FERNANDA GUZMÁN MARÍN\" alt=\"Photo of LUISA FERNANDA GUZMÁN MARÍN\" class=\"grp-entangle-item-head-image--image grp-a11y-tab-stop\" src=\"https://lh3.googleusercontent.com/a/ACg8ocI6VSioExIxFcJFSEsidy7o-vDU9GkUjDe1j5aiKRyF2_wZ4A\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cimg%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20data-grp-reviewer-name%3D%5C%22LUISA%20FERNANDA%20GUZM%C3%81N%20MAR%C3%8DN%5C%22%20alt%3D%5C%22Photo%20of%20LUISA%20FERNANDA%20GUZM%C3%81N%20MAR%C3%8DN%5C%22%20class%3D%5C%22grp-entangle-item-head-image--image%20grp-a11y-tab-stop%5C%22%20src%3D%5C%22https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocI6VSioExIxFcJFSEsidy7o-vDU9GkUjDe1j5aiKRyF2_wZ4A%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'heading' is not a widget role",
+      "messageArgs": [
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1140,
+        "top": 3669,
+        "height": 21,
+        "width": 119
+      },
+      "snippet": "<div aria-level=\"3\" role=\"heading\" id=\"grp-card-name-2\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-head-name grp-mid grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'heading'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20aria-level%3D%5C%223%5C%22%20role%3D%5C%22heading%5C%22%20id%3D%5C%22grp-card-name-2%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-head-name%20grp-mid%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1140,
+        "top": 3689,
+        "height": 19,
+        "width": 72
+      },
+      "snippet": "<div id=\"grp-card-date-2\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-date grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-date-2%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-date%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1328,
+        "top": 3673,
+        "height": 17,
+        "width": 17
+      },
+      "snippet": "<a data-grp-card-tab-seq=\"1\" target=\"blank\" aria-label=\"View this review on Google for Juli & Co | Joyería • Hacienda Santa Bárbara - Bogotá\" rel=\"noreferrer\" href=\"https://www.google.com/maps/contrib/115992103072690930497/place/ChIJa36-_KaaP44R7jkTb_FNgYk\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20data-grp-card-tab-seq%3D%5C%221%5C%22%20target%3D%5C%22blank%5C%22%20aria-label%3D%5C%22View%20this%20review%20on%20Google%20for%20Juli%20%26%20Co%20%7C%20Joyer%C3%ADa%20%E2%80%A2%20Hacienda%20Santa%20B%C3%A1rbara%20-%20Bogot%C3%A1%5C%22%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fcontrib%2F115992103072690930497%2Fplace%2FChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1090,
+        "top": 3721,
+        "height": 17,
+        "width": 255
+      },
+      "snippet": "<div data-grp-card-tab-seq=\"1\" data-grp-a11y-enhanced=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" style=\"display:flex; gap:4px; justify-content:left;\" class=\"grp-entangle-rating grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-tab-seq%3D%5C%221%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20style%3D%5C%22display%3Aflex%3B%20gap%3A4px%3B%20justify-content%3Aleft%3B%5C%22%20class%3D%5C%22grp-entangle-rating%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1090,
+        "top": 3750,
+        "height": 61,
+        "width": 255
+      },
+      "snippet": "<div id=\"grp-card-review-2\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" style=\"text-align: left; font-size: 14px;\" class=\"grp-entangle-item-body-review truncated grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-review-2%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20style%3D%5C%22text-align%3A%20left%3B%20font-size%3A%2014px%3B%5C%22%20class%3D%5C%22grp-entangle-item-body-review%20truncated%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1385,
+        "top": 3649,
+        "height": 170,
+        "width": 295
+      },
+      "snippet": "<div data-grp-card-a11y=\"1\" aria-roledescription=\"Review\" role=\"article\" data-grp-dom-reordered=\"1\" style=\"min-height: 170px; height: auto; margin-top: 0px; background-color: #f6f6f8; color: #303030;  border-radius: 10px;\" class=\"grp-entangle-item grp-entangle-review-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-a11y%3D%5C%221%5C%22%20aria-roledescription%3D%5C%22Review%5C%22%20role%3D%5C%22article%5C%22%20data-grp-dom-reordered%3D%5C%221%5C%22%20style%3D%5C%22min-height%3A%20170px%3B%20height%3A%20auto%3B%20margin-top%3A%200px%3B%20background-color%3A%20%23f6f6f8%3B%20color%3A%20%23303030%3B%20%20border-radius%3A%2010px%3B%5C%22%20class%3D%5C%22grp-entangle-item%20grp-entangle-review-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1405,
+        "top": 3669,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<img data-grp-card-tab-seq=\"1\" tabindex=\"0\" data-grp-reviewer-name=\"Santiago Guauque\" alt=\"Photo of Santiago Guauque\" class=\"grp-entangle-item-head-image--image grp-a11y-tab-stop\" src=\"https://lh3.googleusercontent.com/a/ACg8ocLB_VVGc1bYRAbdOQkh7_CK6bd6XbUzMSDgiCQKgxdumKqho7c\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cimg%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20data-grp-reviewer-name%3D%5C%22Santiago%20Guauque%5C%22%20alt%3D%5C%22Photo%20of%20Santiago%20Guauque%5C%22%20class%3D%5C%22grp-entangle-item-head-image--image%20grp-a11y-tab-stop%5C%22%20src%3D%5C%22https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocLB_VVGc1bYRAbdOQkh7_CK6bd6XbUzMSDgiCQKgxdumKqho7c%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'heading' is not a widget role",
+      "messageArgs": [
+        "heading"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1455,
+        "top": 3669,
+        "height": 21,
+        "width": 115
+      },
+      "snippet": "<div aria-level=\"3\" role=\"heading\" id=\"grp-card-name-3\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-head-name grp-mid grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'heading'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20aria-level%3D%5C%223%5C%22%20role%3D%5C%22heading%5C%22%20id%3D%5C%22grp-card-name-3%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-head-name%20grp-mid%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22heading%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1455,
+        "top": 3689,
+        "height": 19,
+        "width": 75
+      },
+      "snippet": "<div id=\"grp-card-date-3\" data-grp-card-tab-seq=\"1\" tabindex=\"0\" class=\"grp-entangle-item-date grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22grp-card-date-3%5C%22%20data-grp-card-tab-seq%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22grp-entangle-item-date%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1643,
+        "top": 3673,
+        "height": 17,
+        "width": 17
+      },
+      "snippet": "<a data-grp-card-tab-seq=\"1\" target=\"blank\" aria-label=\"View this review on Google for Juli & Co | Joyería • Hacienda Santa Bárbara - Bogotá\" rel=\"noreferrer\" href=\"https://www.google.com/maps/contrib/116184804024705207601/place/ChIJa36-_KaaP44R7jkTb_FNgYk\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20data-grp-card-tab-seq%3D%5C%221%5C%22%20target%3D%5C%22blank%5C%22%20aria-label%3D%5C%22View%20this%20review%20on%20Google%20for%20Juli%20%26%20Co%20%7C%20Joyer%C3%ADa%20%E2%80%A2%20Hacienda%20Santa%20B%C3%A1rbara%20-%20Bogot%C3%A1%5C%22%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fcontrib%2F116184804024705207601%2Fplace%2FChIJa36-_KaaP44R7jkTb_FNgYk%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[4]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[4]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1405,
+        "top": 3721,
+        "height": 17,
+        "width": 255
+      },
+      "snippet": "<div data-grp-card-tab-seq=\"1\" data-grp-a11y-enhanced=\"1\" tabindex=\"0\" aria-label=\"5 out of 5 stars\" role=\"img\" style=\"display:flex; gap:4px; justify-content:left;\" class=\"grp-entangle-rating grp-a11y-tab-stop\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20data-grp-card-tab-seq%3D%5C%221%5C%22%20data-grp-a11y-enhanced%3D%5C%221%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%225%20out%20of%205%20stars%5C%22%20role%3D%5C%22img%5C%22%20style%3D%5C%22display%3Aflex%3B%20gap%3A4px%3B%20justify-content%3Aleft%3B%5C%22%20class%3D%5C%22grp-entangle-rating%20grp-a11y-tab-stop%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[3]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1043,
+        "top": 3839,
+        "height": 7,
+        "width": 7
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 7px; height: 7px; background: rgb(68, 68, 68); display: inline-block;\" tabindex=\"0\" aria-current=\"true\" aria-label=\"Go to slide 1\" data-grp-slide-index=\"1\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%207px%3B%20height%3A%207px%3B%20background%3A%20rgb(68%2C%2068%2C%2068)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-current%3D%5C%22true%5C%22%20aria-label%3D%5C%22Go%20to%20slide%201%5C%22%20data-grp-slide-index%3D%5C%221%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1043,
+        "top": 3839,
+        "height": 7,
+        "width": 7
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 7px; height: 7px; background: rgb(68, 68, 68); display: inline-block;\" tabindex=\"0\" aria-current=\"true\" aria-label=\"Go to slide 1\" data-grp-slide-index=\"1\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%207px%3B%20height%3A%207px%3B%20background%3A%20rgb(68%2C%2068%2C%2068)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-current%3D%5C%22true%5C%22%20aria-label%3D%5C%22Go%20to%20slide%201%5C%22%20data-grp-slide-index%3D%5C%221%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[1]/button[4]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1060,
+        "top": 3840,
+        "height": 5,
+        "width": 5
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 5px; height: 5px; background: rgb(187, 187, 187); display: inline-block;\" tabindex=\"0\" aria-label=\"Go to slide 2\" data-grp-slide-index=\"2\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%205px%3B%20height%3A%205px%3B%20background%3A%20rgb(187%2C%20187%2C%20187)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Go%20to%20slide%202%5C%22%20data-grp-slide-index%3D%5C%222%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1060,
+        "top": 3840,
+        "height": 5,
+        "width": 5
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 5px; height: 5px; background: rgb(187, 187, 187); display: inline-block;\" tabindex=\"0\" aria-label=\"Go to slide 2\" data-grp-slide-index=\"2\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%205px%3B%20height%3A%205px%3B%20background%3A%20rgb(187%2C%20187%2C%20187)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Go%20to%20slide%202%5C%22%20data-grp-slide-index%3D%5C%222%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[3]",
+        "aria": "/document[1]/main[1]/region[1]/button[5]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1075,
+        "top": 3841,
+        "height": 3,
+        "width": 3
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 3px; height: 3px; background: rgb(187, 187, 187); display: inline-block;\" tabindex=\"0\" aria-label=\"Go to slide 3\" data-grp-slide-index=\"3\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%203px%3B%20height%3A%203px%3B%20background%3A%20rgb(187%2C%20187%2C%20187)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Go%20to%20slide%203%5C%22%20data-grp-slide-index%3D%5C%223%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/button[3]",
+        "aria": "/document[1]/main[1]/region[1]/button[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1075,
+        "top": 3841,
+        "height": 3,
+        "width": 3
+      },
+      "snippet": "<button style=\"border-radius: 50%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; transition: 0.3s; cursor: pointer; padding: 0px; opacity: 0.8; width: 3px; height: 3px; background: rgb(187, 187, 187); display: inline-block;\" tabindex=\"0\" aria-label=\"Go to slide 3\" data-grp-slide-index=\"3\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22border-radius%3A%2050%25%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20transition%3A%200.3s%3B%20cursor%3A%20pointer%3B%20padding%3A%200px%3B%20opacity%3A%200.8%3B%20width%3A%203px%3B%20height%3A%203px%3B%20background%3A%20rgb(187%2C%20187%2C%20187)%3B%20display%3A%20inline-block%3B%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Go%20to%20slide%203%5C%22%20data-grp-slide-index%3D%5C%223%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 200,
+        "top": 4721,
+        "height": 23,
+        "width": 75
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_form_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]",
+        "aria": "/document[1]/form[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"form\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 980,
+        "top": 4652,
+        "height": 93,
+        "width": 740
+      },
+      "snippet": "<form class=\"newsletter-form\" accept-charset=\"UTF-8\" id=\"contact_form\" action=\"/contact#contact_form\" method=\"post\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_form_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22form%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cform%20class%3D%5C%22newsletter-form%5C%22%20accept-charset%3D%5C%22UTF-8%5C%22%20id%3D%5C%22contact_form%5C%22%20action%3D%5C%22%2Fcontact%23contact_form%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_form_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_attribute_redundant",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "aria": "/document[1]/form[3]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_redundant",
+      "message": "The ARIA attribute \"aria-required\" is redundant with the HTML attribute \"required\"",
+      "messageArgs": [
+        "aria-required",
+        "required"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 980,
+        "top": 4652,
+        "height": 50,
+        "width": 740
+      },
+      "snippet": "<input required=\"\" autocomplete=\"email\" autocapitalize=\"off\" autocorrect=\"off\" aria-required=\"true\" value=\"\" class=\"input__field input__field--has-button\" name=\"contact[email]\" type=\"email\" id=\"NewsletterForm--sections--20943736176948__newsletter\" is=\"loess-input-field\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_attribute_redundant.html#%7B%22message%22%3A%22The%20ARIA%20attribute%20%5C%22aria-required%5C%22%20is%20redundant%20with%20the%20HTML%20attribute%20%5C%22required%5C%22%22%2C%22snippet%22%3A%22%3Cinput%20required%3D%5C%22%5C%22%20autocomplete%3D%5C%22email%5C%22%20autocapitalize%3D%5C%22off%5C%22%20autocorrect%3D%5C%22off%5C%22%20aria-required%3D%5C%22true%5C%22%20value%3D%5C%22%5C%22%20class%3D%5C%22input__field%20input__field--has-button%5C%22%20name%3D%5C%22contact%5Bemail%5D%5C%22%20type%3D%5C%22email%5C%22%20id%3D%5C%22NewsletterForm--sections--20943736176948__newsletter%5C%22%20is%3D%5C%22loess-input-field%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_redundant%22%2C%22ruleId%22%3A%22aria_attribute_redundant%22%2C%22msgArgs%22%3A%5B%22aria-required%22%2C%22required%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "aria": "/document[1]/form[3]/textbox[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 980,
+        "top": 4652,
+        "height": 50,
+        "width": 740
+      },
+      "snippet": "<input required=\"\" autocomplete=\"email\" autocapitalize=\"off\" autocorrect=\"off\" aria-required=\"true\" value=\"\" class=\"input__field input__field--has-button\" name=\"contact[email]\" type=\"email\" id=\"NewsletterForm--sections--20943736176948__newsletter\" is=\"loess-input-field\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cinput%20required%3D%5C%22%5C%22%20autocomplete%3D%5C%22email%5C%22%20autocapitalize%3D%5C%22off%5C%22%20autocorrect%3D%5C%22off%5C%22%20aria-required%3D%5C%22true%5C%22%20value%3D%5C%22%5C%22%20class%3D%5C%22input__field%20input__field--has-button%5C%22%20name%3D%5C%22contact%5Bemail%5D%5C%22%20type%3D%5C%22email%5C%22%20id%3D%5C%22NewsletterForm--sections--20943736176948__newsletter%5C%22%20is%3D%5C%22loess-input-field%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/form[3]/button[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1692,
+        "top": 4652,
+        "height": 50,
+        "width": 18
+      },
+      "snippet": "<button aria-label=\"Suscribir\" name=\"commit\" class=\"button button--plain input__button\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Suscribir%5C%22%20name%3D%5C%22commit%5C%22%20class%3D%5C%22button%20button--plain%20input__button%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/form[3]/button[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"button\" meets a minimum target size or has sufficient spacing from the overlapping target \"input\"",
+      "messageArgs": [
+        "button",
+        "input"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1692,
+        "top": 4652,
+        "height": 50,
+        "width": 18
+      },
+      "snippet": "<button aria-label=\"Suscribir\" name=\"commit\" class=\"button button--plain input__button\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22button%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22input%5C%22%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Suscribir%5C%22%20name%3D%5C%22commit%5C%22%20class%3D%5C%22button%20button--plain%20input__button%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22button%22%2C%22input%22%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/section[2]/div[1]/div[1]/div[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/form[3]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1692,
+        "top": 4652,
+        "height": 50,
+        "width": 18
+      },
+      "snippet": "<button aria-label=\"Suscribir\" name=\"commit\" class=\"button button--plain input__button\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Suscribir%5C%22%20name%3D%5C%22commit%5C%22%20class%3D%5C%22button%20button--plain%20input__button%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "form_submit_button_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/loess-localization-form[1]/form[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify the <form> element has a submit button or an image button",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1652,
+        "top": 5114,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<form enctype=\"multipart/form-data\" class=\"shopify-localization-form\" accept-charset=\"UTF-8\" id=\"FooterLanguageForm\" action=\"/localization\" method=\"post\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/form_submit_button_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cform%3E%20element%20has%20a%20submit%20button%20or%20an%20image%20button%22%2C%22snippet%22%3A%22%3Cform%20enctype%3D%5C%22multipart%2Fform-data%5C%22%20class%3D%5C%22shopify-localization-form%5C%22%20accept-charset%3D%5C%22UTF-8%5C%22%20id%3D%5C%22FooterLanguageForm%5C%22%20action%3D%5C%22%2Flocalization%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22form_submit_button_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_form_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/loess-localization-form[1]/form[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"form\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1652,
+        "top": 5114,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<form enctype=\"multipart/form-data\" class=\"shopify-localization-form\" accept-charset=\"UTF-8\" id=\"FooterLanguageForm\" action=\"/localization\" method=\"post\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_form_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22form%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cform%20enctype%3D%5C%22multipart%2Fform-data%5C%22%20class%3D%5C%22shopify-localization-form%5C%22%20accept-charset%3D%5C%22UTF-8%5C%22%20id%3D%5C%22FooterLanguageForm%5C%22%20action%3D%5C%22%2Flocalization%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_form_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/loess-localization-form[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1652,
+        "top": 5114,
+        "height": 30,
+        "width": 69
+      },
+      "snippet": "<button aria-controls=\"FooterLanguageList\" aria-expanded=\"false\" class=\"button button--small button--icon button--plain tap\" type=\"button\" is=\"loess-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-controls%3D%5C%22FooterLanguageList%5C%22%20aria-expanded%3D%5C%22false%5C%22%20class%3D%5C%22button%20button--small%20button--icon%20button--plain%20tap%5C%22%20type%3D%5C%22button%5C%22%20is%3D%5C%22loess-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[2]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 296,
+        "top": 5163,
+        "height": 15,
+        "width": 64
+      },
+      "snippet": "<a title=\"https://jumpdigital.co\" target=\"_blank\" href=\"https://jumpdigital.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22https%3A%2F%2Fjumpdigital.co%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fjumpdigital.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[2]/span[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 369,
+        "top": 5163,
+        "height": 15,
+        "width": 111
+      },
+      "snippet": "<a href=\"https://es.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore\" rel=\"nofollow\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fes.shopify.com%3Futm_campaign%3Dpoweredby%26utm_medium%3Dshopify%26utm_source%3Donlinestore%5C%22%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

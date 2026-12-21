@@ -1,0 +1,108 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Fundación Valle del Lili - Atención en salud integral",
+  "url_final": "https://valledellili.org/",
+  "fecha": "2026-12-05T17:26:44.103Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a aria-label=\"\" href=\"https://valledellili.org\" class=\"items-center hidden desktop:flex\">\n<img src=\" https://valledellil...</a>",
+      "selector": "#main-header > div > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a aria-label=\"\" href=\"https://valledellili.org\" class=\"items-center flex desktop:hidden max-w-12\">\n<img src=\" https://valledellil...</a>",
+      "selector": "#main-header > div > div > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Button.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This button element does not have a name available to an accessibility API. Valid names are: title , element content, aria-label , aria-labelledby .",
+      "context": "<button data-modal-id=\"search-modal\" class=\"trigger_modal\"><img src=\"https://valledellili....</button>",
+      "selector": "#main-header > div > div > div > button:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"search\" name=\"keyword\" autocomplete=\"off\" data-groups=\"services,tags,specialists,blogs,pages,others\" data-en-redirect-tag=\"1\" data-preload-on-focus=\"0\" data-live-suggestions=\"0\" placeholder=\"¿En qué podemos ayudarte hoy?\" class=\"js-custo...",
+      "selector": "#search-modal > div > div:nth-child(2) > form > input:nth-child(5)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This searchinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"search\" name=\"keyword\" autocomplete=\"off\" data-groups=\"services,tags,specialists,blogs,pages,others\" data-en-redirect-tag=\"1\" data-preload-on-focus=\"1\" data-live-suggestions=\"1\" placeholder=\"Busca por especialidad, médico, examen, artícu...",
+      "selector": "html > body > section:nth-child(15) > div > div > div > form > div > input:nth-child(5)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h4 class=\"ml-title text-primary font-primary-bold font-size-mmd\"></h4>",
+      "selector": "html > body > div:nth-child(24) > div > div:nth-child(1) > div:nth-child(1) > h4",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe class=\"rounded-lg min-h-40 max-sm:max-h-48 h-auto \" type=\"text/html\" title=\"\" width=\"93%\" height=\"480\" src=\"https://www.youtube.com/embed/\" frameborder=\"0\">\n</iframe>",
+      "selector": "html > body > div:nth-child(25) > div > div:nth-child(2) > iframe",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Textarea.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textarea element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<textarea id=\"g-recaptcha-response-100000\" name=\"g-recaptcha-response\" class=\"g-recaptcha-response\" style=\"width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;\"></textarea>",
+      "selector": "#g-recaptcha-response-100000",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<textarea id=\"g-recaptcha-response-100000\" name=\"g-recaptcha-response\" class=\"g-recaptcha-response\" style=\"width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;\"></textarea>",
+      "selector": "#g-recaptcha-response-100000",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.H64.1",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Iframe element requires a non-empty title attribute that identifies the frame.",
+      "context": "<iframe style=\"display: none;\"></iframe>",
+      "selector": "html > body > div:nth-child(41) > iframe",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

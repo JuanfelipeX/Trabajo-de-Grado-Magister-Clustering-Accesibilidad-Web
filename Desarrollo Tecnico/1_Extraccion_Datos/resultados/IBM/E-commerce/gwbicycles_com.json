@@ -1,0 +1,3639 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://gwbicycles.com/",
+  "titulo": "GW Bicycles | Bicicletas, Componentes y Ropa de Ciclismo",
+  "elementos_dom": 2813,
+  "fecha": "2026-12-14T17:18:36.807Z",
+  "conteos": {
+    "manual": 3,
+    "potentialviolation": 93,
+    "recommendation": 5,
+    "violation": 9,
+    "potentialrecommendation": 6
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style data-styles=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20data-styles%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[9]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 12,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" type=\"text/css\" rel=\"stylesheet\" href=\"//gwbicycles.com/cdn/shop/t/26/assets/theme.css?v=64779272404232469751732561536\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20type%3D%5C%22text%2Fcss%5C%22%20rel%3D%5C%22stylesheet%5C%22%20href%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Ft%2F26%2Fassets%2Ftheme.css%3Fv%3D64779272404232469751732561536%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#MainContent\" class=\"in-page-link visually-hidden skip-link\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23MainContent%5C%22%20class%3D%5C%22in-page-link%20visually-hidden%20skip-link%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#MainContent\" class=\"in-page-link visually-hidden skip-link\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23MainContent%5C%22%20class%3D%5C%22in-page-link%20visually-hidden%20skip-link%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 10,
+        "height": 2,
+        "width": 12
+      },
+      "snippet": "<button aria-live=\"polite\" data-id=\"header\" class=\"visually-hidden slideshow__pause\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cbutton%20aria-live%3D%5C%22polite%5C%22%20data-id%3D%5C%22header%5C%22%20class%3D%5C%22visually-hidden%20slideshow__pause%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/button[2]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 10,
+        "height": 2,
+        "width": 12
+      },
+      "snippet": "<button aria-live=\"polite\" data-id=\"header\" class=\"visually-hidden slideshow__pause\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20aria-live%3D%5C%22polite%5C%22%20data-id%3D%5C%22header%5C%22%20class%3D%5C%22visually-hidden%20slideshow__pause%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 10,
+        "height": 22,
+        "width": 1420
+      },
+      "snippet": "<div tabindex=\"0\" data-block-count=\"3\" data-compact=\"true\" class=\"announcement-slider flickity-enabled is-draggable\" id=\"AnnouncementSlider\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20data-block-count%3D%5C%223%5C%22%20data-compact%3D%5C%22true%5C%22%20class%3D%5C%22announcement-slider%20flickity-enabled%20is-draggable%5C%22%20id%3D%5C%22AnnouncementSlider%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/header[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/form[1]/button[1]",
+        "aria": "/document[1]/banner[1]/search[1]/button[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 595,
+        "top": 83,
+        "height": 20,
+        "width": 43
+      },
+      "snippet": "<button class=\"text-link site-header__search-btn site-header__search-btn--submit\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22text-link%20site-header__search-btn%20site-header__search-btn--submit%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/header[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/form[1]/input[3]",
+        "aria": "/document[1]/banner[1]/search[1]/searchbox[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "violation_spacing",
+      "message": "Undersized target \"input\" does not have sufficient spacing of 12 CSS pixels from another target \"button\"",
+      "messageArgs": [
+        "input",
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 638,
+        "top": 83,
+        "height": 20,
+        "width": 688
+      },
+      "snippet": "<input aria-label=\"buscar en nuestra tienda\" class=\"site-header__search-input\" placeholder=\"buscar en nuestra tienda\" value=\"\" name=\"q\" type=\"search\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Undersized%20target%20%5C%22input%5C%22%20does%20not%20have%20sufficient%20spacing%20of%2012%20CSS%20pixels%20from%20another%20target%20%5C%22button%5C%22%22%2C%22snippet%22%3A%22%3Cinput%20aria-label%3D%5C%22buscar%20en%20nuestra%20tienda%5C%22%20class%3D%5C%22site-header__search-input%5C%22%20placeholder%3D%5C%22buscar%20en%20nuestra%20tienda%5C%22%20value%3D%5C%22%5C%22%20name%3D%5C%22q%5C%22%20type%3D%5C%22search%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22violation_spacing%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22input%22%2C%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/header[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/form[1]/input[3]",
+        "aria": "/document[1]/banner[1]/search[1]/searchbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_placeholder_only",
+      "message": "The ‘placeholder’ is the only visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 638,
+        "top": 83,
+        "height": 20,
+        "width": 688
+      },
+      "snippet": "<input aria-label=\"buscar en nuestra tienda\" class=\"site-header__search-input\" placeholder=\"buscar en nuestra tienda\" value=\"\" name=\"q\" type=\"search\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20%E2%80%98placeholder%E2%80%99%20is%20the%20only%20visible%20label%22%2C%22snippet%22%3A%22%3Cinput%20aria-label%3D%5C%22buscar%20en%20nuestra%20tienda%5C%22%20class%3D%5C%22site-header__search-input%5C%22%20placeholder%3D%5C%22buscar%20en%20nuestra%20tienda%5C%22%20value%3D%5C%22%5C%22%20name%3D%5C%22q%5C%22%20type%3D%5C%22search%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_placeholder_only%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/header[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"CartDrawer\" specified for the ARIA property 'aria-controls' value is not valid",
+      "messageArgs": [
+        "CartDrawer",
+        "aria-controls",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1630,
+        "top": 71,
+        "height": 43,
+        "width": 52
+      },
+      "snippet": "<a data-icon=\"cart\" aria-controls=\"CartDrawer\" class=\"site-nav__link site-nav__link--icon js-drawer-open-cart\" href=\"/cart\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22CartDrawer%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-controls'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Ca%20data-icon%3D%5C%22cart%5C%22%20aria-controls%3D%5C%22CartDrawer%5C%22%20class%3D%5C%22site-nav__link%20site-nav__link--icon%20js-drawer-open-cart%5C%22%20href%3D%5C%22%2Fcart%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22CartDrawer%22%2C%22aria-controls%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/header[1]/div[2]/ul[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'navigation' is not valid for the element <ul>",
+      "messageArgs": [
+        "navigation",
+        "ul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 122,
+        "height": 38,
+        "width": 1920
+      },
+      "snippet": "<ul aria-label=\"Primary\" role=\"navigation\" class=\"site-nav site-navigation small--hide\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'navigation'%20is%20not%20valid%20for%20the%20element%20%3Cul%3E%22%2C%22snippet%22%3A%22%3Cul%20aria-label%3D%5C%22Primary%5C%22%20role%3D%5C%22navigation%5C%22%20class%3D%5C%22site-nav%20site-navigation%20small--hide%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22navigation%22%2C%22ul%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 179,
+        "height": 640,
+        "width": 1920
+      },
+      "snippet": "<div tabindex=\"0\" data-slide-count=\"2\" data-dots=\"true\" data-speed=\"5000\" data-autoplay=\"false\" data-mobile-natural=\"true\" data-natural=\"true\" class=\"hero hero--natural hero--template--16442263666946__slideshow hero--mobile--auto loaded flickity-enabled is-draggable is-fade\" id=\"Slideshow-template--16442263666946__slideshow\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20data-slide-count%3D%5C%222%5C%22%20data-dots%3D%5C%22true%5C%22%20data-speed%3D%5C%225000%5C%22%20data-autoplay%3D%5C%22false%5C%22%20data-mobile-natural%3D%5C%22true%5C%22%20data-natural%3D%5C%22true%5C%22%20class%3D%5C%22hero%20hero--natural%20hero--template--16442263666946__slideshow%20hero--mobile--auto%20loaded%20flickity-enabled%20is-draggable%20is-fade%5C%22%20id%3D%5C%22Slideshow-template--16442263666946__slideshow%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_hidden_nontabbable",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element \"a\" should not be focusable within the subtree of an element with an 'aria-hidden' attribute with value 'true'",
+      "messageArgs": [
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 179,
+        "height": 640,
+        "width": 1920
+      },
+      "snippet": "<a aria-hidden=\"true\" class=\"hero__slide-link\" href=\"/collections/destacados\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_hidden_nontabbable.html#%7B%22message%22%3A%22Element%20%5C%22a%5C%22%20should%20not%20be%20focusable%20within%20the%20subtree%20of%20an%20element%20with%20an%20'aria-hidden'%20attribute%20with%20value%20'true'%22%2C%22snippet%22%3A%22%3Ca%20aria-hidden%3D%5C%22true%5C%22%20class%3D%5C%22hero__slide-link%5C%22%20href%3D%5C%22%2Fcollections%2Fdestacados%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_hidden_nontabbable%22%2C%22msgArgs%22%3A%5B%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 733,
+        "height": 45,
+        "width": 128
+      },
+      "snippet": "<a class=\"btn btn--inverse\" href=\"/collections/destacados\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn--inverse%5C%22%20href%3D%5C%22%2Fcollections%2Fdestacados%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/div[2]/div[3]/a[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[5]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 724,
+        "top": 973,
+        "height": 178,
+        "width": 237
+      },
+      "snippet": "<img srcset=\"//gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_360x.jpg?v=1670617101 360w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_540x.jpg?v=1670617101 540w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_720x.jpg?v=1670617101 720w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_900x.jpg?v=1670617101 900w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_1080x.jpg?v=1670617101 1080w\" sizes=\"237px\" data-srcset=\"//gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_360x.jpg?v=1670617101 360w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_540x.jpg?v=1670617101 540w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_720x.jpg?v=1670617101 720w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_900x.jpg?v=1670617101 900w, //gwbicycles.com/cdn/shop/collections/Casco-R2-Ruta-GW-Bicycles-Colombia-8_1080x.jpg?v=1670617101 1080w\" style=\"object-position: center center;\" alt=\"Casco para Bicicleta\" data-sizes=\"auto\" data-widths=\"[360, 540, 720, 900, 1080]\" data-aspectratio=\"1.0\" src=\"\" class=\"lazyautosizes lazyloaded\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_360x.jpg%3Fv%3D1670617101%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_540x.jpg%3Fv%3D1670617101%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_720x.jpg%3Fv%3D1670617101%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_900x.jpg%3Fv%3D1670617101%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_1080x.jpg%3Fv%3D1670617101%201080w%5C%22%20sizes%3D%5C%22237px%5C%22%20data-srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_360x.jpg%3Fv%3D1670617101%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_540x.jpg%3Fv%3D1670617101%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_720x.jpg%3Fv%3D1670617101%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_900x.jpg%3Fv%3D1670617101%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2FCasco-R2-Ruta-GW-Bicycles-Colombia-8_1080x.jpg%3Fv%3D1670617101%201080w%5C%22%20style%3D%5C%22object-position%3A%20center%20center%3B%5C%22%20alt%3D%5C%22Casco%20para%20Bicicleta%5C%22%20data-sizes%3D%5C%22auto%5C%22%20data-widths%3D%5C%22%5B360%2C%20540%2C%20720%2C%20900%2C%201080%5D%5C%22%20data-aspectratio%3D%5C%221.0%5C%22%20src%3D%5C%22%5C%22%20class%3D%5C%22lazyautosizes%20lazyloaded%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/div[2]/div[5]/a[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[7]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1197,
+        "top": 973,
+        "height": 178,
+        "width": 237
+      },
+      "snippet": "<img srcset=\"//gwbicycles.com/cdn/shop/collections/815903_360x.jpg?v=1670617120 360w, //gwbicycles.com/cdn/shop/collections/815903_540x.jpg?v=1670617120 540w, //gwbicycles.com/cdn/shop/collections/815903_720x.jpg?v=1670617120 720w, //gwbicycles.com/cdn/shop/collections/815903_900x.jpg?v=1670617120 900w, //gwbicycles.com/cdn/shop/collections/815903_1080x.jpg?v=1670617120 1080w\" sizes=\"237px\" data-srcset=\"//gwbicycles.com/cdn/shop/collections/815903_360x.jpg?v=1670617120 360w, //gwbicycles.com/cdn/shop/collections/815903_540x.jpg?v=1670617120 540w, //gwbicycles.com/cdn/shop/collections/815903_720x.jpg?v=1670617120 720w, //gwbicycles.com/cdn/shop/collections/815903_900x.jpg?v=1670617120 900w, //gwbicycles.com/cdn/shop/collections/815903_1080x.jpg?v=1670617120 1080w\" style=\"object-position: center center;\" alt=\"Zapatillas de Ciclismo\" data-sizes=\"auto\" data-widths=\"[360, 540, 720, 900, 1080]\" data-aspectratio=\"1.0\" src=\"\" class=\"lazyautosizes lazyloaded\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_360x.jpg%3Fv%3D1670617120%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_540x.jpg%3Fv%3D1670617120%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_720x.jpg%3Fv%3D1670617120%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_900x.jpg%3Fv%3D1670617120%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_1080x.jpg%3Fv%3D1670617120%201080w%5C%22%20sizes%3D%5C%22237px%5C%22%20data-srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_360x.jpg%3Fv%3D1670617120%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_540x.jpg%3Fv%3D1670617120%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_720x.jpg%3Fv%3D1670617120%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_900x.jpg%3Fv%3D1670617120%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2F815903_1080x.jpg%3Fv%3D1670617120%201080w%5C%22%20style%3D%5C%22object-position%3A%20center%20center%3B%5C%22%20alt%3D%5C%22Zapatillas%20de%20Ciclismo%5C%22%20data-sizes%3D%5C%22auto%5C%22%20data-widths%3D%5C%22%5B360%2C%20540%2C%20720%2C%20900%2C%201080%5D%5C%22%20data-aspectratio%3D%5C%221.0%5C%22%20src%3D%5C%22%5C%22%20class%3D%5C%22lazyautosizes%20lazyloaded%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[2]/div[1]/div[2]/div[8]/a[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[10]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 487,
+        "top": 1204,
+        "height": 178,
+        "width": 237
+      },
+      "snippet": "<img srcset=\"//gwbicycles.com/cdn/shop/collections/sacramento_360x.jpg?v=1663084138 360w, //gwbicycles.com/cdn/shop/collections/sacramento_540x.jpg?v=1663084138 540w, //gwbicycles.com/cdn/shop/collections/sacramento_720x.jpg?v=1663084138 720w, //gwbicycles.com/cdn/shop/collections/sacramento_900x.jpg?v=1663084138 900w, //gwbicycles.com/cdn/shop/collections/sacramento_1080x.jpg?v=1663084138 1080w\" sizes=\"237px\" data-srcset=\"//gwbicycles.com/cdn/shop/collections/sacramento_360x.jpg?v=1663084138 360w, //gwbicycles.com/cdn/shop/collections/sacramento_540x.jpg?v=1663084138 540w, //gwbicycles.com/cdn/shop/collections/sacramento_720x.jpg?v=1663084138 720w, //gwbicycles.com/cdn/shop/collections/sacramento_900x.jpg?v=1663084138 900w, //gwbicycles.com/cdn/shop/collections/sacramento_1080x.jpg?v=1663084138 1080w\" style=\"object-position: center center;\" alt=\"Bicicletas Urbanas\" data-sizes=\"auto\" data-widths=\"[360, 540, 720, 900, 1080]\" data-aspectratio=\"1.0\" src=\"\" class=\"lazyautosizes lazyloaded\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_360x.jpg%3Fv%3D1663084138%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_540x.jpg%3Fv%3D1663084138%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_720x.jpg%3Fv%3D1663084138%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_900x.jpg%3Fv%3D1663084138%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_1080x.jpg%3Fv%3D1663084138%201080w%5C%22%20sizes%3D%5C%22237px%5C%22%20data-srcset%3D%5C%22%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_360x.jpg%3Fv%3D1663084138%20360w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_540x.jpg%3Fv%3D1663084138%20540w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_720x.jpg%3Fv%3D1663084138%20720w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_900x.jpg%3Fv%3D1663084138%20900w%2C%20%2F%2Fgwbicycles.com%2Fcdn%2Fshop%2Fcollections%2Fsacramento_1080x.jpg%3Fv%3D1663084138%201080w%5C%22%20style%3D%5C%22object-position%3A%20center%20center%3B%5C%22%20alt%3D%5C%22Bicicletas%20Urbanas%5C%22%20data-sizes%3D%5C%22auto%5C%22%20data-widths%3D%5C%22%5B360%2C%20540%2C%20720%2C%20900%2C%201080%5D%5C%22%20data-aspectratio%3D%5C%221.0%5C%22%20src%3D%5C%22%5C%22%20class%3D%5C%22lazyautosizes%20lazyloaded%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[16]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 1982,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[16]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Larga Montañas de Macondo Beige' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Larga Montañas de Macondo Beige"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 2026,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Larga%20Monta%C3%B1as%20de%20Macondo%20Beige'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Larga%20Monta%C3%B1as%20de%20Macondo%20Beige%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 1982,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Ginger' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Ginger"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 2026,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Ginger'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Ginger%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[18]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 1982,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[18]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Dirty Gold' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Dirty Gold"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 2026,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Dirty%20Gold'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Dirty%20Gold%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[19]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 1982,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[19]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Night Blue' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Night Blue"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 2026,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Night%20Blue'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Night%20Blue%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[20]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 1982,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[20]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Mauve' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Mauve"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 2026,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Mauve'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Mauve%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[21]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 2448,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[21]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Oregano' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Oregano"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 2491,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Oregano'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Oregano%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[22]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 2448,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[22]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camisa Manga Corta Sleek Granate' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camisa Manga Corta Sleek Granate"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 2491,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camisa%20Manga%20Corta%20Sleek%20Granate'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camisa%20Manga%20Corta%20Sleek%20Granate%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[23]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 2448,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[23]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Dig Basic Terracota' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Dig Basic Terracota"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 2491,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Dig%20Basic%20Terracota'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Dig%20Basic%20Terracota%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[24]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 2448,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[24]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Dig Basic Azul Petróleo' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Dig Basic Azul Petróleo"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 2491,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Dig%20Basic%20Azul%20Petr%C3%B3leo'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Dig%20Basic%20Azul%20Petr%C3%B3leo%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[25]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 2448,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[25]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camisa Manga Corta Sleek Azul' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camisa Manga Corta Sleek Azul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 2491,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camisa%20Manga%20Corta%20Sleek%20Azul'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camisa%20Manga%20Corta%20Sleek%20Azul%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[11]/a[1]",
+        "aria": "/document[1]/main[1]/link[26]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 908,
+        "top": 2614,
+        "height": 43,
+        "width": 106
+      },
+      "snippet": "<a class=\"btn\" href=\"/collections/camisas-de-ciclismo\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%5C%22%20href%3D%5C%22%2Fcollections%2Fcamisas-de-ciclismo%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/link[28]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '25.600' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "25.600"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 306,
+        "top": 2814,
+        "height": 54,
+        "width": 158
+      },
+      "snippet": "<div class=\"rte--block rte--strong\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'25.600'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22rte--block%20rte--strong%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2225.600%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[4]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/link[29]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '83.600' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "83.600"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1016,
+        "top": 2814,
+        "height": 54,
+        "width": 158
+      },
+      "snippet": "<div class=\"rte--block rte--strong\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'83.600'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22rte--block%20rte--strong%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2283.600%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[30]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 3405,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[30]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Dirty Gold' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Dirty Gold"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 3448,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Dirty%20Gold'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Dirty%20Gold%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[31]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 3405,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[31]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 3448,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[32]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 3405,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[32]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Oregano' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Oregano"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 3448,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Oregano'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Oregano%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[33]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 3338,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[33]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Shore Color Night Blue' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Shore Color Night Blue"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 3382,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Shore%20Color%20Night%20Blue'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Shore%20Color%20Night%20Blue%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[34]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 3405,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[34]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camisa Manga Corta Snap Gris' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camisa Manga Corta Snap Gris"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 3448,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camisa%20Manga%20Corta%20Snap%20Gris'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camisa%20Manga%20Corta%20Snap%20Gris%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[35]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 3870,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[35]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camisa Manga Corta Sleek Humo' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camisa Manga Corta Sleek Humo"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 3914,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camisa%20Manga%20Corta%20Sleek%20Humo'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camisa%20Manga%20Corta%20Sleek%20Humo%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[36]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 3870,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[36]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Larga Montañas de Macondo Beige' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Larga Montañas de Macondo Beige"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 3914,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Larga%20Monta%C3%B1as%20de%20Macondo%20Beige'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Larga%20Monta%C3%B1as%20de%20Macondo%20Beige%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[37]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 3870,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[37]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camisa Manga Corta Sleek Azul' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camisa Manga Corta Sleek Azul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 3914,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camisa%20Manga%20Corta%20Sleek%20Azul'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camisa%20Manga%20Corta%20Sleek%20Azul%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[38]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 3870,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[38]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Larga Colombia Roja' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Larga Colombia Roja"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 3914,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Larga%20Colombia%20Roja'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Larga%20Colombia%20Roja%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[39]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 3870,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[39]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Camiseta Manga Corta Dig Basic Azul' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Camiseta Manga Corta Dig Basic Azul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 3914,
+        "height": 36,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Camiseta%20Manga%20Corta%20Dig%20Basic%20Azul'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Camiseta%20Manga%20Corta%20Dig%20Basic%20Azul%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[11]/a[1]",
+        "aria": "/document[1]/main[1]/link[40]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 908,
+        "top": 4036,
+        "height": 43,
+        "width": 106
+      },
+      "snippet": "<a class=\"btn\" href=\"/collections/jersey-de-ciclismo-mujer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%5C%22%20href%3D%5C%22%2Fcollections%2Fjersey-de-ciclismo-mujer%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[42]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 915,
+        "top": 4272,
+        "height": 36,
+        "width": 90
+      },
+      "snippet": "<a class=\"btn btn--secondary btn--small section-header__link\" href=\"/collections/patines\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn--secondary%20btn--small%20section-header__link%5C%22%20href%3D%5C%22%2Fcollections%2Fpatines%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[43]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 4590,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[43]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Belloni Plus Patín Gris Negro' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Belloni Plus Patín Gris Negro"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 4634,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Belloni%20Plus%20Pat%C3%ADn%20Gris%20Negro'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Belloni%20Plus%20Pat%C3%ADn%20Gris%20Negro%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[44]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 4590,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[44]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Belloni Plus Patín Naranja Gris' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Belloni Plus Patín Naranja Gris"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 4634,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Belloni%20Plus%20Pat%C3%ADn%20Naranja%20Gris'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Belloni%20Plus%20Pat%C3%ADn%20Naranja%20Gris%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[45]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 4590,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[45]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Belloni Plus Patín Rosado Lila' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Belloni Plus Patín Rosado Lila"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 4634,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Belloni%20Plus%20Pat%C3%ADn%20Rosado%20Lila'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Belloni%20Plus%20Pat%C3%ADn%20Rosado%20Lila%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[46]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 4590,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[46]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Belloni Plus Patín Lila Azul' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Belloni Plus Patín Lila Azul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 4634,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Belloni%20Plus%20Pat%C3%ADn%20Lila%20Azul'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Belloni%20Plus%20Pat%C3%ADn%20Lila%20Azul%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[47]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 4590,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[47]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Belloni Plus Patín Negro Morado' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Belloni Plus Patín Negro Morado"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 4634,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Belloni%20Plus%20Pat%C3%ADn%20Negro%20Morado'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Belloni%20Plus%20Pat%C3%ADn%20Negro%20Morado%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'img' is not a widget role",
+      "messageArgs": [
+        "img"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 528,
+        "top": 4890,
+        "height": 27,
+        "width": 864
+      },
+      "snippet": "<span role=\"img\" tabindex=\"0\" aria-label=\"4.76 stars\" class=\"jdgm-all-reviews-rating\" data-score=\"4.76\" style=\"display:block\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'img'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cspan%20role%3D%5C%22img%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%224.76%20stars%5C%22%20class%3D%5C%22jdgm-all-reviews-rating%5C%22%20data-score%3D%5C%224.76%5C%22%20style%3D%5C%22display%3Ablock%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22img%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/span[1]/span[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[49]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 4919,
+        "height": 21,
+        "width": 121
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://app.judge.me/reviews/stores/gwbicycles.com\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fapp.judge.me%2Freviews%2Fstores%2Fgwbicycles.com%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[4]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Recomendados 100%' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Recomendados 100%"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 268,
+        "top": 4995,
+        "height": 23,
+        "width": 240
+      },
+      "snippet": "<div style=\"-webkit-line-clamp: 2;\" class=\"jdgm-carousel-item__review-title jdgm-line-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Recomendados%20100%25'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22-webkit-line-clamp%3A%202%3B%5C%22%20class%3D%5C%22jdgm-carousel-item__review-title%20jdgm-line-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Recomendados%20100%25%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[9]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Hermosa' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Hermosa"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1706,
+        "top": 4995,
+        "height": 23,
+        "width": 240
+      },
+      "snippet": "<div style=\"-webkit-line-clamp: 2;\" class=\"jdgm-carousel-item__review-title jdgm-line-clamp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Hermosa'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22-webkit-line-clamp%3A%202%3B%5C%22%20class%3D%5C%22jdgm-carousel-item__review-title%20jdgm-line-clamp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Hermosa%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[50]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 5667,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[50]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas MTB Elite Black' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas MTB Elite Black"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 5711,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20MTB%20Elite%20Black'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20MTB%20Elite%20Black%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[51]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 5667,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[51]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Dark Side Blue' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Dark Side Blue"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 5711,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Dark%20Side%20Blue'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Dark%20Side%20Blue%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[52]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 5667,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[52]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Snake Amarillo' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Snake Amarillo"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 5711,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Snake%20Amarillo'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Snake%20Amarillo%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[53]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 5667,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[53]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Dark Side Granate' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Dark Side Granate"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 5711,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Dark%20Side%20Granate'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Dark%20Side%20Granate%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[54]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 5667,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[54]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Snake Plateado' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Snake Plateado"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 5711,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Snake%20Plateado'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Snake%20Plateado%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[55]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 329,
+        "top": 6048,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[55]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas MTB Elite Grey' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas MTB Elite Grey"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 6091,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20MTB%20Elite%20Grey'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20MTB%20Elite%20Grey%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[56]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 6048,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[56]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Peak' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Peak"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 539,
+        "top": 6091,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Peak'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Peak%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[57]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 6048,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[57]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Snake Azul' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Snake Azul"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 827,
+        "top": 6091,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Snake%20Azul'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Snake%20Azul%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[58]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1194,
+        "top": 6048,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[58]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas Ruta Snake Negro' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas Ruta Snake Negro"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 6091,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20Ruta%20Snake%20Negro'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20Ruta%20Snake%20Negro%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/link[59]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.6,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1483,
+        "top": 6048,
+        "height": 18,
+        "width": 110
+      },
+      "snippet": "<span class=\"quick-product__label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22quick-product__label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.6%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[10]/div[1]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[59]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Zapatillas MTB Warrior Blue' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Zapatillas MTB Warrior Blue"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 6091,
+        "height": 18,
+        "width": 267
+      },
+      "snippet": "<div class=\"grid-product__title grid-product__title--heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Zapatillas%20MTB%20Warrior%20Blue'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22grid-product__title%20grid-product__title--heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Zapatillas%20MTB%20Warrior%20Blue%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[8]/div[1]/div[2]/div[1]/div[1]/div[11]/a[1]",
+        "aria": "/document[1]/main[1]/link[60]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 908,
+        "top": 6196,
+        "height": 43,
+        "width": 106
+      },
+      "snippet": "<a class=\"btn\" href=\"/collections/zapatillas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%5C%22%20href%3D%5C%22%2Fcollections%2Fzapatillas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[9]/div[1]/header[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[62]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 903,
+        "top": 6357,
+        "height": 36,
+        "width": 116
+      },
+      "snippet": "<a class=\"btn btn--secondary btn--small section-header__link\" href=\"/blogs/news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn--secondary%20btn--small%20section-header__link%5C%22%20href%3D%5C%22%2Fblogs%2Fnews%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/main[1]/div[11]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[38]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 500,
+        "top": 7260,
+        "height": 48,
+        "width": 242
+      },
+      "snippet": "<button aria-expanded=\"false\" aria-controls=\"FAQ-content-template--16442263666946__33f30553-0b3c-4c9d-8472-aea27b9d7438-question-1\" class=\"collapsible-trigger collapsible-trigger--inline collapsible--auto-height text-left\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22FAQ-content-template--16442263666946__33f30553-0b3c-4c9d-8472-aea27b9d7438-question-1%5C%22%20class%3D%5C%22collapsible-trigger%20collapsible-trigger--inline%20collapsible--auto-height%20text-left%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/textbox[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 7690,
+        "height": 44,
+        "width": 300
+      },
+      "snippet": "<input autocapitalize=\"off\" autocorrect=\"off\" class=\"footer__newsletter-input\" id=\"Email-1494292487693\" name=\"contact[email]\" placeholder=\"Suscríbete a nuestra lista de correo\" value=\"\" type=\"email\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cinput%20autocapitalize%3D%5C%22off%5C%22%20autocorrect%3D%5C%22off%5C%22%20class%3D%5C%22footer__newsletter-input%5C%22%20id%3D%5C%22Email-1494292487693%5C%22%20name%3D%5C%22contact%5Bemail%5D%5C%22%20placeholder%3D%5C%22Suscr%C3%ADbete%20a%20nuestra%20lista%20de%20correo%5C%22%20value%3D%5C%22%5C%22%20type%3D%5C%22email%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 524,
+        "top": 7698,
+        "height": 27,
+        "width": 26
+      },
+      "snippet": "<button aria-label=\"Suscribir\" name=\"commit\" class=\"footer__newsletter-btn\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Suscribir%5C%22%20name%3D%5C%22commit%5C%22%20class%3D%5C%22footer__newsletter-btn%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 524,
+        "top": 7698,
+        "height": 27,
+        "width": 26
+      },
+      "snippet": "<button aria-label=\"Suscribir\" name=\"commit\" class=\"footer__newsletter-btn\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Suscribir%5C%22%20name%3D%5C%22commit%5C%22%20class%3D%5C%22footer__newsletter-btn%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 250,
+        "top": 7764,
+        "height": 25,
+        "width": 24
+      },
+      "snippet": "<a title=\"GW Bicycles en Instagram\" href=\"https://instagram.com/gw_bicycles\" rel=\"noopener\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22GW%20Bicycles%20en%20Instagram%5C%22%20href%3D%5C%22https%3A%2F%2Finstagram.com%2Fgw_bicycles%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 289,
+        "top": 7764,
+        "height": 25,
+        "width": 24
+      },
+      "snippet": "<a title=\"GW Bicycles en Facebook\" href=\"https://www.facebook.com/gwbicycles\" rel=\"noopener\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22GW%20Bicycles%20en%20Facebook%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fgwbicycles%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 328,
+        "top": 7764,
+        "height": 25,
+        "width": 24
+      },
+      "snippet": "<a title=\"GW Bicycles en YouTube\" href=\"https://www.youtube.com/channel/UCw4Z6g9UeF-Lh2GdMTAxsEg\" rel=\"noopener\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22GW%20Bicycles%20en%20YouTube%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCw4Z6g9UeF-Lh2GdMTAxsEg%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 367,
+        "top": 7764,
+        "height": 25,
+        "width": 24
+      },
+      "snippet": "<a title=\"GW Bicycles en Twitter\" href=\"https://twitter.com/gw_bicycles?t=iGaJJB6q4JhrlAcpiGY2mw&s=09\" rel=\"noopener\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22GW%20Bicycles%20en%20Twitter%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Fgw_bicycles%3Ft%3DiGaJJB6q4JhrlAcpiGY2mw%26s%3D09%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[3]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 406,
+        "top": 7764,
+        "height": 25,
+        "width": 24
+      },
+      "snippet": "<a title=\"GW Bicycles en TikTok\" href=\"https://www.tiktok.com/@gw_bicycles\" rel=\"noopener\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22GW%20Bicycles%20en%20TikTok%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40gw_bicycles%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 985,
+        "height": 80,
+        "width": 80
+      },
+      "snippet": "<iframe style=\"position: fixed; bottom: 15px; right: 15px; width: 80px; height: 80px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: transparent; overflow: hidden; color-scheme: normal; z-index: 999999999; transition: opacity 0.8s; visibility: visible; opacity: 1; pointer-events: auto;\" title=\"wizybot-launcher-custom-a1a0249d-73e1-4755-97c7-cebe519db854\" tabindex=\"-1\" iframetitle=\"wizybot-launcher-custom-a1a0249d-73e1-4755-97c7-cebe519db854\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20style%3D%5C%22position%3A%20fixed%3B%20bottom%3A%2015px%3B%20right%3A%2015px%3B%20width%3A%2080px%3B%20height%3A%2080px%3B%20border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20background%3A%20transparent%3B%20overflow%3A%20hidden%3B%20color-scheme%3A%20normal%3B%20z-index%3A%20999999999%3B%20transition%3A%20opacity%200.8s%3B%20visibility%3A%20visible%3B%20opacity%3A%201%3B%20pointer-events%3A%20auto%3B%5C%22%20title%3D%5C%22wizybot-launcher-custom-a1a0249d-73e1-4755-97c7-cebe519db854%5C%22%20tabindex%3D%5C%22-1%5C%22%20iframetitle%3D%5C%22wizybot-launcher-custom-a1a0249d-73e1-4755-97c7-cebe519db854%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "html_lang_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Page detected as HTML, but does not have a 'lang' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 80,
+        "width": 80
+      },
+      "snippet": "<html>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_lang_exists.html#%7B%22message%22%3A%22Page%20detected%20as%20HTML%2C%20but%20does%20not%20have%20a%20'lang'%20attribute%22%2C%22snippet%22%3A%22%3Chtml%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22html_lang_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 80,
+        "width": 80
+      },
+      "snippet": "<html>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]/body[1]/style[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]/body[1]/style[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]/body[1]/div[1]/div[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 13,
+        "top": 13,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<div style=\"width: 100%; height: 100%; border-radius: 50%; display: flex; align-items: center; justify-content: center; overflow: hidden; cursor: pointer; box-sizing: border-box; background: linear-gradient(135deg, rgb(98, 215, 20) 0%, rgb(37, 155, 28) 100%);\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22width%3A%20100%25%3B%20height%3A%20100%25%3B%20border-radius%3A%2050%25%3B%20display%3A%20flex%3B%20align-items%3A%20center%3B%20justify-content%3A%20center%3B%20overflow%3A%20hidden%3B%20cursor%3A%20pointer%3B%20box-sizing%3A%20border-box%3B%20background%3A%20linear-gradient(135deg%2C%20rgb(98%2C%20215%2C%2020)%200%25%2C%20rgb(37%2C%20155%2C%2028)%20100%25)%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]/body[1]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/document[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 28,
+        "top": 28,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 50 50\" height=\"30\" width=\"30\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2050%2050%5C%22%20height%3D%5C%2230%5C%22%20width%3D%5C%2230%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[7]/div[1]/iframe[1]/html[1]/body[1]/div[1]/div[2]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '!' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "!"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 11,
+        "top": 11,
+        "height": 21,
+        "width": 21
+      },
+      "snippet": "<div class=\"wizybot-launcher-badge\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'!'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22wizybot-launcher-badge%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22!%22%5D%7D"
+    }
+  ]
+}

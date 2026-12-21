@@ -1,0 +1,2049 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.hospitalmilitar.gov.co/",
+  "titulo": "HOMIL CMS - Inicio",
+  "elementos_dom": 1497,
+  "fecha": "2026-12-14T17:15:58.794Z",
+  "conteos": {
+    "manual": 3,
+    "potentialviolation": 34,
+    "violation": 8,
+    "potentialrecommendation": 22,
+    "recommendation": 4
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<html style=\"height: 100%;\" lang=\"es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Chtml%20style%3D%5C%22height%3A%20100%25%3B%5C%22%20lang%3D%5C%22es%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[4]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 14,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link href=\"https://www.hospitalmilitar.gov.co/build/assets/app-DMXZBgP0.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fbuild%2Fassets%2Fapp-DMXZBgP0.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "aria": "/document[1]/main[1]/button[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1872,
+        "top": 88,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button class=\"flex items-center justify-center w-full p-1 mb-1 bg-white rounded h-1/3 dark:bg-yellow-100 dark:hover:bg-yellow-400 no-resize\" @click=\"toggleDarkMode\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22flex%20items-center%20justify-center%20w-full%20p-1%20mb-1%20bg-white%20rounded%20h-1%2F3%20dark%3Abg-yellow-100%20dark%3Ahover%3Abg-yellow-400%20no-resize%5C%22%20%40click%3D%5C%22toggleDarkMode%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[2]",
+        "aria": "/document[1]/main[1]/button[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1872,
+        "top": 116,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button class=\"flex items-center justify-center w-full p-1 mb-1 bg-white rounded h-1/3 dark:bg-yellow-100 dark:hover:bg-yellow-400 no-resize\" @click=\"zoom('add')\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22flex%20items-center%20justify-center%20w-full%20p-1%20mb-1%20bg-white%20rounded%20h-1%2F3%20dark%3Abg-yellow-100%20dark%3Ahover%3Abg-yellow-400%20no-resize%5C%22%20%40click%3D%5C%22zoom('add')%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[3]",
+        "aria": "/document[1]/main[1]/button[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1872,
+        "top": 144,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<button class=\"flex items-center justify-center w-full p-1 bg-white rounded h-1/3 dark:bg-yellow-100 dark:hover:bg-yellow-400 no-resize\" @click=\"zoom('rem')\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22flex%20items-center%20justify-center%20w-full%20p-1%20bg-white%20rounded%20h-1%2F3%20dark%3Abg-yellow-100%20dark%3Ahover%3Abg-yellow-400%20no-resize%5C%22%20%40click%3D%5C%22zoom('rem')%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/main[1]/form[1]/textbox[1]"
+      },
+      "ruleTime": 27,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1216,
+        "top": 134,
+        "height": 40,
+        "width": 384
+      },
+      "snippet": "<input value=\"\" class=\"px-3 py-2 pl-2 text-sm bg-white border-2 rounded-full border-slate-200 dark:border-slate-900 w-80 md:w-96 dark:placeholder-slate-900\" placeholder=\"Buscar en sede electrónica ...\" name=\"search\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cinput%20value%3D%5C%22%5C%22%20class%3D%5C%22px-3%20py-2%20pl-2%20text-sm%20bg-white%20border-2%20rounded-full%20border-slate-200%20dark%3Aborder-slate-900%20w-80%20md%3Aw-96%20dark%3Aplaceholder-slate-900%5C%22%20placeholder%3D%5C%22Buscar%20en%20sede%20electr%C3%B3nica%20...%5C%22%20name%3D%5C%22search%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/main[1]/form[1]/textbox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_placeholder_only",
+      "message": "The ‘placeholder’ is the only visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1216,
+        "top": 134,
+        "height": 40,
+        "width": 384
+      },
+      "snippet": "<input value=\"\" class=\"px-3 py-2 pl-2 text-sm bg-white border-2 rounded-full border-slate-200 dark:border-slate-900 w-80 md:w-96 dark:placeholder-slate-900\" placeholder=\"Buscar en sede electrónica ...\" name=\"search\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20%E2%80%98placeholder%E2%80%99%20is%20the%20only%20visible%20label%22%2C%22snippet%22%3A%22%3Cinput%20value%3D%5C%22%5C%22%20class%3D%5C%22px-3%20py-2%20pl-2%20text-sm%20bg-white%20border-2%20rounded-full%20border-slate-200%20dark%3Aborder-slate-900%20w-80%20md%3Aw-96%20dark%3Aplaceholder-slate-900%5C%22%20placeholder%3D%5C%22Buscar%20en%20sede%20electr%C3%B3nica%20...%5C%22%20name%3D%5C%22search%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_placeholder_only%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1564,
+        "top": 138,
+        "height": 32,
+        "width": 32
+      },
+      "snippet": "<button class=\"absolute flex items-center justify-center w-8 h-8 text-white transform -translate-y-1/2 rounded-full right-1 top-1/2 bg-govco-marine dark:bg-yellow-100 dark:text-slate-900 dark:hover:bg-yellow-400 dark:border-2 dark:border-slate-900\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22absolute%20flex%20items-center%20justify-center%20w-8%20h-8%20text-white%20transform%20-translate-y-1%2F2%20rounded-full%20right-1%20top-1%2F2%20bg-govco-marine%20dark%3Abg-yellow-100%20dark%3Atext-slate-900%20dark%3Ahover%3Abg-yellow-400%20dark%3Aborder-2%20dark%3Aborder-slate-900%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[3]/div[1]/nav[1]/div[1]/div[1]/div[1]/div[7]/a[1]",
+        "aria": "/document[1]/main[1]/navigation[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1364,
+        "top": 216,
+        "height": 88,
+        "width": 141
+      },
+      "snippet": "<a class=\"flex items-center justify-center h-full px-1 md:px-2 py-2 m-0 text-slate-700  bg-[#073A42] text-white\" target=\"\"_blank\"\" href=\"/portal-unico-del-paciente\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flex%20items-center%20justify-center%20h-full%20px-1%20md%3Apx-2%20py-2%20m-0%20text-slate-700%20%20bg-%5B%23073A42%5D%20text-white%5C%22%20target%3D%5C%22%5C%22_blank%5C%22%5C%22%20href%3D%5C%22%2Fportal-unico-del-paciente%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/main[1]/button[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 320,
+        "top": 923,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button class=\"text-[#002B2C]\" @click=\"goToSlide(slideIndex - 1)\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22text-%5B%23002B2C%5D%5C%22%20%40click%3D%5C%22goToSlide(slideIndex%20-%201)%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/button[1]/svg[1]",
+        "aria": "/document[1]/main[1]/button[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 320,
+        "top": 923,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"36\" width=\"36\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2236%5C%22%20width%3D%5C%2236%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/main[1]/button[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1564,
+        "top": 923,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button class=\"text-[#002B2C]\" @click=\"goToSlide(slideIndex + 1)\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22text-%5B%23002B2C%5D%5C%22%20%40click%3D%5C%22goToSlide(slideIndex%20%2B%201)%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]/svg[1]",
+        "aria": "/document[1]/main[1]/button[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1564,
+        "top": 923,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"36\" width=\"36\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2236%5C%22%20width%3D%5C%2236%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 328,
+        "top": 1025,
+        "height": 150,
+        "width": 182
+      },
+      "snippet": "<a class=\"group block\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/atencion-y-servicios-a-la-ciudadania/1-peticiones-quejas-reclamos-sugerencias-denuncias-felicitaciones-pqrsdf/registro-pqrsdf/modulo-pqrsdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%20block%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fatencion-y-servicios-a-la-ciudadania%2F1-peticiones-quejas-reclamos-sugerencias-denuncias-felicitaciones-pqrsdf%2Fregistro-pqrsdf%2Fmodulo-pqrsdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/main[1]/link[18]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 689,
+        "top": 1025,
+        "height": 150,
+        "width": 182
+      },
+      "snippet": "<a class=\"group block\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/humanizacion\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%20block%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fhumanizacion%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/main[1]/link[19]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1050,
+        "top": 1025,
+        "height": 150,
+        "width": 182
+      },
+      "snippet": "<a class=\"group block\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/la-institucion/el-hospital-militar-central/hospital-verde\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%20block%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fla-institucion%2Fel-hospital-militar-central%2Fhospital-verde%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[4]",
+        "aria": "/document[1]/main[1]/link[20]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1410,
+        "top": 1025,
+        "height": 150,
+        "width": 182
+      },
+      "snippet": "<a class=\"group block\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/libro-de-logros-2023-2026\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22group%20block%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Flibro-de-logros-2023-2026%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/main[1]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 88,
+        "top": 1257,
+        "height": 280,
+        "width": 706
+      },
+      "snippet": "<figure class=\"overflow-hidden bg-white ring-1 ring-[#E6E6E6] shadow-[0_6px_16px_rgba(0,0,0,0.10)]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22overflow-hidden%20bg-white%20ring-1%20ring-%5B%23E6E6E6%5D%20shadow-%5B0_6px_16px_rgba(0%2C0%2C0%2C0.10)%5D%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/figure[1]/img[1]",
+        "aria": "/document[1]/main[1]/figure[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 88,
+        "top": 1257,
+        "height": 280,
+        "width": 706
+      },
+      "snippet": "<img class=\"block w-full h-[200px] md:h-[260px] lg:h-[280px] object-cover\" title=\"WhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg\" alt=\"WhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg\" src=\"https://www.hospitalmilitar.gov.co/files/01a0c4b9-f782-7314-80eb-45a945dc24ae/01a21429-b972-70eb-be41-85dad5a96ae5/WhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg?size=news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22block%20w-full%20h-%5B200px%5D%20md%3Ah-%5B260px%5D%20lg%3Ah-%5B280px%5D%20object-cover%5C%22%20title%3D%5C%22WhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg%5C%22%20alt%3D%5C%22WhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2F01a0c4b9-f782-7314-80eb-45a945dc24ae%2F01a21429-b972-70eb-be41-85dad5a96ae5%2FWhatsApp-Image-2026-11-25-at-2-03-53-PM.jpeg%3Fsize%3Dnews%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[21]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 826,
+        "top": 1430,
+        "height": 44,
+        "width": 321
+      },
+      "snippet": "<a style=\"padding: 20px;\" class=\"inline-flex items-center justify-center px-6 h-11 text-[#073A42] font-bold bg-white rounded-[8px]\n                                    ring-1 ring-black/5 shadow-[0_10px_22px_rgba(0,0,0,0.18)] transition-transform duration-150 ease-out hover:-translate-y-0.5\n                                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-black/10 hover:underline\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/comunicaciones/noticias/hospital-militar-central-sigue-llegando-diferentes-regiones-pais\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22padding%3A%2020px%3B%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20px-6%20h-11%20text-%5B%23073A42%5D%20font-bold%20bg-white%20rounded-%5B8px%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ring-1%20ring-black%2F5%20shadow-%5B0_10px_22px_rgba(0%2C0%2C0%2C0.18)%5D%20transition-transform%20duration-150%20ease-out%20hover%3A-translate-y-0.5%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20focus-visible%3Aoutline-none%20focus-visible%3Aring-4%20focus-visible%3Aring-black%2F10%20hover%3Aunderline%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fcomunicaciones%2Fnoticias%2Fhospital-militar-central-sigue-llegando-diferentes-regiones-pais%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/section[1]/button[1]/svg[1]",
+        "aria": "/document[1]/main[1]/button[18]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1848,
+        "top": 1237,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<svg stroke-width=\"2\" stroke=\"#073A42\" fill=\"none\" viewBox=\"0 0 24 24\" class=\"w-4.5 h-4.5\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23073A42%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20class%3D%5C%22w-4.5%20h-4.5%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/section[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1619,
+        "height": 460,
+        "width": 1920
+      },
+      "snippet": "<section style=\"background-image: url('https://www.hospitalmilitar.gov.co/images/homil/fondoImage.png');\" class=\"w-full mx-auto lg:px-0  mt-[50px] font-sans \">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20style%3D%5C%22background-image%3A%20url('https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Fimages%2Fhomil%2FfondoImage.png')%3B%5C%22%20class%3D%5C%22w-full%20mx-auto%20lg%3Apx-0%20%20mt-%5B50px%5D%20font-sans%20%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'NOTICIAS' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "NOTICIAS"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 700,
+        "top": 1591,
+        "height": 48,
+        "width": 520
+      },
+      "snippet": "<div class=\"bg-[#073A42] text-white text-[24px] uppercase font-extrabold tracking-[.02em]\n                  h-12 w-[260px] md:w-[360px] lg:w-[520px]\n                  flex items-center justify-center shadow-[0_10px_24px_rgba(0,0,0,0.25)] ring-1 ring-black/10\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'NOTICIAS'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22bg-%5B%23073A42%5D%20text-white%20text-%5B24px%5D%20uppercase%20font-extrabold%20tracking-%5B.02em%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20h-12%20w-%5B260px%5D%20md%3Aw-%5B360px%5D%20lg%3Aw-%5B520px%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20flex%20items-center%20justify-center%20shadow-%5B0_10px_24px_rgba(0%2C0%2C0%2C0.25)%5D%20ring-1%20ring-black%2F10%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22NOTICIAS%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/section[1]/div[1]/div[2]/div[1]/article[2]/div[2]/div[1]/h3[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[2]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 34px and weight of 800",
+      "messageArgs": [
+        "1.09",
+        34,
+        800
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 278,
+        "top": 1757,
+        "height": 168,
+        "width": 460
+      },
+      "snippet": "<span x-text=\"it.title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2034px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20x-text%3D%5C%22it.title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.09%22%2C34%2C800%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 366,
+        "top": 2278,
+        "height": 350,
+        "width": 325
+      },
+      "snippet": "<img class=\"absolute inset-0 w-full h-full object-cover select-none\" title=\"ESCUELA DE AUXILIARES DE ENFERMERÍA\" alt=\"ESAE.jpeg\" src=\"https://www.hospitalmilitar.gov.co/files/a03dc8ae-ff08-43d5-8034-b8bd2a5e0843/a03dcdd0-5ac0-4b0f-83c1-0092083353a7/ESAE.jpeg?size=news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22absolute%20inset-0%20w-full%20h-full%20object-cover%20select-none%5C%22%20title%3D%5C%22ESCUELA%20DE%20AUXILIARES%20DE%20ENFERMER%C3%8DA%5C%22%20alt%3D%5C%22ESAE.jpeg%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa03dc8ae-ff08-43d5-8034-b8bd2a5e0843%2Fa03dcdd0-5ac0-4b0f-83c1-0092083353a7%2FESAE.jpeg%3Fsize%3Dnews%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/h3[1]",
+        "aria": "/document[1]/main[1]/heading[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        18,
+        800,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 2551,
+        "height": 50,
+        "width": 277
+      },
+      "snippet": "<h3 class=\"text-white font-extrabold text-[18px] leading-snug\n                         drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]\n                         mx-auto max-w-[22ch] md:max-w-[24ch] [text-wrap:balance]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch3%20class%3D%5C%22text-white%20font-extrabold%20text-%5B18px%5D%20leading-snug%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20drop-shadow-%5B0_2px_6px_rgba(0%2C0%2C0%2C0.45)%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20mx-auto%20max-w-%5B22ch%5D%20md%3Amax-w-%5B24ch%5D%20%5Btext-wrap%3Abalance%5D%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C800%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/img[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 798,
+        "top": 2278,
+        "height": 350,
+        "width": 325
+      },
+      "snippet": "<img class=\"absolute inset-0 w-full h-full object-cover select-none\" title=\"Educación continua Hospital Militar Central\" alt=\"El-hospital-Militar-Central-Bogota-D-C.jpeg\" src=\"https://www.hospitalmilitar.gov.co/files/a03dc8af-ec0a-4c55-b09e-5b022f8ed738/a03de269-5a73-4831-9d87-d46a63a55c93/El-hospital-Militar-Central-Bogota-D-C.jpeg?size=news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22absolute%20inset-0%20w-full%20h-full%20object-cover%20select-none%5C%22%20title%3D%5C%22Educaci%C3%B3n%20continua%20Hospital%20Militar%20Central%5C%22%20alt%3D%5C%22El-hospital-Militar-Central-Bogota-D-C.jpeg%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa03dc8af-ec0a-4c55-b09e-5b022f8ed738%2Fa03de269-5a73-4831-9d87-d46a63a55c93%2FEl-hospital-Militar-Central-Bogota-D-C.jpeg%3Fsize%3Dnews%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[3]/h3[1]",
+        "aria": "/document[1]/main[1]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        18,
+        800,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 822,
+        "top": 2575,
+        "height": 25,
+        "width": 277
+      },
+      "snippet": "<h3 class=\"text-white font-extrabold text-[18px] leading-snug\n                         drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]\n                         mx-auto max-w-[22ch] md:max-w-[24ch] [text-wrap:balance]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch3%20class%3D%5C%22text-white%20font-extrabold%20text-%5B18px%5D%20leading-snug%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20drop-shadow-%5B0_2px_6px_rgba(0%2C0%2C0%2C0.45)%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20mx-auto%20max-w-%5B22ch%5D%20md%3Amax-w-%5B24ch%5D%20%5Btext-wrap%3Abalance%5D%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C800%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/img[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1230,
+        "top": 2278,
+        "height": 350,
+        "width": 325
+      },
+      "snippet": "<img class=\"absolute inset-0 w-full h-full object-cover select-none\" title=\"NAO-UCIC.jpeg\" alt=\"NAO-UCIC.jpeg\" src=\"https://www.hospitalmilitar.gov.co/files/a03dc8ad-a882-4075-aab2-e64ff45f92ff/a03dcdd0-538a-4056-b7ff-fb40c5802b7f/NAO-UCIC.jpeg?size=news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22absolute%20inset-0%20w-full%20h-full%20object-cover%20select-none%5C%22%20title%3D%5C%22NAO-UCIC.jpeg%5C%22%20alt%3D%5C%22NAO-UCIC.jpeg%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa03dc8ad-a882-4075-aab2-e64ff45f92ff%2Fa03dcdd0-538a-4056-b7ff-fb40c5802b7f%2FNAO-UCIC.jpeg%3Fsize%3Dnews%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/h3[1]",
+        "aria": "/document[1]/main[1]/heading[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        18,
+        800,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1254,
+        "top": 2575,
+        "height": 25,
+        "width": 277
+      },
+      "snippet": "<h3 class=\"text-white font-extrabold text-[18px] leading-snug\n                         drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]\n                         mx-auto max-w-[22ch] md:max-w-[24ch] [text-wrap:balance]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch3%20class%3D%5C%22text-white%20font-extrabold%20text-%5B18px%5D%20leading-snug%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20drop-shadow-%5B0_2px_6px_rgba(0%2C0%2C0%2C0.45)%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20mx-auto%20max-w-%5B22ch%5D%20md%3Amax-w-%5B24ch%5D%20%5Btext-wrap%3Abalance%5D%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C800%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Instagram y TikTok' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Instagram y TikTok"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 328,
+        "top": 2766,
+        "height": 56,
+        "width": 857
+      },
+      "snippet": "<div class=\"h-14 w-full bg-[#073A42] text-white uppercase font-extrabold tracking-[.02em]\n                                    text-[20px] md:text-[22px] lg:text-[24px] flex items-center justify-center\n                                    shadow-[0_10px_24px_rgba(0,0,0,0.25)] ring-1 ring-black/10\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Instagram%20y%20TikTok'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22h-14%20w-full%20bg-%5B%23073A42%5D%20text-white%20uppercase%20font-extrabold%20tracking-%5B.02em%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20text-%5B20px%5D%20md%3Atext-%5B22px%5D%20lg%3Atext-%5B24px%5D%20flex%20items-center%20justify-center%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20shadow-%5B0_10px_24px_rgba(0%2C0%2C0%2C0.25)%5D%20ring-1%20ring-black%2F10%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Instagram%20y%20TikTok%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/blockquote[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/blockquote[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 380,
+        "top": 2839,
+        "height": 578,
+        "width": 325
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" style=\"width: 100%; height: 100%; display: block; visibility: unset;\" allowfullscreen=\"\" allow=\"fullscreen; autoplay\" src=\"https://www.tiktok.com/player/v1/7521820704333974790?lang=en-US&referrer=https%3A%2F%2Fwww.hospitalmilitar.gov.co%2F&embed_from=embed_page&autoplay=1&muted=1&music_info=1&description=1&ab_version=v1\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts allow-top-navigation allow-same-origin\" name=\"__tt_embed__v80265977248268540\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20style%3D%5C%22width%3A%20100%25%3B%20height%3A%20100%25%3B%20display%3A%20block%3B%20visibility%3A%20unset%3B%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22fullscreen%3B%20autoplay%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2Fplayer%2Fv1%2F7521820704333974790%3Flang%3Den-US%26referrer%3Dhttps%253A%252F%252Fwww.hospitalmilitar.gov.co%252F%26embed_from%3Dembed_page%26autoplay%3D1%26muted%3D1%26music_info%3D1%26description%3D1%26ab_version%3Dv1%5C%22%20sandbox%3D%5C%22allow-popups%20allow-popups-to-escape-sandbox%20allow-scripts%20allow-top-navigation%20allow-same-origin%5C%22%20name%3D%5C%22__tt_embed__v80265977248268540%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/blockquote[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/blockquote[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 380,
+        "top": 2839,
+        "height": 578,
+        "width": 325
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" style=\"width: 100%; height: 100%; display: block; visibility: unset;\" allowfullscreen=\"\" allow=\"fullscreen; autoplay\" src=\"https://www.tiktok.com/player/v1/7521820704333974790?lang=en-US&referrer=https%3A%2F%2Fwww.hospitalmilitar.gov.co%2F&embed_from=embed_page&autoplay=1&muted=1&music_info=1&description=1&ab_version=v1\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts allow-top-navigation allow-same-origin\" name=\"__tt_embed__v80265977248268540\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20style%3D%5C%22width%3A%20100%25%3B%20height%3A%20100%25%3B%20display%3A%20block%3B%20visibility%3A%20unset%3B%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22fullscreen%3B%20autoplay%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2Fplayer%2Fv1%2F7521820704333974790%3Flang%3Den-US%26referrer%3Dhttps%253A%252F%252Fwww.hospitalmilitar.gov.co%252F%26embed_from%3Dembed_page%26autoplay%3D1%26muted%3D1%26music_info%3D1%26description%3D1%26ab_version%3Dv1%5C%22%20sandbox%3D%5C%22allow-popups%20allow-popups-to-escape-sandbox%20allow-scripts%20allow-top-navigation%20allow-same-origin%5C%22%20name%3D%5C%22__tt_embed__v80265977248268540%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 808,
+        "top": 2838,
+        "height": 747,
+        "width": 326
+      },
+      "snippet": "<iframe aria-label=\"Publicación de Instagram 1\" title=\"Publicación de Instagram 1\" data-gtm-yt-inspected-10=\"true\" style=\"background: white; max-width: 325px; width: calc(100% - 2px); height: 747px; border-radius: 3px; border: 1px solid rgb(219, 219, 219); box-shadow: none; display: block; margin: 0px 0px 12px; min-width: 326px; padding: 0px;\" scrolling=\"no\" data-instgrm-payload-id=\"instagram-media-payload-0\" height=\"747\" frameborder=\"0\" allowfullscreen=\"true\" allowtransparency=\"true\" src=\"https://www.instagram.com/p/DVeuxjiDaXs/embed/?cr=1&v=14&wp=326&rd=https%3A%2F%2Fwww.hospitalmilitar.gov.co&rp=%2F#%7B%22ci%22%3A0%2C%22os%22%3A3486%2C%22ls%22%3A1957.6000000000931%2C%22le%22%3A2953.5%7D\" id=\"instagram-embed-0\" class=\"instagram-media instagram-media-rendered\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20aria-label%3D%5C%22Publicaci%C3%B3n%20de%20Instagram%201%5C%22%20title%3D%5C%22Publicaci%C3%B3n%20de%20Instagram%201%5C%22%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20style%3D%5C%22background%3A%20white%3B%20max-width%3A%20325px%3B%20width%3A%20calc(100%25%20-%202px)%3B%20height%3A%20747px%3B%20border-radius%3A%203px%3B%20border%3A%201px%20solid%20rgb(219%2C%20219%2C%20219)%3B%20box-shadow%3A%20none%3B%20display%3A%20block%3B%20margin%3A%200px%200px%2012px%3B%20min-width%3A%20326px%3B%20padding%3A%200px%3B%5C%22%20scrolling%3D%5C%22no%5C%22%20data-instgrm-payload-id%3D%5C%22instagram-media-payload-0%5C%22%20height%3D%5C%22747%5C%22%20frameborder%3D%5C%220%5C%22%20allowfullscreen%3D%5C%22true%5C%22%20allowtransparency%3D%5C%22true%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fp%2FDVeuxjiDaXs%2Fembed%2F%3Fcr%3D1%26v%3D14%26wp%3D326%26rd%3Dhttps%253A%252F%252Fwww.hospitalmilitar.gov.co%26rp%3D%252F%23%257B%2522ci%2522%253A0%252C%2522os%2522%253A3486%252C%2522ls%2522%253A1957.6000000000931%252C%2522le%2522%253A2953.5%257D%5C%22%20id%3D%5C%22instagram-embed-0%5C%22%20class%3D%5C%22instagram-media%20instagram-media-rendered%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 16,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 808,
+        "top": 2838,
+        "height": 747,
+        "width": 326
+      },
+      "snippet": "<iframe aria-label=\"Publicación de Instagram 1\" title=\"Publicación de Instagram 1\" data-gtm-yt-inspected-10=\"true\" style=\"background: white; max-width: 325px; width: calc(100% - 2px); height: 747px; border-radius: 3px; border: 1px solid rgb(219, 219, 219); box-shadow: none; display: block; margin: 0px 0px 12px; min-width: 326px; padding: 0px;\" scrolling=\"no\" data-instgrm-payload-id=\"instagram-media-payload-0\" height=\"747\" frameborder=\"0\" allowfullscreen=\"true\" allowtransparency=\"true\" src=\"https://www.instagram.com/p/DVeuxjiDaXs/embed/?cr=1&v=14&wp=326&rd=https%3A%2F%2Fwww.hospitalmilitar.gov.co&rp=%2F#%7B%22ci%22%3A0%2C%22os%22%3A3486%2C%22ls%22%3A1957.6000000000931%2C%22le%22%3A2953.5%7D\" id=\"instagram-embed-0\" class=\"instagram-media instagram-media-rendered\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20aria-label%3D%5C%22Publicaci%C3%B3n%20de%20Instagram%201%5C%22%20title%3D%5C%22Publicaci%C3%B3n%20de%20Instagram%201%5C%22%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20style%3D%5C%22background%3A%20white%3B%20max-width%3A%20325px%3B%20width%3A%20calc(100%25%20-%202px)%3B%20height%3A%20747px%3B%20border-radius%3A%203px%3B%20border%3A%201px%20solid%20rgb(219%2C%20219%2C%20219)%3B%20box-shadow%3A%20none%3B%20display%3A%20block%3B%20margin%3A%200px%200px%2012px%3B%20min-width%3A%20326px%3B%20padding%3A%200px%3B%5C%22%20scrolling%3D%5C%22no%5C%22%20data-instgrm-payload-id%3D%5C%22instagram-media-payload-0%5C%22%20height%3D%5C%22747%5C%22%20frameborder%3D%5C%220%5C%22%20allowfullscreen%3D%5C%22true%5C%22%20allowtransparency%3D%5C%22true%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fp%2FDVeuxjiDaXs%2Fembed%2F%3Fcr%3D1%26v%3D14%26wp%3D326%26rd%3Dhttps%253A%252F%252Fwww.hospitalmilitar.gov.co%26rp%3D%252F%23%257B%2522ci%2522%253A0%252C%2522os%2522%253A3486%252C%2522ls%2522%253A1957.6000000000931%252C%2522le%2522%253A2953.5%257D%5C%22%20id%3D%5C%22instagram-embed-0%5C%22%20class%3D%5C%22instagram-media%20instagram-media-rendered%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Facebook' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Facebook"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1225,
+        "top": 2766,
+        "height": 56,
+        "width": 368
+      },
+      "snippet": "<div class=\"h-14 w-full bg-[#073A42] text-white uppercase font-extrabold tracking-[.02em]\n                                    text-[20px] md:text-[22px] lg:text-[24px] flex items-center justify-center\n                                    shadow-[0_10px_24px_rgba(0,0,0,0.25)] ring-1 ring-black/10\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Facebook'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22h-14%20w-full%20bg-%5B%23073A42%5D%20text-white%20uppercase%20font-extrabold%20tracking-%5B.02em%5D%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20text-%5B20px%5D%20md%3Atext-%5B22px%5D%20lg%3Atext-%5B24px%5D%20flex%20items-center%20justify-center%5Cn%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20shadow-%5B0_10px_24px_rgba(0%2C0%2C0%2C0.25)%5D%20ring-1%20ring-black%2F10%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Facebook%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[2]/div[1]/div[1]/div[2]/div[2]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 18,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1225,
+        "top": 2838,
+        "height": 759,
+        "width": 368
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" loading=\"lazy\" allowfullscreen=\"true\" frameborder=\"0\" scrolling=\"no\" style=\"border-width: medium; border-style: none; border-color: currentcolor; border-image: none; overflow: hidden; display: block; min-width: 0px; height: 759px;\" height=\"759\" width=\"367\" class=\"block w-full\" src=\"https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FHOMILCOL%2F&tabs=timeline&width=367&height=759&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true\" aria-label=\"Timeline de Facebook de HOMIL (HOMILCOL)\" title=\"Timeline de Facebook de HOMIL (HOMILCOL)\" id=\"fbFrame\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allow%3D%5C%22autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20picture-in-picture%3B%20web-share%5C%22%20loading%3D%5C%22lazy%5C%22%20allowfullscreen%3D%5C%22true%5C%22%20frameborder%3D%5C%220%5C%22%20scrolling%3D%5C%22no%5C%22%20style%3D%5C%22border-width%3A%20medium%3B%20border-style%3A%20none%3B%20border-color%3A%20currentcolor%3B%20border-image%3A%20none%3B%20overflow%3A%20hidden%3B%20display%3A%20block%3B%20min-width%3A%200px%3B%20height%3A%20759px%3B%5C%22%20height%3D%5C%22759%5C%22%20width%3D%5C%22367%5C%22%20class%3D%5C%22block%20w-full%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fplugins%2Fpage.php%3Fhref%3Dhttps%253A%252F%252Fwww.facebook.com%252FHOMILCOL%252F%26tabs%3Dtimeline%26width%3D367%26height%3D759%26small_header%3Dfalse%26adapt_container_width%3Dtrue%26hide_cover%3Dfalse%26show_facepile%3Dtrue%5C%22%20aria-label%3D%5C%22Timeline%20de%20Facebook%20de%20HOMIL%20(HOMILCOL)%5C%22%20title%3D%5C%22Timeline%20de%20Facebook%20de%20HOMIL%20(HOMILCOL)%5C%22%20id%3D%5C%22fbFrame%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'YouTube' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "YouTube"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 680,
+        "top": 3647,
+        "height": 48,
+        "width": 560
+      },
+      "snippet": "<div class=\"w-[560px] max-w-[92vw] text-center px-6 py-3 rounded-sm bg-[#073A42] text-white font-extrabold tracking-widest uppercase\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'YouTube'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22w-%5B560px%5D%20max-w-%5B92vw%5D%20text-center%20px-6%20py-3%20rounded-sm%20bg-%5B%23073A42%5D%20text-white%20font-extrabold%20tracking-widest%20uppercase%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22YouTube%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 3735,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/wtD-etc7Os0?si=4mPjszeGsNmLtyDS\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FwtD-etc7Os0%3Fsi%3D4mPjszeGsNmLtyDS%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 15,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 3735,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/wtD-etc7Os0?si=4mPjszeGsNmLtyDS\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FwtD-etc7Os0%3Fsi%3D4mPjszeGsNmLtyDS%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[2]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3735,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/R6l_GcJmeBQ?si=tR7bfohWsOt54t25\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FR6l_GcJmeBQ%3Fsi%3DtR7bfohWsOt54t25%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[2]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 18,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3735,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/R6l_GcJmeBQ?si=tR7bfohWsOt54t25\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FR6l_GcJmeBQ%3Fsi%3DtR7bfohWsOt54t25%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[3]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 4043,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/BaXUUlxQy84?si=8iJHXduDBke47ROE\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FBaXUUlxQy84%3Fsi%3D8iJHXduDBke47ROE%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[3]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 22,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 4043,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/BaXUUlxQy84?si=8iJHXduDBke47ROE\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FBaXUUlxQy84%3Fsi%3D8iJHXduDBke47ROE%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[4]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 4043,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/bLOXMPffGUE?si=Dq6yDSQqlqr0lZrL\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FbLOXMPffGUE%3Fsi%3DDq6yDSQqlqr0lZrL%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/section[3]/div[2]/div[1]/section[1]/div[2]/div[2]/div[1]/div[1]/div[4]/iframe[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 22,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 4043,
+        "height": 280,
+        "width": 500
+      },
+      "snippet": "<iframe data-gtm-yt-inspected-10=\"true\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" frameborder=\"0\" class=\"w-full border border-gray-300 md:w-[500px] md:h-[280px] rounded-[25px]\" title=\"YouTube video player\" src=\"https://www.youtube.com/embed/bLOXMPffGUE?si=Dq6yDSQqlqr0lZrL\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20data-gtm-yt-inspected-10%3D%5C%22true%5C%22%20allowfullscreen%3D%5C%22%5C%22%20allow%3D%5C%22accelerometer%3B%20autoplay%3B%20clipboard-write%3B%20encrypted-media%3B%20gyroscope%3B%20picture-in-picture%3B%20web-share%5C%22%20frameborder%3D%5C%220%5C%22%20class%3D%5C%22w-full%20border%20border-gray-300%20md%3Aw-%5B500px%5D%20md%3Ah-%5B280px%5D%20rounded-%5B25px%5D%5C%22%20title%3D%5C%22YouTube%20video%20player%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FbLOXMPffGUE%3Fsi%3DDq6yDSQqlqr0lZrL%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[27]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 690,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<a class=\"block h-full\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/transparencia-y-acceso-la-informacion-publica/1-informacion-de-la-entidad/1-5-directorio-de-servidores-publicos-empleados-o-contratistas/entidades-asociadas/mindefensa\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22block%20h-full%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ftransparencia-y-acceso-la-informacion-publica%2F1-informacion-de-la-entidad%2F1-5-directorio-de-servidores-publicos-empleados-o-contratistas%2Fentidades-asociadas%2Fmindefensa%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]/figure[1]",
+        "aria": "/document[1]/main[1]/link[27]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 690,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<figure class=\"flex items-center justify-center h-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22flex%20items-center%20justify-center%20h-full%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]/figure[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[27]/figure[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 690,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<img class=\"object-contain w-full h-auto\" title=\"Mindefensa.png\" alt=\"Mindefensa.png\" src=\"https://www.hospitalmilitar.gov.co/files/a057ccb5-af7b-4e3b-9ee5-fb33f2865ea9/a057d151-23e1-4bc3-8601-f9f662dd15d3/Mindefensa.png?size=original\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22object-contain%20w-full%20h-auto%5C%22%20title%3D%5C%22Mindefensa.png%5C%22%20alt%3D%5C%22Mindefensa.png%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa057ccb5-af7b-4e3b-9ee5-fb33f2865ea9%2Fa057d151-23e1-4bc3-8601-f9f662dd15d3%2FMindefensa.png%3Fsize%3Doriginal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[28]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 892,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<a class=\"block h-full\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/transparencia-y-acceso-la-informacion-publica/1-informacion-de-la-entidad/1-5-directorio-de-servidores-publicos-empleados-o-contratistas/entidades-asociadas/comando-general-de-las-fuerzas-militares\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22block%20h-full%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ftransparencia-y-acceso-la-informacion-publica%2F1-informacion-de-la-entidad%2F1-5-directorio-de-servidores-publicos-empleados-o-contratistas%2Fentidades-asociadas%2Fcomando-general-de-las-fuerzas-militares%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[2]/a[1]/figure[1]",
+        "aria": "/document[1]/main[1]/link[28]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 892,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<figure class=\"flex items-center justify-center h-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22flex%20items-center%20justify-center%20h-full%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[2]/a[1]/figure[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[28]/figure[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 892,
+        "top": 4514,
+        "height": 42,
+        "width": 137
+      },
+      "snippet": "<img class=\"object-contain w-full h-auto\" title=\"Comando General de las Fuerzas Militares\" alt=\"logo-comando.png\" src=\"https://www.hospitalmilitar.gov.co/files/a0756fe6-5a2c-442d-b401-e287aa767a9d/a0757041-1de4-46a2-9550-0f0167220479/logo-comando.png?size=original\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22object-contain%20w-full%20h-auto%5C%22%20title%3D%5C%22Comando%20General%20de%20las%20Fuerzas%20Militares%5C%22%20alt%3D%5C%22logo-comando.png%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa0756fe6-5a2c-442d-b401-e287aa767a9d%2Fa0757041-1de4-46a2-9550-0f0167220479%2Flogo-comando.png%3Fsize%3Doriginal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[29]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<a class=\"block h-full\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.hospitalmilitar.gov.co/transparencia-y-acceso-la-informacion-publica/1-informacion-de-la-entidad/1-5-directorio-de-servidores-publicos-empleados-o-contratistas/entidades-asociadas/direccion-general-de-sanidad-militar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22block%20h-full%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ftransparencia-y-acceso-la-informacion-publica%2F1-informacion-de-la-entidad%2F1-5-directorio-de-servidores-publicos-empleados-o-contratistas%2Fentidades-asociadas%2Fdireccion-general-de-sanidad-militar%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[3]/a[1]/figure[1]",
+        "aria": "/document[1]/main[1]/link[29]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 4480,
+        "height": 108,
+        "width": 137
+      },
+      "snippet": "<figure class=\"flex items-center justify-center h-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22flex%20items-center%20justify-center%20h-full%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[4]/div[1]/div[3]/a[1]/figure[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[29]/figure[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the file name serves as a good inline replacement for the image",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 4512,
+        "height": 45,
+        "width": 137
+      },
+      "snippet": "<img class=\"object-contain w-full h-auto\" title=\"digsaLogoHeader-img.png\" alt=\"digsaLogoHeader-img.png\" src=\"https://www.hospitalmilitar.gov.co/files/a057cc91-2661-4e41-b914-aa2440902fb6/a057d094-2fcc-4df7-b416-8f6a7c2de077/digsaLogoHeader-img.png?size=original\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20name%20serves%20as%20a%20good%20inline%20replacement%20for%20the%20image%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22object-contain%20w-full%20h-auto%5C%22%20title%3D%5C%22digsaLogoHeader-img.png%5C%22%20alt%3D%5C%22digsaLogoHeader-img.png%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.hospitalmilitar.gov.co%2Ffiles%2Fa057cc91-2661-4e41-b914-aa2440902fb6%2Fa057d094-2fcc-4df7-b416-8f6a7c2de077%2FdigsaLogoHeader-img.png%3Fsize%3Doriginal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22img_alt_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Hospital Militar Central' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Hospital Militar Central"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 393,
+        "top": 4750,
+        "height": 32,
+        "width": 831
+      },
+      "snippet": "<div class=\"text-2xl font-semibold text-govco-dark-blue dark:text-slate-900\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Hospital%20Militar%20Central'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22text-2xl%20font-semibold%20text-govco-dark-blue%20dark%3Atext-slate-900%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Hospital%20Militar%20Central%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[30]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 393,
+        "top": 4816,
+        "height": 16,
+        "width": 138
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.google.com/maps?q=Tv.+3C+No.+49+-+02\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3DTv.%2B3C%2BNo.%2B49%2B-%2B02%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/link[31]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 488,
+        "top": 4976,
+        "height": 16,
+        "width": 145
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"tel:(+57) 601 3486868\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22tel%3A(%2B57)%20601%203486868%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[4]/a[2]",
+        "aria": "/document[1]/main[1]/link[32]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 477,
+        "top": 4996,
+        "height": 16,
+        "width": 145
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"tel:(+57) 601 3598888\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22tel%3A(%2B57)%20601%203598888%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[4]/a[3]",
+        "aria": "/document[1]/main[1]/link[33]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 543,
+        "top": 5016,
+        "height": 16,
+        "width": 549
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"tel:(+57) 6013486868 ext.: 3012  NOTA: Solo en caso de denuncias anticorrupción\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22tel%3A(%2B57)%206013486868%20ext.%3A%203012%20%20NOTA%3A%20Solo%20en%20caso%20de%20denuncias%20anticorrupci%C3%B3n%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/main[1]/link[34]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 538,
+        "top": 5052,
+        "height": 16,
+        "width": 238
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"mailto:atencionalusuario@homil.gov.co\" class=\"underline break-words text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Aatencionalusuario%40homil.gov.co%5C%22%20class%3D%5C%22underline%20break-words%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[5]/a[2]",
+        "aria": "/document[1]/main[1]/link[35]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 617,
+        "top": 5072,
+        "height": 16,
+        "width": 211
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"mailto:judicialeshmc@homil.gov.co\" class=\"underline break-words text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Ajudicialeshmc%40homil.gov.co%5C%22%20class%3D%5C%22underline%20break-words%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[36]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 5148,
+        "height": 43,
+        "width": 84
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.facebook.com/HOMILCOL\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FHOMILCOL%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[37]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 526,
+        "top": 5148,
+        "height": 43,
+        "width": 84
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.instagram.com/HOMILCOL\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2FHOMILCOL%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[38]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 648,
+        "top": 5148,
+        "height": 43,
+        "width": 100
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.youtube.com/@HOMILCOL\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2F%40HOMILCOL%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/link[39]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 786,
+        "top": 5148,
+        "height": 43,
+        "width": 84
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://x.com/HOMILCOL\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fx.com%2FHOMILCOL%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[5]/a[1]",
+        "aria": "/document[1]/main[1]/link[40]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 907,
+        "top": 5148,
+        "height": 43,
+        "width": 83
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.tiktok.com/@homilcol\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40homilcol%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[6]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[6]/a[1]",
+        "aria": "/document[1]/main[1]/link[41]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1026,
+        "top": 5148,
+        "height": 43,
+        "width": 84
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.linkedin.com/company/hospital-militar-central\" class=\"underline text-govco-dark-blue\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fhospital-militar-central%5C%22%20class%3D%5C%22underline%20text-govco-dark-blue%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[7]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[47]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1401,
+        "top": 5299,
+        "height": 40,
+        "width": 184
+      },
+      "snippet": "<a class=\"flex items-center text-white text-[10px] sm:text-xs\" target=\"_blank\" href=\"https://www.micrositios.net\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flex%20items-center%20text-white%20text-%5B10px%5D%20sm%3Atext-xs%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.micrositios.net%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -968,
+        "top": -968,
+        "height": 42,
+        "width": 42
+      },
+      "snippet": "<div class=\"VIpgJd-ZVi9od-aZ2wEe-OiiCO\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22VIpgJd-ZVi9od-aZ2wEe-OiiCO%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/svg[1]",
+        "aria": "/document[1]/graphics-document[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -974,
+        "top": -974,
+        "height": 53,
+        "width": 53
+      },
+      "snippet": "<svg viewBox=\"0 0 66 66\" height=\"96px\" width=\"96px\" class=\"VIpgJd-ZVi9od-aZ2wEe\" xmlns=\"http://www.w3.org/2000/svg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20viewBox%3D%5C%220%200%2066%2066%5C%22%20height%3D%5C%2296px%5C%22%20width%3D%5C%2296px%5C%22%20class%3D%5C%22VIpgJd-ZVi9od-aZ2wEe%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

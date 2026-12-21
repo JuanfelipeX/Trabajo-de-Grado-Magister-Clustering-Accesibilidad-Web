@@ -1,0 +1,68 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "FITEC | Institución Tecnológica de Educación Superior",
+  "url_final": "https://portal2026.fitec.edu.co/",
+  "fecha": "2026-12-14T17:30:00.731Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_1.3_1_1.H57.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "The html element should have a lang or xml:lang attribute which describes the language of the document.",
+      "context": "<html style=\"font-size: 100%;\"><head>\n\t\t<title>FITEC | Institu...</html>",
+      "selector": "html",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img class=\"img-responsive\" src=\"https://portal2026.fitec.edu.co/images/logo.png\">",
+      "selector": "#topbar > div > a > img",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.27:1. Recommendation:  change text colour to #687888.",
+      "context": "<span>\n                    <i class=\"...</span>",
+      "selector": "#fitecAnuncioDialogo > div:nth-child(3) > div:nth-child(4) > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Button.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This button element does not have a name available to an accessibility API. Valid names are: title , element content, aria-label , aria-labelledby .",
+      "context": "<button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"offcanvas\"></button>",
+      "selector": "#sidedrawer-page-modal > div:nth-child(1) > button",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img style=\"width:auto; max-width:100%; max-height:90vh;\" class=\"mx-auto img\">",
+      "selector": "#preview-img-modal > div > div > div > img",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Button.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This button element does not have a name available to an accessibility API. Valid names are: title , element content, aria-label , aria-labelledby .",
+      "context": "<button style=\"top: 10px; right:10px; z-index: 999;\" type=\"button\" class=\"btn-close btn-close-white m-2 position-absolute\" data-bs-dismiss=\"modal\"></button>",
+      "selector": "#preview-img-modal > div > div > div > button",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

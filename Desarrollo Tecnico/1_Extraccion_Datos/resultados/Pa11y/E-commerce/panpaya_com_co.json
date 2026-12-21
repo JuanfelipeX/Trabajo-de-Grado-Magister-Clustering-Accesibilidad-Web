@@ -1,0 +1,768 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Panpaya",
+  "url_final": "https://panpaya.com.co/",
+  "fecha": "2026-12-16T03:18:16.781Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputCheckbox.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This checkboxinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"checkbox\" id=\"buscador_navbar\" class=\"d-none\">",
+      "selector": "#buscador_navbar",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input type=\"checkbox\" id=\"buscador_navbar\" class=\"d-none\">",
+      "selector": "#buscador_navbar",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a data-toggle=\"collapse\" data-colapse=\"d-none\" data-target=\"#collapse_buscador\" id=\"imagen_buscador_navbar\" onclick=\"buscadorCambioEstado(1)\">\n                    <img src=\"...</a>",
+      "selector": "#imagen_buscador_navbar",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"text\" class=\"form-control text-left border-left-0 border-right-0\" id=\"query_buscar_navbar\" placeholder=\"Buscar\" onkeypress=\"envioDeBuscador(event)\">",
+      "selector": "#query_buscar_navbar",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input type=\"text\" class=\"form-control text-left border-left-0 border-right-0\" id=\"query_buscar_navbar\" placeholder=\"Buscar\" onkeypress=\"envioDeBuscador(event)\">",
+      "selector": "#query_buscar_navbar",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://panpaya.com.co\">\n            <img src=\"https://...</a>",
+      "selector": "html > body > nav > div:nth-child(3) > div:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h1 class=\"text-dark mb-0 pb-0\"><i class=\"fas fa-comments\"></i></h1>",
+      "selector": "#form_contact > div > ul > a > li > div > div:nth-child(1) > h1",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"swiper-button-left cursor_pointer\"><i class=\"fas fa-chevron-left t...</h3>",
+      "selector": "#app > div:nth-child(5) > div > div:nth-child(1) > h3",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"swiper-button-right cursor_pointer\"><i class=\"fas fa-chevron-right ...</h3>",
+      "selector": "#app > div:nth-child(5) > div > div:nth-child(4) > h3",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>¿Quiénes somos?</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Sucursales</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(3) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Exportaciones</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Política\n                      ...</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(5) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Términos y\n                    ...</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(6) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>CLL 144 N° 49 - 30</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Bogotá - Colombia</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(3) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Línea Domicilios: <i class=\"fas...</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(4) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>(60) 1 487 7777</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(4) > a > b > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Línea Oficinas: <i class=\"fas f...</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(5) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>(60) 1 485 7770</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(3) > div:nth-child(5) > a > b > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Trabaja con Nosotros</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(4) > div:nth-child(2) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Escribe aqui tu queja o\n       ...</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(4) > div:nth-child(3) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<b>Protocolos COVID-19</b>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(4) > div:nth-child(4) > a > b",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a class=\"h1 m-2 m-sm-2\" href=\"https://www.facebook.com/Panpaya\" target=\"_blank\"><i class=\"fab fa-facebook\" styl...</a>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(5) > div > div > a:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a class=\"h1 m-2 m-sm-2\" href=\"https://www.instagram.com/panpayacol/\" target=\"_blank\"><i class=\"fab fa-instagram\" sty...</a>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(5) > div > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 4.04:1. Recommendation:  change background to #fbfbfb.",
+      "context": "<span><i class=\"fas fa-copyright\"></i...</span>",
+      "selector": "#footer > div:nth-child(2) > div > div:nth-child(3) > div:nth-child(2) > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://panpaya.com.co/LoginAdmin\" class=\"position-absolute d-md-none mr-2 mb-8\" style=\"right: 0; bottom: 0; z-index: 99999;\"> <img src=\"https://panpaya.com....</a>",
+      "selector": "#informacion_direccion_basica_modal_guest > div:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://panpaya.com.co/LoginAdmin\" class=\"position-absolute d-none d-md-block\" id=\"icono_ingresa_admin_modal_guest\" style=\"right: 0; top: 0\"> <img src=\"https://panpaya.com....</a>",
+      "selector": "#icono_ingresa_admin_modal_guest",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_1.F77",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Duplicate id attribute value \"type_serv_recoger\" found on the web page.",
+      "context": "<button type=\"button\" class=\"btn btn-secondary w-100 btn_shadow py-0\" id=\"type_serv_recoger\" onclick=\"changeCheckTypeServ(0); setOfficesDirections(this)\" style=\"white-space: normal;\">\n                              ...</button>",
+      "selector": "#type_serv_recoger",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.76:1. Recommendation:  change text colour to #5f6870.",
+      "context": "<label for=\"\" class=\"titleHeaders text-secondary h6\">Recuerda ingresar tu dirección*</label>",
+      "selector": "#informacion_direccion_basica_modal_guest > div:nth-child(4) > div:nth-child(1) > label",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form-control inputStructured form_control_ch select2 rounded-0 border-0 font-weight-bold text-black\" id=\"cityId\" onclick=\"saveImage()\"><option value=\"153\" selected=\"s...</select>",
+      "selector": "#cityId",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form-control inputStructured form_control_ch select2 rounded-0 border-0 font-weight-bold text-black\" id=\"cityId\" onclick=\"saveImage()\"><option value=\"153\" selected=\"s...</select>",
+      "selector": "#cityId",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form-control form_control_ch border-danger rounded-0 text-black font-weight-bold select2\" id=\"localityCity\" onclick=\"saveImage()\"></select>",
+      "selector": "#localityCity",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form-control form_control_ch border-danger rounded-0 text-black font-weight-bold select2\" id=\"localityCity\" onclick=\"saveImage()\"></select>",
+      "selector": "#localityCity",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form-control form_control_ch border-danger rounded-50\" id=\"addressNotStructuredTxt\" onclick=\"saveImage()\" placeholder=\"Digita tu dirección de entrega\" type=\"text\">",
+      "selector": "#addressNotStructuredTxt",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form-control form_control_ch border-danger rounded-50\" id=\"addressNotStructuredTxt\" onclick=\"saveImage()\" placeholder=\"Digita tu dirección de entrega\" type=\"text\">",
+      "selector": "#addressNotStructuredTxt",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form_control_ch border-0 rounded bg-white col form-control input-group-text inputStructured inputStyle bg-select mr-1 rounded-0\" id=\"typeVia\" onclick=\"saveImage()\"><option value=\"161\">Cl.</option...</select>",
+      "selector": "#typeVia",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form_control_ch border-0 rounded bg-white col form-control input-group-text inputStructured inputStyle bg-select mr-1 rounded-0\" id=\"typeVia\" onclick=\"saveImage()\"><option value=\"161\">Cl.</option...</select>",
+      "selector": "#typeVia",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control input-group-text inputStructured inputStyle input-2\" id=\"startAddress\" placeholder=\"#\" onclick=\"saveImage()\" type=\"text\">",
+      "selector": "#startAddress",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control input-group-text inputStructured inputStyle input-2\" id=\"startAddress\" placeholder=\"#\" onclick=\"saveImage()\" type=\"text\">",
+      "selector": "#startAddress",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control  input-group-text inputStructured inputStyle input-4\" id=\"numberOneWay\" placeholder=\"#\" onclick=\"saveImage()\" onkeyup=\"quitSpaceWhite(this)\" type=\"text\">",
+      "selector": "#numberOneWay",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control  input-group-text inputStructured inputStyle input-4\" id=\"numberOneWay\" placeholder=\"#\" onclick=\"saveImage()\" onkeyup=\"quitSpaceWhite(this)\" type=\"text\">",
+      "selector": "#numberOneWay",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control  input-group-text inputStructured inputStyle input-6\" id=\"numberTwoWay\" placeholder=\"#\" onclick=\"saveImage()\" onkeyup=\"quitSpaceWhite(this)\" type=\"text\">",
+      "selector": "#numberTwoWay",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form_control_ch border-0 rounded-0 bg-white col form-control  input-group-text inputStructured inputStyle input-6\" id=\"numberTwoWay\" placeholder=\"#\" onclick=\"saveImage()\" onkeyup=\"quitSpaceWhite(this)\" type=\"text\">",
+      "selector": "#numberTwoWay",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form_control_ch border-0 rounded-0 col form-control  input-group-text inputStructured inputStyle bg-select d-none\" id=\"typeCardinality\" onclick=\"saveImage()\"><option value=\"165\" selected=\"s...</select>",
+      "selector": "#typeCardinality",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form_control_ch border-0 rounded-0 col form-control  input-group-text inputStructured inputStyle bg-select d-none\" id=\"typeCardinality\" onclick=\"saveImage()\"><option value=\"165\" selected=\"s...</select>",
+      "selector": "#typeCardinality",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputNumber.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This numberinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input id=\"cellPhone\" class=\"form-control rounded-50-input border-danger form_control_ch\" onclick=\"saveImage()\" type=\"number\">",
+      "selector": "#cellPhone",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form-control rounded-0 border-0 form_control_ch\" id=\"aditionalInfo\" placeholder=\"Apartamento / Torre / Casa / Bloque / Edificio / Barrio\" type=\"text\">",
+      "selector": "#aditionalInfo",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form-control rounded-0 border-0 form_control_ch\" id=\"aditionalInfo\" placeholder=\"Apartamento / Torre / Casa / Bloque / Edificio / Barrio\" type=\"text\">",
+      "selector": "#aditionalInfo",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H53,ARIA6",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Object elements must contain a text alternative after all other alternatives are exhausted.",
+      "context": "<object data=\"https://panpaya.com.co/images/login/searchAddress.svg\" type=\"image/svg+xml\" class=\"img-fluid\" style=\"max-height:200px;\">\n                        </object>",
+      "selector": "#imgSearch > object",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H53,ARIA6",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Object elements must contain a text alternative after all other alternatives are exhausted.",
+      "context": "<object data=\"https://panpaya.com.co/images/login/error_1.svg\" type=\"image/svg+xml\" class=\"img-fluid\" style=\"max-height:200px;\">\n                        </object>",
+      "selector": "#msjExistsAddress > object",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H53,ARIA6",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Object elements must contain a text alternative after all other alternatives are exhausted.",
+      "context": "<object data=\"https://panpaya.com.co/images/login/error_1.svg\" type=\"image/svg+xml\" class=\"img-fluid\" style=\"max-height:200px;\">\n                        </object>",
+      "selector": "#msjExistsAddressExact > object",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H53,ARIA6",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Object elements must contain a text alternative after all other alternatives are exhausted.",
+      "context": "<object data=\"https://panpaya.com.co/images/login/error_2.svg\" type=\"image/svg+xml\" class=\"img-fluid\" style=\"max-height:200px;\">\n                        </object>",
+      "selector": "#msjExistsOffice > object",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"https://panpaya.com.co/images/login/error_3.png\" class=\"img-fluid w-75\">",
+      "selector": "#msjExistsOfficeAtention > img",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"fas fa-star ftw2 colorx\"></h3>",
+      "selector": "#contentModalOffice > div:nth-child(1) > div > div > h3:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"fas fa-star ftw2 colorx\"></h3>",
+      "selector": "#contentModalOffice > div:nth-child(1) > div > div > h3:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"fas fa-star ftw2 colorx\"></h3>",
+      "selector": "#contentModalOffice > div:nth-child(1) > div > div > h3:nth-child(3)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"fas fa-star ftw2 colorx\"></h3>",
+      "selector": "#contentModalOffice > div:nth-child(1) > div > div > h3:nth-child(4)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"fas fa-star-half-o ftw2 colorx\"></h3>",
+      "selector": "#contentModalOffice > div:nth-child(1) > div > div > h3:nth-child(5)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select id=\"ciudad_maps\" class=\"form-control border-danger rounded-0\" disabled=\"\" onchange=\"changeCity(this.value)\">\n                              ...</select>",
+      "selector": "#ciudad_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select id=\"ciudad_maps\" class=\"form-control border-danger rounded-0\" disabled=\"\" onchange=\"changeCity(this.value)\">\n                              ...</select>",
+      "selector": "#ciudad_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form-control border-danger rounded-0\" id=\"localityCity_maps\" onchange=\"changeLocalization(this.value)\"><option selected=\"selected\" val...</select>",
+      "selector": "#localityCity_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form-control border-danger rounded-0\" id=\"localityCity_maps\" onchange=\"changeLocalization(this.value)\"><option selected=\"selected\" val...</select>",
+      "selector": "#localityCity_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"border-danger bg-white form-control  input-group-text inputStructured inputStyle input_direction_find rounded-0\" id=\"address_complete_maps\" placeholder=\"Dirección\" readonly=\"\" disabled=\"\" type=\"text\">",
+      "selector": "#address_complete_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"border-danger bg-white form-control  input-group-text inputStructured inputStyle input_direction_find rounded-0\" id=\"address_complete_maps\" placeholder=\"Dirección\" readonly=\"\" disabled=\"\" type=\"text\">",
+      "selector": "#address_complete_maps",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h6 class=\"text-danger\" id=\"text-of-more\"></h6>",
+      "selector": "#text-of-more",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h3 class=\"text-white cursor_pointer\" onclick=\"volverModalPickKup()\"><i class=\"fa fa-arrow-circle-le...</h3>",
+      "selector": "#modalLoginRecogerTienda > div > div > div:nth-child(1) > h3:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"text\" class=\"form-control form_control_ch text-left rounded-50\" id=\"names_login\" placeholder=\"Nombres*\">",
+      "selector": "#names_login",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input type=\"text\" class=\"form-control form_control_ch text-left rounded-50\" id=\"names_login\" placeholder=\"Nombres*\">",
+      "selector": "#names_login",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputNumber.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This numberinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input type=\"number\" class=\"form-control form_control_ch text-left rounded-50\" id=\"phone_login\" placeholder=\"###*\">",
+      "selector": "#phone_login",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputCheckbox.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This checkboxinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input class=\"form-check-input ml-1 mt-0 border-danger\" type=\"checkbox\" value=\"\" id=\"tratamientoDatos\">",
+      "selector": "#tratamientoDatos",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input class=\"form-check-input ml-1 mt-0 border-danger\" type=\"checkbox\" value=\"\" id=\"tratamientoDatos\">",
+      "selector": "#tratamientoDatos",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h1 class=\"icon_return mt-2 text-danger\" onclick=\"returned()\"><i class=\"fa fa-arrow-circle-le...</h1>",
+      "selector": "#modalrSelectOffice > div > div > div:nth-child(2) > h1",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select class=\"form-select form-control rounded-0 select_fecha\" id=\"select_city\" onchange=\"change_city(this.value)\">\n                              ...</select>",
+      "selector": "#select_city",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select class=\"form-select form-control rounded-0 select_fecha\" id=\"select_city\" onchange=\"change_city(this.value)\">\n                              ...</select>",
+      "selector": "#select_city",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form action=\"/asign_city\" method=\"POST\" id=\"submit_city\">\n    <input type=\"hidden\" name=...</form>",
+      "selector": "#submit_city",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

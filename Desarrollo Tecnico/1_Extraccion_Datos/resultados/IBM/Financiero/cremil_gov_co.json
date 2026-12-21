@@ -1,0 +1,1756 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.cremil.gov.co/",
+  "titulo": "Caja de Retiro de las Fuerzas Militares",
+  "elementos_dom": 619,
+  "fecha": "2026-12-14T21:02:39.162Z",
+  "conteos": {
+    "potentialrecommendation": 18,
+    "potentialviolation": 22,
+    "manual": 3,
+    "recommendation": 6,
+    "violation": 12
+  },
+  "resultados": [
+    {
+      "ruleId": "meta_viewport_zoomable",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/meta[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_zoomable",
+      "message": "Confirm the 'meta[name=viewport]' with \" user-scalable=no\" can be zoomed by user",
+      "messageArgs": [
+        " user-scalable=no"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<meta content=\"width=device-width, user-scalable=no\" name=\"viewport\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/meta_viewport_zoomable.html#%7B%22message%22%3A%22Confirm%20the%20'meta%5Bname%3Dviewport%5D'%20with%20%5C%22%20user-scalable%3Dno%5C%22%20can%20be%20zoomed%20by%20user%22%2C%22snippet%22%3A%22%3Cmeta%20content%3D%5C%22width%3Ddevice-width%2C%20user-scalable%3Dno%5C%22%20name%3D%5C%22viewport%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_zoomable%22%2C%22ruleId%22%3A%22meta_viewport_zoomable%22%2C%22msgArgs%22%3A%5B%22%20user-scalable%3Dno%22%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/h1[1]",
+        "aria": "/document[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<h1 class=\"hide-accessible\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch1%20class%3D%5C%22hide-accessible%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -10000,
+        "top": 0,
+        "height": 4,
+        "width": 1
+      },
+      "snippet": "<a class=\"rn_SkipNav rn_ScreenReaderOnly\" href=\"/#rn_MainContent\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22rn_SkipNav%20rn_ScreenReaderOnly%5C%22%20href%3D%5C%22%2F%23rn_MainContent%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 0,
+        "height": 41,
+        "width": 140
+      },
+      "snippet": "<a aria-label=\"Ir a página Gobierno de Colombia\" href=\"https://www.gov.co/\" target=\"_blank\" class=\"navbar-brand js-scroll-trigger\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20p%C3%A1gina%20Gobierno%20de%20Colombia%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22navbar-brand%20js-scroll-trigger%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 0,
+        "height": 41,
+        "width": 140
+      },
+      "snippet": "<a aria-label=\"Ir a página Gobierno de Colombia\" href=\"https://www.gov.co/\" target=\"_blank\" class=\"navbar-brand js-scroll-trigger\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20p%C3%A1gina%20Gobierno%20de%20Colombia%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22navbar-brand%20js-scroll-trigger%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 541,
+        "top": 41,
+        "height": 80,
+        "width": 90
+      },
+      "snippet": "<a aria-label=\"Ir a página del ministerio de Defensa \" href=\"https://www.mindefensa.gov.co/irj/portal/Mindefensa\" class=\"navbar-brand js-scroll-trigger\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20p%C3%A1gina%20del%20ministerio%20de%20Defensa%20%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mindefensa.gov.co%2Firj%2Fportal%2FMindefensa%5C%22%20class%3D%5C%22navbar-brand%20js-scroll-trigger%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 862,
+        "top": 41,
+        "height": 80,
+        "width": 187
+      },
+      "snippet": "<a aria-label=\"Logo de la Caja de Retiro de las Fuerzas Militares\" href=\"/\" target=\"_blank\" class=\"navbar-brand js-scroll-trigger gov-logo\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Logo%20de%20la%20Caja%20de%20Retiro%20de%20las%20Fuerzas%20Militares%5C%22%20href%3D%5C%22%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22navbar-brand%20js-scroll-trigger%20gov-logo%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 862,
+        "top": 41,
+        "height": 80,
+        "width": 187
+      },
+      "snippet": "<a aria-label=\"Logo de la Caja de Retiro de las Fuerzas Militares\" href=\"/\" target=\"_blank\" class=\"navbar-brand js-scroll-trigger gov-logo\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Logo%20de%20la%20Caja%20de%20Retiro%20de%20las%20Fuerzas%20Militares%5C%22%20href%3D%5C%22%2F%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22navbar-brand%20js-scroll-trigger%20gov-logo%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1363,
+        "top": 47,
+        "height": 24,
+        "width": 150
+      },
+      "snippet": "<a aria-label=\"Ir a página de inicio de sesión\" href=\"/app/utils/login_form\" class=\"btn-inicio botones-primera\" id=\"btn-inicio-sesion-texto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20p%C3%A1gina%20de%20inicio%20de%20sesi%C3%B3n%5C%22%20href%3D%5C%22%2Fapp%2Futils%2Flogin_form%5C%22%20class%3D%5C%22btn-inicio%20botones-primera%5C%22%20id%3D%5C%22btn-inicio-sesion-texto%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[8]"
+      },
+      "ruleTime": 2,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1363,
+        "top": 47,
+        "height": 24,
+        "width": 150
+      },
+      "snippet": "<a aria-label=\"Ir a página de inicio de sesión\" href=\"/app/utils/login_form\" class=\"btn-inicio botones-primera\" id=\"btn-inicio-sesion-texto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20p%C3%A1gina%20de%20inicio%20de%20sesi%C3%B3n%5C%22%20href%3D%5C%22%2Fapp%2Futils%2Flogin_form%5C%22%20class%3D%5C%22btn-inicio%20botones-primera%5C%22%20id%3D%5C%22btn-inicio-sesion-texto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[3]/div[2]/div[1]/form[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/form[1]/searchbox[1]"
+      },
+      "ruleTime": 11,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1210,
+        "top": 72,
+        "height": 29,
+        "width": 320
+      },
+      "snippet": "<input maxlength=\"255\" value=\"\" placeholder=\"Buscar...\" name=\"kw\" id=\"rn_SourceSearchField_4_SearchInput\" type=\"search\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cinput%20maxlength%3D%5C%22255%5C%22%20value%3D%5C%22%5C%22%20placeholder%3D%5C%22Buscar...%5C%22%20name%3D%5C%22kw%5C%22%20id%3D%5C%22rn_SourceSearchField_4_SearchInput%5C%22%20type%3D%5C%22search%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[3]/div[2]/div[1]/form[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/form[1]/button[1]"
+      },
+      "ruleTime": 13,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"button\" meets a minimum target size or has sufficient spacing from the overlapping target \"input\"",
+      "messageArgs": [
+        "button",
+        "input"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1503,
+        "top": 74,
+        "height": 23,
+        "width": 24
+      },
+      "snippet": "<button id=\"rn_SourceSearchButton_5_SubmitButton\" class=\"rn_SubmitButton\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22button%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22input%5C%22%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22rn_SourceSearchButton_5_SubmitButton%5C%22%20class%3D%5C%22rn_SubmitButton%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22button%22%2C%22input%22%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[3]/div[2]/div[1]/form[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1503,
+        "top": 74,
+        "height": 23,
+        "width": 24
+      },
+      "snippet": "<button id=\"rn_SourceSearchButton_5_SubmitButton\" class=\"rn_SubmitButton\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22rn_SourceSearchButton_5_SubmitButton%5C%22%20class%3D%5C%22rn_SubmitButton%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[9]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1872,
+        "top": 387,
+        "height": 51,
+        "width": 50
+      },
+      "snippet": "<a aria-label=\"Botón para cambiar el contraste de la página\" onclick=\"contrast()\" href=\"javascript:void(0)\" class=\"enlace-accessibility\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Bot%C3%B3n%20para%20cambiar%20el%20contraste%20de%20la%20p%C3%A1gina%5C%22%20onclick%3D%5C%22contrast()%5C%22%20href%3D%5C%22javascript%3Avoid(0)%5C%22%20class%3D%5C%22enlace-accessibility%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 211,
+        "height": 511,
+        "width": 288
+      },
+      "snippet": "<a title=\" Anterior Imágen\" aria-label=\"Ir a Imágen anterior\" data-slide=\"prev\" href=\"/#carrouselHome\" class=\"carousel-control-prev\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22%20Anterior%20Im%C3%A1gen%5C%22%20aria-label%3D%5C%22Ir%20a%20Im%C3%A1gen%20anterior%5C%22%20data-slide%3D%5C%22prev%5C%22%20href%3D%5C%22%2F%23carrouselHome%5C%22%20class%3D%5C%22carousel-control-prev%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1632,
+        "top": 211,
+        "height": 511,
+        "width": 288
+      },
+      "snippet": "<a title=\" Siguiente Imágen \" aria-label=\"Ir a Siguiente Imágen\" data-slide=\"next\" href=\"/#carrouselHome\" class=\"carousel-control-next\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22%20Siguiente%20Im%C3%A1gen%20%5C%22%20aria-label%3D%5C%22Ir%20a%20Siguiente%20Im%C3%A1gen%5C%22%20data-slide%3D%5C%22next%5C%22%20href%3D%5C%22%2F%23carrouselHome%5C%22%20class%3D%5C%22carousel-control-next%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[2]/a[7]",
+        "aria": "/document[1]/main[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1407,
+        "top": 755,
+        "height": 112,
+        "width": 228
+      },
+      "snippet": "<a aria-label=\"Ir a SYGNUS - PLATAFORMA DESCUENTOS DE LIBRANZA\" title=\"Enlace para ir a plataforma SYGNUS\" id=\"enlace-plataforma\" rel=\"noopener\" class=\"boton-acceso-rapido\" target=\"_blank\" href=\"https://www.sygnus.co/sygnuscremil/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Ir%20a%20SYGNUS%20-%20PLATAFORMA%20DESCUENTOS%20DE%20LIBRANZA%5C%22%20title%3D%5C%22Enlace%20para%20ir%20a%20plataforma%20SYGNUS%5C%22%20id%3D%5C%22enlace-plataforma%5C%22%20rel%3D%5C%22noopener%5C%22%20class%3D%5C%22boton-acceso-rapido%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.sygnus.co%2Fsygnuscremil%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[2]/a[8]",
+        "aria": "/document[1]/main[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1640,
+        "top": 755,
+        "height": 112,
+        "width": 161
+      },
+      "snippet": "<a aria-label=\" Ir a ENCUESTA DE SATISFACCIÓN\" title=\"Enlace para ir a ENCUESTA DE SATISFACCIÓN\" target=\"_blank\" id=\"enlace-encuesta-satisfaccion\" rel=\"noopener\" class=\"boton-acceso-rapido\" href=\"/ci/documents/detail/5/3/12/e0ce0b60e1de523cbae5f109c6e42112f705d6f1\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22%20Ir%20a%20ENCUESTA%20DE%20SATISFACCI%C3%93N%5C%22%20title%3D%5C%22Enlace%20para%20ir%20a%20ENCUESTA%20DE%20SATISFACCI%C3%93N%5C%22%20target%3D%5C%22_blank%5C%22%20id%3D%5C%22enlace-encuesta-satisfaccion%5C%22%20rel%3D%5C%22noopener%5C%22%20class%3D%5C%22boton-acceso-rapido%5C%22%20href%3D%5C%22%2Fci%2Fdocuments%2Fdetail%2F5%2F3%2F12%2Fe0ce0b60e1de523cbae5f109c6e42112f705d6f1%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[2]/a[9]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 755,
+        "height": 112,
+        "width": 95
+      },
+      "snippet": "<a aria-label=\" Ir a ENCUESTA DE SATISFACCIÓN\" title=\"Enlace para ir a Encuesta de usabilidad\" target=\"_blank\" id=\"enlace-encuesta-satisfaccion\" rel=\"noopener\" class=\"boton-acceso-rapido\" href=\"/ci/documents/detail/5/6/12/3d59acc925ccbfd3f780e854ed1be3795a3be5a7\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22%20Ir%20a%20ENCUESTA%20DE%20SATISFACCI%C3%93N%5C%22%20title%3D%5C%22Enlace%20para%20ir%20a%20Encuesta%20de%20usabilidad%5C%22%20target%3D%5C%22_blank%5C%22%20id%3D%5C%22enlace-encuesta-satisfaccion%5C%22%20rel%3D%5C%22noopener%5C%22%20class%3D%5C%22boton-acceso-rapido%5C%22%20href%3D%5C%22%2Fci%2Fdocuments%2Fdetail%2F5%2F6%2F12%2F3d59acc925ccbfd3f780e854ed1be3795a3be5a7%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[2]/a[9]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1806,
+        "top": 755,
+        "height": 112,
+        "width": 95
+      },
+      "snippet": "<a aria-label=\" Ir a ENCUESTA DE SATISFACCIÓN\" title=\"Enlace para ir a Encuesta de usabilidad\" target=\"_blank\" id=\"enlace-encuesta-satisfaccion\" rel=\"noopener\" class=\"boton-acceso-rapido\" href=\"/ci/documents/detail/5/6/12/3d59acc925ccbfd3f780e854ed1be3795a3be5a7\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22%20Ir%20a%20ENCUESTA%20DE%20SATISFACCI%C3%93N%5C%22%20title%3D%5C%22Enlace%20para%20ir%20a%20Encuesta%20de%20usabilidad%5C%22%20target%3D%5C%22_blank%5C%22%20id%3D%5C%22enlace-encuesta-satisfaccion%5C%22%20rel%3D%5C%22noopener%5C%22%20class%3D%5C%22boton-acceso-rapido%5C%22%20href%3D%5C%22%2Fci%2Fdocuments%2Fdetail%2F5%2F6%2F12%2F3d59acc925ccbfd3f780e854ed1be3795a3be5a7%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 1048,
+        "height": 630,
+        "width": 329
+      },
+      "snippet": "<a aria-label=\"noticia sobre Esta Navidad, la solidaridad nos une y nos invita a compartir esperanza, alegría y momentos inolvidables.\" href=\"/app/answers/detail/a_id/3771\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22noticia%20sobre%20Esta%20Navidad%2C%20la%20solidaridad%20nos%20une%20y%20nos%20invita%20a%20compartir%20esperanza%2C%20alegr%C3%ADa%20y%20momentos%20inolvidables.%5C%22%20href%3D%5C%22%2Fapp%2Fanswers%2Fdetail%2Fa_id%2F3771%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '14/12/2026 09:59:02' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "14/12/2026 09:59:02"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 441,
+        "top": 1522,
+        "height": 16,
+        "width": 287
+      },
+      "snippet": "<div class=\"caption\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'14%2F12%2F2026%2009%3A59%3A02'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22caption%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2214%2F12%2F2026%2009%3A59%3A02%22%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[13]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 779,
+        "top": 1048,
+        "height": 630,
+        "width": 329
+      },
+      "snippet": "<a aria-label=\"noticia sobre Boletín CREMIL diciembre 2026 Edición 300\" href=\"/app/answers/detail/a_id/3770\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22noticia%20sobre%20Bolet%C3%ADn%20CREMIL%20diciembre%202026%20Edici%C3%B3n%20300%5C%22%20href%3D%5C%22%2Fapp%2Fanswers%2Fdetail%2Fa_id%2F3770%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[2]/a[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/link[13]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '11/12/2026 12:13:25' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "11/12/2026 12:13:25"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 800,
+        "top": 1461,
+        "height": 16,
+        "width": 287
+      },
+      "snippet": "<div class=\"caption\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'11%2F12%2F2026%2012%3A13%3A25'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22caption%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2211%2F12%2F2026%2012%3A13%3A25%22%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[14]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1138,
+        "top": 1048,
+        "height": 630,
+        "width": 329
+      },
+      "snippet": "<a aria-label=\"noticia sobre ¡CREMIL quiere conocerlos y fortalecer los lazos con las organizaciones de veteranos en todo el país!\" href=\"/app/answers/detail/a_id/3769\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22noticia%20sobre%20%C2%A1CREMIL%20quiere%20conocerlos%20y%20fortalecer%20los%20lazos%20con%20las%20organizaciones%20de%20veteranos%20en%20todo%20el%20pa%C3%ADs!%5C%22%20href%3D%5C%22%2Fapp%2Fanswers%2Fdetail%2Fa_id%2F3769%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[1]/div[3]/a[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/link[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '11/12/2026 10:26:53' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "11/12/2026 10:26:53"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1159,
+        "top": 1522,
+        "height": 16,
+        "width": 287
+      },
+      "snippet": "<div class=\"caption\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'11%2F12%2F2026%2010%3A26%3A53'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22caption%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2211%2F12%2F2026%2010%3A26%3A53%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[3]/section[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 1737,
+        "height": 48,
+        "width": 127
+      },
+      "snippet": "<a href=\"/app/answers/listCustomCategory?cat=252\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fapp%2Fanswers%2FlistCustomCategory%3Fcat%3D252%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/generic[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 2071,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<a title=\"Video sobre \" aria-label=\"Enlace a Video sobre Así Va CREMIL agosto 2026\" class=\"a-multimedia\" href=\"/#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Video%20sobre%20%5C%22%20aria-label%3D%5C%22Enlace%20a%20Video%20sobre%20As%C3%AD%20Va%20CREMIL%20agosto%202026%5C%22%20class%3D%5C%22a-multimedia%5C%22%20href%3D%5C%22%2F%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/generic[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 2111,
+        "height": 366,
+        "width": 350
+      },
+      "snippet": "<a title=\"Video sobre \" aria-label=\"Enlace a Video sobre Conozca los requisitos para sus trámites.\" class=\"a-multimedia\" href=\"/#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Video%20sobre%20%5C%22%20aria-label%3D%5C%22Enlace%20a%20Video%20sobre%20Conozca%20los%20requisitos%20para%20sus%20tr%C3%A1mites.%5C%22%20class%3D%5C%22a-multimedia%5C%22%20href%3D%5C%22%2F%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[1]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 2111,
+        "height": 360,
+        "width": 350
+      },
+      "snippet": "<iframe class=\"resize\" width=\"100%\" height=\"630px\" scrolling=\"no\" allowfullscreen=\"\" frameborder=\"0\" src=\"https://www.youtube.com/embed/lNHn7ww2Tns?si=ZxENtalWG_VedONN\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20width%3D%5C%22100%25%5C%22%20height%3D%5C%22630px%5C%22%20scrolling%3D%5C%22no%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FlNHn7ww2Tns%3Fsi%3DZxENtalWG_VedONN%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[1]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 2111,
+        "height": 360,
+        "width": 350
+      },
+      "snippet": "<iframe class=\"resize\" width=\"100%\" height=\"630px\" scrolling=\"no\" allowfullscreen=\"\" frameborder=\"0\" src=\"https://www.youtube.com/embed/lNHn7ww2Tns?si=ZxENtalWG_VedONN\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20width%3D%5C%22100%25%5C%22%20height%3D%5C%22630px%5C%22%20scrolling%3D%5C%22no%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2FlNHn7ww2Tns%3Fsi%3DZxENtalWG_VedONN%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/generic[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 785,
+        "top": 2111,
+        "height": 366,
+        "width": 350
+      },
+      "snippet": "<a title=\"Video sobre \" aria-label=\"Enlace a Video sobre Invitación Encuentro Departamento de Boyacá\" class=\"a-multimedia\" href=\"/#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Video%20sobre%20%5C%22%20aria-label%3D%5C%22Enlace%20a%20Video%20sobre%20Invitaci%C3%B3n%20Encuentro%20Departamento%20de%20Boyac%C3%A1%5C%22%20class%3D%5C%22a-multimedia%5C%22%20href%3D%5C%22%2F%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[2]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 785,
+        "top": 2111,
+        "height": 360,
+        "width": 640
+      },
+      "snippet": "<iframe class=\"resize\" allowfullscreen=\"\" src=\"https://mega.nz/embed/OAQmxI4D#wOgGRQh0kuZ4rqTohveBDmUPX8DtydgUfawW-3LWmT4\" frameborder=\"0\" height=\"360\" width=\"640\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20allowfullscreen%3D%5C%22%5C%22%20src%3D%5C%22https%3A%2F%2Fmega.nz%2Fembed%2FOAQmxI4D%23wOgGRQh0kuZ4rqTohveBDmUPX8DtydgUfawW-3LWmT4%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22360%5C%22%20width%3D%5C%22640%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[2]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 785,
+        "top": 2111,
+        "height": 360,
+        "width": 640
+      },
+      "snippet": "<iframe class=\"resize\" allowfullscreen=\"\" src=\"https://mega.nz/embed/OAQmxI4D#wOgGRQh0kuZ4rqTohveBDmUPX8DtydgUfawW-3LWmT4\" frameborder=\"0\" height=\"360\" width=\"640\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20allowfullscreen%3D%5C%22%5C%22%20src%3D%5C%22https%3A%2F%2Fmega.nz%2Fembed%2FOAQmxI4D%23wOgGRQh0kuZ4rqTohveBDmUPX8DtydgUfawW-3LWmT4%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22360%5C%22%20width%3D%5C%22640%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/generic[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1165,
+        "top": 2111,
+        "height": 366,
+        "width": 350
+      },
+      "snippet": "<a title=\"Video sobre Recuperación y/o Restablecimiento de contraseña usuario CREMIL\" aria-label=\"Enlace a Video sobre Recuperación y/o Restablecimiento de contraseña usuario CREMIL\" class=\"a-multimedia\" href=\"/#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Video%20sobre%20Recuperaci%C3%B3n%20y%2Fo%20Restablecimiento%20de%20contrase%C3%B1a%20usuario%20CREMIL%5C%22%20aria-label%3D%5C%22Enlace%20a%20Video%20sobre%20Recuperaci%C3%B3n%20y%2Fo%20Restablecimiento%20de%20contrase%C3%B1a%20usuario%20CREMIL%5C%22%20class%3D%5C%22a-multimedia%5C%22%20href%3D%5C%22%2F%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[3]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1165,
+        "top": 2111,
+        "height": 360,
+        "width": 350
+      },
+      "snippet": "<iframe class=\"resize\" width=\"100%\" height=\"630px\" scrolling=\"no\" allowfullscreen=\"\" frameborder=\"0\" src=\"https://www.youtube.com/embed/3S7-nVmDEtI\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20width%3D%5C%22100%25%5C%22%20height%3D%5C%22630px%5C%22%20scrolling%3D%5C%22no%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2F3S7-nVmDEtI%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[2]/div[3]/div[1]/a[1]/div[1]/iframe[1]",
+        "aria": "/document[1]/main[1]/generic[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1165,
+        "top": 2111,
+        "height": 360,
+        "width": 350
+      },
+      "snippet": "<iframe class=\"resize\" width=\"100%\" height=\"630px\" scrolling=\"no\" allowfullscreen=\"\" frameborder=\"0\" src=\"https://www.youtube.com/embed/3S7-nVmDEtI\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20class%3D%5C%22resize%5C%22%20width%3D%5C%22100%25%5C%22%20height%3D%5C%22630px%5C%22%20scrolling%3D%5C%22no%5C%22%20allowfullscreen%3D%5C%22%5C%22%20frameborder%3D%5C%220%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fembed%2F3S7-nVmDEtI%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[4]/section[1]/div[1]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/link[16]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 2617,
+        "height": 48,
+        "width": 127
+      },
+      "snippet": "<a href=\"/app/answers/listCustomCategory?cat=257\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fapp%2Fanswers%2FlistCustomCategory%3Fcat%3D257%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 2975,
+        "height": 38,
+        "width": 119
+      },
+      "snippet": "<button aria-label=\"Ir a mes Anterior\" title=\"Regresar a mes Anterior\" onclick=\"changeDate(-1)\" class=\"buttonChangeDate buttonChangeDateDesktop rounded button-text rounded-pill\" id=\"butPrev\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20a%20mes%20Anterior%5C%22%20title%3D%5C%22Regresar%20a%20mes%20Anterior%5C%22%20onclick%3D%5C%22changeDate(-1)%5C%22%20class%3D%5C%22buttonChangeDate%20buttonChangeDateDesktop%20rounded%20button-text%20rounded-pill%5C%22%20id%3D%5C%22butPrev%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '2026' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "2026"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 616,
+        "top": 2943,
+        "height": 54,
+        "width": 226
+      },
+      "snippet": "<div class=\"col\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'2026'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22col%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%222026%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'DICIEMBRE' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "DICIEMBRE"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 616,
+        "top": 2997,
+        "height": 54,
+        "width": 226
+      },
+      "snippet": "<div class=\"col\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'DICIEMBRE'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22col%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22DICIEMBRE%22%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[1]/div[3]/button[1]",
+        "aria": "/document[1]/main[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 932,
+        "top": 2975,
+        "height": 38,
+        "width": 122
+      },
+      "snippet": "<button aria-label=\"Ir a mes Siguiente\" title=\"Avanzar a mes Siguiente\" onclick=\"changeDate(1)\" class=\"buttonChangeDate buttonChangeDateDesktop rounded button-text rounded-pill\" id=\"butNext\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20a%20mes%20Siguiente%5C%22%20title%3D%5C%22Avanzar%20a%20mes%20Siguiente%5C%22%20onclick%3D%5C%22changeDate(1)%5C%22%20class%3D%5C%22buttonChangeDate%20buttonChangeDateDesktop%20rounded%20button-text%20rounded-pill%5C%22%20id%3D%5C%22butNext%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '14' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "14"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 406,
+        "top": 3298,
+        "height": 100,
+        "width": 93
+      },
+      "snippet": "<div style=\"position: absolute; inset: 0px; border: 2px solid rgb(51, 102, 204); font-weight: bold;\" class=\"month_default_cell_inner\" unselectable=\"on\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'14'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22position%3A%20absolute%3B%20inset%3A%200px%3B%20border%3A%202px%20solid%20rgb(51%2C%20102%2C%20204)%3B%20font-weight%3A%20bold%3B%5C%22%20class%3D%5C%22month_default_cell_inner%5C%22%20unselectable%3D%5C%22on%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2214%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[5]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '14' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "14"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 408,
+        "top": 3300,
+        "height": 24,
+        "width": 89
+      },
+      "snippet": "<div style=\"height: 24px;\" class=\"month_default_cell_header\" unselectable=\"on\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'14'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22height%3A%2024px%3B%5C%22%20class%3D%5C%22month_default_cell_header%5C%22%20unselectable%3D%5C%22on%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2214%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[6]/section[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[25]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 4371,
+        "height": 48,
+        "width": 127
+      },
+      "snippet": "<a href=\"/app/answers/listCustomCategory?cat=310\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fapp%2Fanswers%2FlistCustomCategory%3Fcat%3D310%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[4]/div[2]/div[6]/section[1]/div[1]/div[2]/a[1]/button[1]",
+        "aria": "/document[1]/main[1]/link[25]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1404,
+        "top": 4381,
+        "height": 36,
+        "width": 127
+      },
+      "snippet": "<button aria-label=\"Ir a pagina de Galería\" title=\"Ir a página donde se muestran mas elementos de galería\" class=\"btn btn-primary btn-primary-custom button-text rounded-pill\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20a%20pagina%20de%20Galer%C3%ADa%5C%22%20title%3D%5C%22Ir%20a%20p%C3%A1gina%20donde%20se%20muestran%20mas%20elementos%20de%20galer%C3%ADa%5C%22%20class%3D%5C%22btn%20btn-primary%20btn-primary-custom%20button-text%20rounded-pill%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 4439,
+        "height": 702,
+        "width": 1920
+      },
+      "snippet": "<div class=\"footer-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22footer-content%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 334,
+        "top": 4946,
+        "height": 21,
+        "width": 98
+      },
+      "snippet": "<a alt=\"Facebook de Cremil\" title=\"Facebook de Cremil\" target=\"_blank\" href=\"https://es-la.facebook.com/CremilCo/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Facebook%20de%20Cremil%5C%22%20title%3D%5C%22Facebook%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fes-la.facebook.com%2FCremilCo%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 4946,
+        "height": 21,
+        "width": 83
+      },
+      "snippet": "<a alt=\"Twitter de Cremil\" title=\"Twitter de Cremil\" target=\"_blank\" href=\"https://twitter.com/Cremil_Co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Twitter%20de%20Cremil%5C%22%20title%3D%5C%22Twitter%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2FCremil_Co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 797,
+        "top": 4946,
+        "height": 21,
+        "width": 96
+      },
+      "snippet": "<a alt=\"Youtube de Cremil\" title=\"Youtube de Cremil\" target=\"_blank\" href=\"https://youtube.com/@cremil_co?si=kRn8kB28qf-ogHyh\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Youtube%20de%20Cremil%5C%22%20title%3D%5C%22Youtube%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fyoutube.com%2F%40cremil_co%3Fsi%3DkRn8kB28qf-ogHyh%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1029,
+        "top": 4946,
+        "height": 21,
+        "width": 94
+      },
+      "snippet": "<a alt=\"Linkedin de Cremil\" title=\"Linkedin de Cremil\" target=\"_blank\" href=\"https://co.linkedin.com/in/caja-de-retiro-ffmm-754177107\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Linkedin%20de%20Cremil%5C%22%20title%3D%5C%22Linkedin%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fco.linkedin.com%2Fin%2Fcaja-de-retiro-ffmm-754177107%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1270,
+        "top": 4946,
+        "height": 21,
+        "width": 75
+      },
+      "snippet": "<a alt=\"Email de Cremil\" title=\"Email de Cremil\" target=\"_blank\" href=\"mailto:atenusuario@cremil.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Email%20de%20Cremil%5C%22%20title%3D%5C%22Email%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Aatenusuario%40cremil.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[2]/div[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1486,
+        "top": 4946,
+        "height": 21,
+        "width": 105
+      },
+      "snippet": "<a alt=\"Instagram de Cremil\" title=\"Instagram de Cremil\" target=\"_blank\" href=\"https://www.instagram.com/cremil_co/?hl=es\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20alt%3D%5C%22Instagram%20de%20Cremil%5C%22%20title%3D%5C%22Instagram%20de%20Cremil%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fcremil_co%2F%3Fhl%3Des%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[3]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 337,
+        "top": 5006,
+        "height": 21,
+        "width": 165
+      },
+      "snippet": "<a class=\"enlaces-legales\" target=\"_blank\" href=\"https://www.gov.co/home/terminos-y-condiciones\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22enlaces-legales%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fhome%2Fterminos-y-condiciones%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[3]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1039,
+        "top": 5006,
+        "height": 21,
+        "width": 205
+      },
+      "snippet": "<a class=\"enlaces-legales\" target=\"_blank\" href=\"https://www.gov.co/uploads/Resolucion%20MinTIC%20924%20del%202020%20-%20Politica%20de%20tratamiento%20de%20datos%20personales.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22enlaces-legales%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fuploads%2FResolucion%2520MinTIC%2520924%2520del%25202020%2520-%2520Politica%2520de%2520tratamiento%2520de%2520datos%2520personales.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[1]/div[1]/div[3]/div[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1039,
+        "top": 5006,
+        "height": 21,
+        "width": 205
+      },
+      "snippet": "<a class=\"enlaces-legales\" target=\"_blank\" href=\"https://www.gov.co/uploads/Resolucion%20MinTIC%20924%20del%202020%20-%20Politica%20de%20tratamiento%20de%20datos%20personales.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22enlaces-legales%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2Fuploads%2FResolucion%2520MinTIC%2520924%2520del%25202020%2520-%2520Politica%2520de%2520tratamiento%2520de%2520datos%2520personales.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 5176,
+        "height": 21,
+        "width": 60
+      },
+      "snippet": "<a target=\"_blank\" title=\"Página web Colombia\" alt=\"Página web Colombia\" href=\"https://www.colombia.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22P%C3%A1gina%20web%20Colombia%5C%22%20alt%3D%5C%22P%C3%A1gina%20web%20Colombia%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.colombia.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 514,
+        "top": 5176,
+        "height": 21,
+        "width": 130
+      },
+      "snippet": "<a target=\"_blank\" title=\"Página web Gobierno de Colombia\" alt=\"Página web Gobierno de Colombia\" href=\"https://www.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22P%C3%A1gina%20web%20Gobierno%20de%20Colombia%5C%22%20alt%3D%5C%22P%C3%A1gina%20web%20Gobierno%20de%20Colombia%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/footer[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]/img[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 514,
+        "top": 5167,
+        "height": 40,
+        "width": 130
+      },
+      "snippet": "<img class=\"img-fluid\" width=\"130px\" alt=\"Logo Gobierno de Colombia\" src=\"https://css.mintic.gov.co/mt/mintic/img/header_govco.png\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22img-fluid%5C%22%20width%3D%5C%22130px%5C%22%20alt%3D%5C%22Logo%20Gobierno%20de%20Colombia%5C%22%20src%3D%5C%22https%3A%2F%2Fcss.mintic.gov.co%2Fmt%2Fmintic%2Fimg%2Fheader_govco.png%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

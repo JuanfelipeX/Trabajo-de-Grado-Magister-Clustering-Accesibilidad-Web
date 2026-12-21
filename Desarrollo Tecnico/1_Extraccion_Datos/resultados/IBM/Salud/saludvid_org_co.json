@@ -1,0 +1,2857 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://saludvid.org.co/",
+  "titulo": "VID Health | VID Organization",
+  "elementos_dom": 2537,
+  "fecha": "2026-12-16T21:03:01.985Z",
+  "conteos": {
+    "manual": 5,
+    "potentialviolation": 55,
+    "recommendation": 3,
+    "violation": 22,
+    "potentialrecommendation": 11
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style id=\"wp-img-auto-sizes-contain-inline-css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20id%3D%5C%22wp-img-auto-sizes-contain-inline-css%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[11]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://saludvid.org.co/wp-content/litespeed/css/1085a0d461af7aa9338f5999a03514c0.css?ver=82515\" id=\"hfe-widgets-style-css\" rel=\"stylesheet\" data-optimized=\"1\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fwp-content%2Flitespeed%2Fcss%2F1085a0d461af7aa9338f5999a03514c0.css%3Fver%3D82515%5C%22%20id%3D%5C%22hfe-widgets-style-css%5C%22%20rel%3D%5C%22stylesheet%5C%22%20data-optimized%3D%5C%221%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 19,
+        "height": 43,
+        "width": 114
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/\" aria-label=\"VID Health Logo\" rel=\"home\" class=\"wpr-logo-url\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2F%5C%22%20aria-label%3D%5C%22VID%20Health%20Logo%5C%22%20rel%3D%5C%22home%5C%22%20class%3D%5C%22wpr-logo-url%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[3]"
+      },
+      "ruleTime": 36,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1297,
+        "top": 26,
+        "height": 34,
+        "width": 96
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/resultados-en-linea/\" data-text=\"\" class=\"wpr-button wpr-button-effect wpr-button-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fresultados-en-linea%2F%5C%22%20data-text%3D%5C%22%5C%22%20class%3D%5C%22wpr-button%20wpr-button-effect%20wpr-button-none%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[4]"
+      },
+      "ruleTime": 53,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1397,
+        "top": 26,
+        "height": 34,
+        "width": 159
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/pide-tu-cita/\" data-text=\"\" class=\"wpr-button wpr-button-effect wpr-button-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fpide-tu-cita%2F%5C%22%20data-text%3D%5C%22%5C%22%20class%3D%5C%22wpr-button%20wpr-button-effect%20wpr-button-none%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_child_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_invalid_child",
+      "message": "The element with role \"list\" owns the child element with the role \"group\" that is not one of the allowed role(s): \"listitem\"",
+      "messageArgs": [
+        "list",
+        "group",
+        "listitem"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -840,
+        "top": 115,
+        "height": 400,
+        "width": 19200
+      },
+      "snippet": "<ul style=\"width: 1600%; transition-duration: 0s; transform: translate3d(-1200px, 0px, 0px);\" class=\"slides\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_child_valid.html#%7B%22message%22%3A%22The%20element%20with%20role%20%5C%22list%5C%22%20owns%20the%20child%20element%20with%20the%20role%20%5C%22group%5C%22%20that%20is%20not%20one%20of%20the%20allowed%20role(s)%3A%20%5C%22listitem%5C%22%22%2C%22snippet%22%3A%22%3Cul%20style%3D%5C%22width%3A%201600%25%3B%20transition-duration%3A%200s%3B%20transform%3A%20translate3d(-1200px%2C%200px%2C%200px)%3B%5C%22%20class%3D%5C%22slides%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_invalid_child%22%2C%22ruleId%22%3A%22aria_child_valid%22%2C%22msgArgs%22%3A%5B%22list%22%2C%22group%22%2C%22listitem%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[2]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"1 of 6\" role=\"group\" data-thumb-alt=\"\" data-slide-type=\"image\" data-filename=\"BANNER-Horarios-de-atencion-Salud-VID-fin-de-ano-2026-1200X400-01-scaled.webp\" data-date=\"2026-12-15 09:16:13\" aria-roledescription=\"slide\" class=\"slide-12699 ms-image flex-active-slide\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%221%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22BANNER-Horarios-de-atencion-Salud-VID-fin-de-ano-2026-1200X400-01-scaled.webp%5C%22%20data-date%3D%5C%222026-12-15%2009%3A16%3A13%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-12699%20ms-image%20flex-active-slide%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[2]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"1 of 6\" role=\"group\" data-thumb-alt=\"\" data-slide-type=\"image\" data-filename=\"BANNER-Horarios-de-atencion-Salud-VID-fin-de-ano-2026-1200X400-01-scaled.webp\" data-date=\"2026-12-15 09:16:13\" aria-roledescription=\"slide\" class=\"slide-12699 ms-image flex-active-slide\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%221%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22BANNER-Horarios-de-atencion-Salud-VID-fin-de-ano-2026-1200X400-01-scaled.webp%5C%22%20data-date%3D%5C%222026-12-15%2009%3A16%3A13%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-12699%20ms-image%20flex-active-slide%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[3]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1560,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"2 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-Playlist-scaled.webp\" data-date=\"2026-12-11 11:41:38\" aria-roledescription=\"slide\" class=\"slide-12679 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%222%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-Playlist-scaled.webp%5C%22%20data-date%3D%5C%222026-12-11%2011%3A41%3A38%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-12679%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[3]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1560,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"2 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-Playlist-scaled.webp\" data-date=\"2026-12-11 11:41:38\" aria-roledescription=\"slide\" class=\"slide-12679 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%222%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-Playlist-scaled.webp%5C%22%20data-date%3D%5C%222026-12-11%2011%3A41%3A38%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-12679%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[4]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2760,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"3 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"banner-DAVID-1-1.gif\" data-date=\"2025-10-01 12:37:12\" aria-roledescription=\"slide\" class=\"slide-11077 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%223%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22banner-DAVID-1-1.gif%5C%22%20data-date%3D%5C%222025-10-01%2012%3A37%3A12%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11077%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[4]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2760,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"3 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"banner-DAVID-1-1.gif\" data-date=\"2025-10-01 12:37:12\" aria-roledescription=\"slide\" class=\"slide-11077 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%223%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22banner-DAVID-1-1.gif%5C%22%20data-date%3D%5C%222025-10-01%2012%3A37%3A12%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11077%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[5]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 3960,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"4 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-resultados-en-salud-vid-01-scaled.jpg\" data-date=\"2026-01-26 12:06:42\" aria-roledescription=\"slide\" class=\"slide-11555 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%224%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-resultados-en-salud-vid-01-scaled.jpg%5C%22%20data-date%3D%5C%222026-01-26%2012%3A06%3A42%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11555%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[5]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 3960,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"4 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-resultados-en-salud-vid-01-scaled.jpg\" data-date=\"2026-01-26 12:06:42\" aria-roledescription=\"slide\" class=\"slide-11555 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%224%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-resultados-en-salud-vid-01-scaled.jpg%5C%22%20data-date%3D%5C%222026-01-26%2012%3A06%3A42%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11555%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[6]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 5160,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"5 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-servicios-CDR-Salud-VID-01-scaled.jpg\" data-date=\"2025-11-04 12:48:22\" aria-roledescription=\"slide\" class=\"slide-11252 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%225%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-servicios-CDR-Salud-VID-01-scaled.jpg%5C%22%20data-date%3D%5C%222025-11-04%2012%3A48%3A22%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11252%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[6]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 5160,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"5 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-servicios-CDR-Salud-VID-01-scaled.jpg\" data-date=\"2025-11-04 12:48:22\" aria-roledescription=\"slide\" class=\"slide-11252 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%225%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-servicios-CDR-Salud-VID-01-scaled.jpg%5C%22%20data-date%3D%5C%222025-11-04%2012%3A48%3A22%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-11252%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[7]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'group' is not valid for the element <li>",
+      "messageArgs": [
+        "group",
+        "li"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 6360,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"6 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-Salud-VID-en-Tele-VID-01-01-scaled.jpg\" data-date=\"2025-06-18 16:16:54\" aria-roledescription=\"slide\" class=\"slide-10998 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'group'%20is%20not%20valid%20for%20the%20element%20%3Cli%3E%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%226%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-Salud-VID-en-Tele-VID-01-01-scaled.jpg%5C%22%20data-date%3D%5C%222025-06-18%2016%3A16%3A54%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-10998%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22group%22%2C%22li%22%5D%7D"
+    },
+    {
+      "ruleId": "list_children_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/ul[1]/li[7]",
+        "aria": "/document[1]/main[1]/region[1]/list[1]/group[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "List component with \"group\" role has children that are not <listitem> elements",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 6360,
+        "top": 115,
+        "height": 400,
+        "width": 1200
+      },
+      "snippet": "<li aria-label=\"6 of 6\" role=\"group\" data-thumb-alt=\"\" aria-hidden=\"true\" data-slide-type=\"image\" data-filename=\"Banner-Salud-VID-en-Tele-VID-01-01-scaled.jpg\" data-date=\"2025-06-18 16:16:54\" aria-roledescription=\"slide\" class=\"slide-10998 ms-image\" style=\"display: block; width: 1200px; margin-right: 0px; float: left;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/list_children_valid.html#%7B%22message%22%3A%22List%20component%20with%20%5C%22group%5C%22%20role%20has%20children%20that%20are%20not%20%3Clistitem%3E%20elements%22%2C%22snippet%22%3A%22%3Cli%20aria-label%3D%5C%226%20of%206%5C%22%20role%3D%5C%22group%5C%22%20data-thumb-alt%3D%5C%22%5C%22%20aria-hidden%3D%5C%22true%5C%22%20data-slide-type%3D%5C%22image%5C%22%20data-filename%3D%5C%22Banner-Salud-VID-en-Tele-VID-01-01-scaled.jpg%5C%22%20data-date%3D%5C%222025-06-18%2016%3A16%3A54%5C%22%20aria-roledescription%3D%5C%22slide%5C%22%20class%3D%5C%22slide-10998%20ms-image%5C%22%20style%3D%5C%22display%3A%20block%3B%20width%3A%201200px%3B%20margin-right%3A%200px%3B%20float%3A%20left%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22list_children_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[1]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.91 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.91",
+        16,
+        400,
+        "#cc3366",
+        "#69b337",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10896,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.91%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.91%22%2C16%2C400%2C%22%23cc3366%22%2C%22%2369b337%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[2]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        16,
+        400,
+        "#cc3366",
+        "#0066cc",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10919,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C16%2C400%2C%22%23cc3366%22%2C%22%230066cc%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[3]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        16,
+        400,
+        "#cc3366",
+        "#0066cc",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10942,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C16%2C400%2C%22%23cc3366%22%2C%22%230066cc%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[4]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[4]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        16,
+        400,
+        "#cc3366",
+        "#0066cc",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10965,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C16%2C400%2C%22%23cc3366%22%2C%22%230066cc%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[5]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        16,
+        400,
+        "#cc3366",
+        "#0066cc",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 10988,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C16%2C400%2C%22%23cc3366%22%2C%22%230066cc%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[6]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[2]/listitem[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        16,
+        400,
+        "#cc3366",
+        "#0066cc",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 11011,
+        "top": 525,
+        "height": 22,
+        "width": 10
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C16%2C400%2C%22%23cc3366%22%2C%22%230066cc%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[3]/listitem[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        16,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -9629,
+        "top": 302,
+        "height": 22,
+        "width": 55
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/a[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/region[1]/list[3]/listitem[2]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        16,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -8475,
+        "top": 302,
+        "height": 22,
+        "width": 71
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 597,
+        "top": 855,
+        "height": 124,
+        "width": 158
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/consulta-medica/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fconsulta-medica%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 38,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/consulta-medica/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fconsulta-medica%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 863,
+        "top": 915,
+        "height": 64,
+        "width": 195
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/vida-en-equilibrio/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fvida-en-equilibrio%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[5]"
+      },
+      "ruleTime": 43,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/vida-en-equilibrio/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fvida-en-equilibrio%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1169,
+        "top": 885,
+        "height": 94,
+        "width": 153
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[6]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/odontologia/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fodontologia%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[5]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[6]"
+      },
+      "ruleTime": 42,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 987,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/odontologia/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fodontologia%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 581,
+        "top": 1295,
+        "height": 34,
+        "width": 189
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[7]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/ayudas-diagnosticas/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fayudas-diagnosticas%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[7]"
+      },
+      "ruleTime": 75,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/ayudas-diagnosticas/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fayudas-diagnosticas%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 894,
+        "top": 1265,
+        "height": 64,
+        "width": 133
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/laboratorio-clinico/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Flaboratorio-clinico%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 53,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/laboratorio-clinico/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Flaboratorio-clinico%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1175,
+        "top": 1295,
+        "height": 34,
+        "width": 141
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[9]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/procedimientos-menores/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fprocedimientos-menores%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[6]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[9]"
+      },
+      "ruleTime": 46,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 1337,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/procedimientos-menores/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fprocedimientos-menores%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 614,
+        "top": 1645,
+        "height": 34,
+        "width": 123
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[10]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/terapias/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fterapias%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[10]"
+      },
+      "ruleTime": 34,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 615,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/terapias/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fterapias%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[9]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 863,
+        "top": 1615,
+        "height": 64,
+        "width": 210
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/teleconsulta/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fteleconsulta%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 56,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/teleconsulta/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fteleconsulta%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/h3[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/heading[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 25px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        25,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1158,
+        "top": 1615,
+        "height": 64,
+        "width": 175
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/sedes-y-servicios-2/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fsedes-y-servicios-2%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[7]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 39,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1185,
+        "top": 1687,
+        "height": 47,
+        "width": 122
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/sedes-y-servicios-2/\" class=\"wpr-promo-box-btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fsedes-y-servicios-2%2F%5C%22%20class%3D%5C%22wpr-promo-box-btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/button[1]"
+      },
+      "ruleTime": 42,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2391,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-selected=\"true\" tabindex=\"0\" aria-expanded=\"true\" aria-controls=\"elementor-tab-content-2031\" role=\"button\" data-tab=\"1\" class=\"elementor-tab-title elementor-active\" id=\"elementor-tab-title-2031\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cdiv%20aria-selected%3D%5C%22true%5C%22%20tabindex%3D%5C%220%5C%22%20aria-expanded%3D%5C%22true%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2031%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%221%5C%22%20class%3D%5C%22elementor-tab-title%20elementor-active%5C%22%20id%3D%5C%22elementor-tab-title-2031%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_onclick_avoid",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/center[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that 'onclick' events are not used in script to emulate a link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 835,
+        "top": 2453,
+        "height": 40,
+        "width": 250
+      },
+      "snippet": "<button onclick=\"window.location='https://saludvid.org.co/asociacion-de-usuarios'\" style=\"border-radius: 30px; background: #0066CC; color: white; border: none; width: 250px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_onclick_avoid.html#%7B%22message%22%3A%22Verify%20that%20'onclick'%20events%20are%20not%20used%20in%20script%20to%20emulate%20a%20link%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22window.location%3D'https%3A%2F%2Fsaludvid.org.co%2Fasociacion-de-usuarios'%5C%22%20style%3D%5C%22border-radius%3A%2030px%3B%20background%3A%20%230066CC%3B%20color%3A%20white%3B%20border%3A%20none%3B%20width%3A%20250px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_onclick_avoid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/center[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/button[1]"
+      },
+      "ruleTime": 70,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 835,
+        "top": 2453,
+        "height": 40,
+        "width": 250
+      },
+      "snippet": "<button onclick=\"window.location='https://saludvid.org.co/asociacion-de-usuarios'\" style=\"border-radius: 30px; background: #0066CC; color: white; border: none; width: 250px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20onclick%3D%5C%22window.location%3D'https%3A%2F%2Fsaludvid.org.co%2Fasociacion-de-usuarios'%5C%22%20style%3D%5C%22border-radius%3A%2030px%3B%20background%3A%20%230066CC%3B%20color%3A%20white%3B%20border%3A%20none%3B%20width%3A%20250px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2509,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-expanded=\"false\" aria-controls=\"elementor-tab-content-2032\" role=\"button\" data-tab=\"2\" class=\"elementor-tab-title\" id=\"elementor-tab-title-2032\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2032%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%222%5C%22%20class%3D%5C%22elementor-tab-title%5C%22%20id%3D%5C%22elementor-tab-title-2032%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2556,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-expanded=\"false\" aria-controls=\"elementor-tab-content-2033\" role=\"button\" data-tab=\"3\" class=\"elementor-tab-title\" id=\"elementor-tab-title-2033\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2033%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%223%5C%22%20class%3D%5C%22elementor-tab-title%5C%22%20id%3D%5C%22elementor-tab-title-2033%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/main[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2603,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-expanded=\"false\" aria-controls=\"elementor-tab-content-2034\" role=\"button\" data-tab=\"4\" class=\"elementor-tab-title\" id=\"elementor-tab-title-2034\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2034%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%224%5C%22%20class%3D%5C%22elementor-tab-title%5C%22%20id%3D%5C%22elementor-tab-title-2034%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]",
+        "aria": "/document[1]/main[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2650,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-expanded=\"false\" aria-controls=\"elementor-tab-content-2035\" role=\"button\" data-tab=\"5\" class=\"elementor-tab-title\" id=\"elementor-tab-title-2035\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2035%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%225%5C%22%20class%3D%5C%22elementor-tab-title%5C%22%20id%3D%5C%22elementor-tab-title-2035%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[13]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]",
+        "aria": "/document[1]/main[1]/button[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 566,
+        "top": 2697,
+        "height": 46,
+        "width": 789
+      },
+      "snippet": "<div aria-expanded=\"false\" aria-controls=\"elementor-tab-content-2036\" role=\"button\" data-tab=\"6\" class=\"elementor-tab-title\" id=\"elementor-tab-title-2036\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cdiv%20aria-expanded%3D%5C%22false%5C%22%20aria-controls%3D%5C%22elementor-tab-content-2036%5C%22%20role%3D%5C%22button%5C%22%20data-tab%3D%5C%226%5C%22%20class%3D%5C%22elementor-tab-title%5C%22%20id%3D%5C%22elementor-tab-title-2036%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[1]/div[1]/div[2]/h2[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[1]/link[1]"
+      },
+      "ruleTime": 33,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 3185,
+        "height": 69,
+        "width": 339
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/sangrado-de-encias-enfermedad-periodontal/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fsangrado-de-encias-enfermedad-periodontal%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 51,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 405,
+        "top": 3336,
+        "height": 34,
+        "width": 92
+      },
+      "snippet": "<a class=\"wpr-button-effect wpr-button-none\" href=\"https://saludvid.org.co/sangrado-de-encias-enfermedad-periodontal/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22wpr-button-effect%20wpr-button-none%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fsangrado-de-encias-enfermedad-periodontal%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[2]/div[1]/div[2]/h2[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/heading[1]/link[1]"
+      },
+      "ruleTime": 40,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 789,
+        "top": 3185,
+        "height": 46,
+        "width": 339
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/alopecia-androgenica-causas-sintomas/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Falopecia-androgenica-causas-sintomas%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[2]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[1]"
+      },
+      "ruleTime": 59,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 789,
+        "top": 3293,
+        "height": 34,
+        "width": 92
+      },
+      "snippet": "<a class=\"wpr-button-effect wpr-button-none\" href=\"https://saludvid.org.co/alopecia-androgenica-causas-sintomas/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22wpr-button-effect%20wpr-button-none%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Falopecia-androgenica-causas-sintomas%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[3]/div[1]/div[2]/h2[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/heading[1]/link[1]"
+      },
+      "ruleTime": 36,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1173,
+        "top": 3147,
+        "height": 46,
+        "width": 339
+      },
+      "snippet": "<a href=\"https://saludvid.org.co/lonchera-saludable-para-ninos/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Flonchera-saludable-para-ninos%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_sensory_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[3]/div[1]/div[2]/div[1]/div[1]/p[1]/font[1]/font[1]",
+        "aria": "/document[1]/main[1]/article[3]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_other",
+      "message": "Confirm the user instruction is still understandable without the word(s) 'little'",
+      "messageArgs": [
+        "little"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1173,
+        "top": 3200,
+        "height": 38,
+        "width": 328
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_sensory_misuse.html#%7B%22message%22%3A%22Confirm%20the%20user%20instruction%20is%20still%20understandable%20without%20the%20word(s)%20'little'%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_other%22%2C%22ruleId%22%3A%22text_sensory_misuse%22%2C%22msgArgs%22%3A%5B%22little%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/div[1]/div[14]/div[1]/div[3]/div[1]/section[1]/article[3]/div[1]/div[2]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[1]"
+      },
+      "ruleTime": 32,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1173,
+        "top": 3255,
+        "height": 34,
+        "width": 92
+      },
+      "snippet": "<a class=\"wpr-button-effect wpr-button-none\" href=\"https://saludvid.org.co/lonchera-saludable-para-ninos/\" target=\"_self\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22wpr-button-effect%20wpr-button-none%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Flonchera-saludable-para-ninos%2F%5C%22%20target%3D%5C%22_self%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 650,
+        "top": 3492,
+        "height": 164,
+        "width": 290
+      },
+      "snippet": "<div style=\"background-image: url(https://i.ytimg.com/vi/6RQepC6pfEI/hqdefault.jpg);\" class=\"elementor-custom-embed-image-overlay\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background-image%3A%20url(https%3A%2F%2Fi.ytimg.com%2Fvi%2F6RQepC6pfEI%2Fhqdefault.jpg)%3B%5C%22%20class%3D%5C%22elementor-custom-embed-image-overlay%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 980,
+        "top": 3642,
+        "height": 50,
+        "width": 50
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://web.facebook.com/profile.php?id=61562949366610&mibextid=LQQJ4d&rdid=VD0XB4W9M87RGqZP&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F18HrZRonJy%2F%3Fmibextid%3DLQQJ4d%26_rdc%3D1%26_rdr\" class=\"elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-74d34bb\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fweb.facebook.com%2Fprofile.php%3Fid%3D61562949366610%26mibextid%3DLQQJ4d%26rdid%3DVD0XB4W9M87RGqZP%26share_url%3Dhttps%253A%252F%252Fweb.facebook.com%252Fshare%252F18HrZRonJy%252F%253Fmibextid%253DLQQJ4d%2526_rdc%253D1%2526_rdr%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-facebook%20elementor-repeater-item-74d34bb%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[1]/a[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 25px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        25,
+        400,
+        "#69727d",
+        "#676a67",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1005,
+        "top": -246364,
+        "height": 209,
+        "width": 16
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C25%2C400%2C%22%2369727d%22%2C%22%23676a67%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1035,
+        "top": 3642,
+        "height": 50,
+        "width": 50
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/salud.vid_/\" class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-df37478\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fsalud.vid_%2F%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-instagram%20elementor-repeater-item-df37478%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[2]/a[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 25px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        25,
+        400,
+        "#69727d",
+        "#676a67",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1060,
+        "top": -246364,
+        "height": 234,
+        "width": 24
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C25%2C400%2C%22%2369727d%22%2C%22%23676a67%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1090,
+        "top": 3642,
+        "height": 50,
+        "width": 50
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/OrganizacionVID\" class=\"elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-17d467e\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2FOrganizacionVID%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-youtube%20elementor-repeater-item-17d467e%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/span[3]/a[1]/span[1]/font[1]/font[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 25px and weight of 400",
+      "messageArgs": [
+        "1.12",
+        25,
+        400,
+        "#69727d",
+        "#676a67",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1115,
+        "top": -246364,
+        "height": 184,
+        "width": 16
+      },
+      "snippet": "<font style=\"vertical-align: inherit;\" dir=\"auto\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2025px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cfont%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%20dir%3D%5C%22auto%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C25%2C400%2C%22%2369727d%22%2C%22%23676a67%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[4]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1310,
+        "top": 3492,
+        "height": 24,
+        "width": 290
+      },
+      "snippet": "<a rel=\"nofollow\" target=\"_blank\" href=\"https://saludvid.org.co/wp-content/uploads/2024/11/FOV-CODIGO-DE-ETICA-Y-CONDUCTA-2023.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fwp-content%2Fuploads%2F2024%2F11%2FFOV-CODIGO-DE-ETICA-Y-CONDUCTA-2023.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[4]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1310,
+        "top": 3492,
+        "height": 24,
+        "width": 290
+      },
+      "snippet": "<a rel=\"nofollow\" target=\"_blank\" href=\"https://saludvid.org.co/wp-content/uploads/2024/11/FOV-CODIGO-DE-ETICA-Y-CONDUCTA-2023.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fsaludvid.org.co%2Fwp-content%2Fuploads%2F2024%2F11%2FFOV-CODIGO-DE-ETICA-Y-CONDUCTA-2023.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[4]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1310,
+        "top": 3516,
+        "height": 24,
+        "width": 290
+      },
+      "snippet": "<a rel=\"nofollow\" target=\"_blank\" href=\"https://vid.org.co/proteccion-de-datos-personales/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Fproteccion-de-datos-personales%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[4]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1310,
+        "top": 3540,
+        "height": 24,
+        "width": 290
+      },
+      "snippet": "<a rel=\"nofollow\" target=\"_blank\" href=\"https://vid.org.co/linea-de-transparencia/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Flinea-de-transparencia%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[4]/div[3]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1310,
+        "top": 3632,
+        "height": 24,
+        "width": 290
+      },
+      "snippet": "<a rel=\"nofollow\" target=\"_blank\" href=\"https://vid.org.co/linea-de-transparencia/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22nofollow%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Flinea-de-transparencia%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_region_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"region\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 420,
+        "top": 957,
+        "height": 107,
+        "width": 1080
+      },
+      "snippet": "<div aria-label=\"\" role=\"region\" class=\"btoc-aviso\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_region_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22region%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22btoc-aviso%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_region_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 691,
+        "top": 982,
+        "height": 19,
+        "width": 64
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 691,
+        "top": 982,
+        "height": 19,
+        "width": 64
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 579,
+        "top": 1024,
+        "height": 19,
+        "width": 45
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co/wp-content/uploads/2026/10/Pol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Fwp-content%2Fuploads%2F2026%2F10%2FPol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 579,
+        "top": 1024,
+        "height": 19,
+        "width": 45
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co/wp-content/uploads/2026/10/Pol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Fwp-content%2Fuploads%2F2026%2F10%2FPol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[2]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 579,
+        "top": 1024,
+        "height": 19,
+        "width": 45
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co/wp-content/uploads/2026/10/Pol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Fwp-content%2Fuploads%2F2026%2F10%2FPol__tica_Organizaci__n_VID_SCGT-POL-935_Pol__tica_de_Cookies.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/p[1]/a[3]",
+        "aria": "/document[1]/region[1]/paragraph[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 656,
+        "top": 1024,
+        "height": 19,
+        "width": 163
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener\" href=\"https://vid.org.co/proteccion-de-datos-personales/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%5C%22%20href%3D%5C%22https%3A%2F%2Fvid.org.co%2Fproteccion-de-datos-personales%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/region[1]/button[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1121,
+        "top": 990,
+        "height": 46,
+        "width": 146
+      },
+      "snippet": "<button data-btoc-accion=\"rechazar\" class=\"btoc-btn btoc-sec\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20data-btoc-accion%3D%5C%22rechazar%5C%22%20class%3D%5C%22btoc-btn%20btoc-sec%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/region[1]/button[1]"
+      },
+      "ruleTime": 32,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1121,
+        "top": 990,
+        "height": 46,
+        "width": 146
+      },
+      "snippet": "<button data-btoc-accion=\"rechazar\" class=\"btoc-btn btoc-sec\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20data-btoc-accion%3D%5C%22rechazar%5C%22%20class%3D%5C%22btoc-btn%20btoc-sec%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/region[1]/button[2]"
+      },
+      "ruleTime": 31,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1277,
+        "top": 990,
+        "height": 46,
+        "width": 202
+      },
+      "snippet": "<button data-btoc-accion=\"aceptar\" class=\"btoc-btn btoc-pri\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20data-btoc-accion%3D%5C%22aceptar%5C%22%20class%3D%5C%22btoc-btn%20btoc-pri%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1594,
+        "top": 1048,
+        "height": 32,
+        "width": 173
+      },
+      "snippet": "<div class=\"gt_selected\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22gt_selected%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1594,
+        "top": 1048,
+        "height": 32,
+        "width": 173
+      },
+      "snippet": "<a href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/link[3]"
+      },
+      "ruleTime": 31,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1594,
+        "top": 1048,
+        "height": 32,
+        "width": 173
+      },
+      "snippet": "<a href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_complementary_label_visible",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]",
+        "aria": "/document[1]/complementary[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"complementary\" role does not have a visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3861,
+        "height": 0,
+        "width": 1920
+      },
+      "snippet": "<div aria-label=\"Accessibility Widget\" role=\"complementary\" class=\"ea11y-widget\" id=\"ea11y-root\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_complementary_label_visible.html#%7B%22message%22%3A%22Element%20with%20%5C%22complementary%5C%22%20role%20does%20not%20have%20a%20visible%20label%22%2C%22snippet%22%3A%22%3Cdiv%20aria-label%3D%5C%22Accessibility%20Widget%5C%22%20role%3D%5C%22complementary%5C%22%20class%3D%5C%22ea11y-widget%5C%22%20id%3D%5C%22ea11y-root%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_complementary_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/#document-fragment[1]/button[1]",
+        "aria": "/document[1]/complementary[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 1012,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-controls=\"ea11y-widget-container\" aria-label=\"Accessibility Options\" tabindex=\"-1\" class=\"ea11y-widget-button ea11y-widget-open-button  ea11y-widget-open-button--medium ea11y-widget-open-button--icon\" style=\"border-radius:100%;bottom:24px !important;right:24px !important;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20aria-controls%3D%5C%22ea11y-widget-container%5C%22%20aria-label%3D%5C%22Accessibility%20Options%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22ea11y-widget-button%20ea11y-widget-open-button%20%20ea11y-widget-open-button--medium%20ea11y-widget-open-button--icon%5C%22%20style%3D%5C%22border-radius%3A100%25%3Bbottom%3A24px%20!important%3Bright%3A24px%20!important%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/#document-fragment[1]/button[1]",
+        "aria": "/document[1]/complementary[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 1012,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-controls=\"ea11y-widget-container\" aria-label=\"Accessibility Options\" tabindex=\"-1\" class=\"ea11y-widget-button ea11y-widget-open-button  ea11y-widget-open-button--medium ea11y-widget-open-button--icon\" style=\"border-radius:100%;bottom:24px !important;right:24px !important;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cbutton%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20aria-controls%3D%5C%22ea11y-widget-container%5C%22%20aria-label%3D%5C%22Accessibility%20Options%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22ea11y-widget-button%20ea11y-widget-open-button%20%20ea11y-widget-open-button--medium%20ea11y-widget-open-button--icon%5C%22%20style%3D%5C%22border-radius%3A100%25%3Bbottom%3A24px%20!important%3Bright%3A24px%20!important%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    }
+  ]
+}

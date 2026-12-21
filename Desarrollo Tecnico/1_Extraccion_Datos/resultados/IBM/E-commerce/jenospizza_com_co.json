@@ -1,0 +1,1799 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.jenospizza.com.co/",
+  "titulo": "Jeno's Pizza | Domicilios Pizzas, Pastas y Combos",
+  "elementos_dom": 539,
+  "fecha": "2026-12-13T02:56:52.339Z",
+  "conteos": {
+    "potentialviolation": 27,
+    "potentialrecommendation": 6,
+    "manual": 12,
+    "violation": 16,
+    "recommendation": 2
+  },
+  "resultados": [
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<html dir=\"ltr\" lang=\"es-CO\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%20dir%3D%5C%22ltr%5C%22%20lang%3D%5C%22es-CO%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "meta_viewport_zoomable",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/meta[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_zoomable",
+      "message": "Confirm the 'meta[name=viewport]' with \" maximum-scale=1\" can be zoomed by user",
+      "messageArgs": [
+        " maximum-scale=1"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<meta content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, viewport-fit=cover\" name=\"viewport\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/meta_viewport_zoomable.html#%7B%22message%22%3A%22Confirm%20the%20'meta%5Bname%3Dviewport%5D'%20with%20%5C%22%20maximum-scale%3D1%5C%22%20can%20be%20zoomed%20by%20user%22%2C%22snippet%22%3A%22%3Cmeta%20content%3D%5C%22width%3Ddevice-width%2C%20initial-scale%3D1%2C%20maximum-scale%3D1%2C%20minimum-scale%3D1%2C%20viewport-fit%3Dcover%5C%22%20name%3D%5C%22viewport%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_zoomable%22%2C%22ruleId%22%3A%22meta_viewport_zoomable%22%2C%22msgArgs%22%3A%5B%22%20maximum-scale%3D1%22%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[6]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link href=\"https://webcdn.getjusto.com/assets/v2/root-BDiRS-Z9.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22https%3A%2F%2Fwebcdn.getjusto.com%2Fassets%2Fv2%2Froot-BDiRS-Z9.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/nav[1]/button[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 497,
+        "top": 14,
+        "height": 36,
+        "width": 132
+      },
+      "snippet": "<button data-state=\"closed\" aria-expanded=\"false\" aria-haspopup=\"menu\" id=\"radix-:r0:\" type=\"button\" aria-label=\"Ver categorías\" class=\"items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-transparent shadow-sm hover:bg-unsafe-black/5 h-9 px-4 py-2 hidden md:flex\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20data-state%3D%5C%22closed%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22menu%5C%22%20id%3D%5C%22radix-%3Ar0%3A%5C%22%20type%3D%5C%22button%5C%22%20aria-label%3D%5C%22Ver%20categor%C3%ADas%5C%22%20class%3D%5C%22items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20border%20border-input%20bg-transparent%20shadow-sm%20hover%3Abg-unsafe-black%2F5%20h-9%20px-4%20py-2%20hidden%20md%3Aflex%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/nav[1]/div[1]/button[1]/div[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 847,
+        "top": 22,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<svg class=\"h-5 w-5\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 15 15\" height=\"15\" width=\"15\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22h-5%20w-5%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2015%2015%5C%22%20height%3D%5C%2215%5C%22%20width%3D%5C%2215%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1411,
+        "top": 14,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button type=\"button\" aria-label=\"Buscar\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 h-9 w-9\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22button%5C%22%20aria-label%3D%5C%22Buscar%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20h-9%20w-9%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[3]",
+        "aria": "/document[1]/banner[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1532,
+        "top": 14,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button class=\"items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 h-9 w-9 flex relative\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20h-9%20w-9%20flex%20relative%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 73,
+        "height": 34,
+        "width": 116
+      },
+      "snippet": "<a href=\"/pedir\" data-discover=\"true\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 navbarLink font-bold transition-colors px-2 lg:first:pl-0 lg:last:pr-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20navbarLink%20font-bold%20transition-colors%20px-2%20lg%3Afirst%3Apl-0%20lg%3Alast%3Apr-0%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_sensory_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_position",
+      "message": "Confirm the word(s) 'Top' of the user instruction is used to indicate a logical rather than visual position",
+      "messageArgs": [
+        "Top"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 272,
+        "top": 433,
+        "height": 36,
+        "width": 256
+      },
+      "snippet": "<h2 class=\"appTitle text-foreground text-xl md:text-3xl font-bold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_sensory_misuse.html#%7B%22message%22%3A%22Confirm%20the%20word(s)%20'Top'%20of%20the%20user%20instruction%20is%20used%20to%20indicate%20a%20logical%20rather%20than%20visual%20position%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22appTitle%20text-foreground%20text-xl%20md%3Atext-3xl%20font-bold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_position%22%2C%22ruleId%22%3A%22text_sensory_misuse%22%2C%22msgArgs%22%3A%5B%22Top%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[1]/a[1]/svg[1]",
+        "aria": "/document[1]/main[1]/link[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1632,
+        "top": 443,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-width=\"2.5\" stroke=\"currentColor\" viewBox=\"0 0 24 24\" fill=\"none\" class=\"w-4 h-4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22currentColor%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20fill%3D%5C%22none%5C%22%20class%3D%5C%22w-4%20h-4%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/main[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1624,
+        "top": 569,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Siguiente\" class=\"flex absolute top-1/2 -translate-y-1/2 z-20 w-8 h-8 md:w-10 md:h-10 rounded-full bg-unsafe-white shadow-lg items-center justify-center text-unsafe-black active:scale-95 md:hover:scale-105 transition-transform -right-4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Siguiente%5C%22%20class%3D%5C%22flex%20absolute%20top-1%2F2%20-translate-y-1%2F2%20z-20%20w-8%20h-8%20md%3Aw-10%20md%3Ah-10%20rounded-full%20bg-unsafe-white%20shadow-lg%20items-center%20justify-center%20text-unsafe-black%20active%3Ascale-95%20md%3Ahover%3Ascale-105%20transition-transform%20-right-4%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[6]/a[1]",
+        "aria": "/document[1]/main[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2592,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/awkyLT5Y82XDrpnMa/combo-lasagna\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FawkyLT5Y82XDrpnMa%2Fcombo-lasagna%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[7]/a[1]",
+        "aria": "/document[1]/main[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 3056,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/rp27KDSqXgDb8EXva/combo-spaguetti\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2Frp27KDSqXgDb8EXva%2Fcombo-spaguetti%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[8]/a[1]",
+        "aria": "/document[1]/main[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 3520,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/pXafcpecByunjdLuH/pizza-grande-10-porciones\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FpXafcpecByunjdLuH%2Fpizza-grande-10-porciones%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[9]/a[1]",
+        "aria": "/document[1]/main[1]/link[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 3984,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/myEec6XQxqsLQzSbR/pizza-mediana-8-porciones\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FmyEec6XQxqsLQzSbR%2Fpizza-mediana-8-porciones%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[10]/a[1]",
+        "aria": "/document[1]/main[1]/link[12]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 4448,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/5HJKRa9f3TFv4xWvg/2-pizzas-grandes\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2F5HJKRa9f3TFv4xWvg%2F2-pizzas-grandes%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[11]/a[1]",
+        "aria": "/document[1]/main[1]/link[13]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 4912,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/JTtYZesS3LB9qb6NC/2-pizzas-medianas\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FJTtYZesS3LB9qb6NC%2F2-pizzas-medianas%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/div[1]/div[12]/a[1]",
+        "aria": "/document[1]/main[1]/link[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 5376,
+        "top": 497,
+        "height": 0,
+        "width": 448
+      },
+      "snippet": "<a href=\"/pedir/sGNSLe9XAaxBBsYC2/combo-hot-dog-jenos\" data-discover=\"true\" class=\"block group\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FsGNSLe9XAaxBBsYC2%2Fcombo-hot-dog-jenos%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22block%20group%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 192,
+        "top": 711,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button class=\"hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full items-center justify-center bg-unsafe-white text-[#292929] border border-[#E5E7EB] shadow-md hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-200 -left-5 opacity-0 pointer-events-none\" aria-label=\"Anterior\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22hidden%20lg%3Aflex%20absolute%20top-1%2F2%20-translate-y-1%2F2%20z-10%20w-11%20h-11%20rounded-full%20items-center%20justify-center%20bg-unsafe-white%20text-%5B%23292929%5D%20border%20border-%5B%23E5E7EB%5D%20shadow-md%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20hover%3Aborder-primary%20transition-all%20duration-200%20-left-5%20opacity-0%20pointer-events-none%5C%22%20aria-label%3D%5C%22Anterior%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 192,
+        "top": 711,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button class=\"hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full items-center justify-center bg-unsafe-white text-[#292929] border border-[#E5E7EB] shadow-md hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-200 -left-5 opacity-0 pointer-events-none\" aria-label=\"Anterior\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22hidden%20lg%3Aflex%20absolute%20top-1%2F2%20-translate-y-1%2F2%20z-10%20w-11%20h-11%20rounded-full%20items-center%20justify-center%20bg-unsafe-white%20text-%5B%23292929%5D%20border%20border-%5B%23E5E7EB%5D%20shadow-md%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20hover%3Aborder-primary%20transition-all%20duration-200%20-left-5%20opacity-0%20pointer-events-none%5C%22%20aria-label%3D%5C%22Anterior%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[15]/graphics-document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 363,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[16]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 559,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[17]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 755,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[18]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 951,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[19]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1147,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[20]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1343,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/a[1]/div[1]/div[3]/svg[1]",
+        "aria": "/document[1]/main[1]/link[21]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1539,
+        "top": 725,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#000000\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%23000000%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1684,
+        "top": 711,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button class=\"hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full items-center justify-center bg-unsafe-white text-[#292929] border border-[#E5E7EB] shadow-md hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-200 -right-5 opacity-0 pointer-events-none\" aria-label=\"Siguiente\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22hidden%20lg%3Aflex%20absolute%20top-1%2F2%20-translate-y-1%2F2%20z-10%20w-11%20h-11%20rounded-full%20items-center%20justify-center%20bg-unsafe-white%20text-%5B%23292929%5D%20border%20border-%5B%23E5E7EB%5D%20shadow-md%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20hover%3Aborder-primary%20transition-all%20duration-200%20-right-5%20opacity-0%20pointer-events-none%5C%22%20aria-label%3D%5C%22Siguiente%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1684,
+        "top": 711,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<button class=\"hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full items-center justify-center bg-unsafe-white text-[#292929] border border-[#E5E7EB] shadow-md hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-200 -right-5 opacity-0 pointer-events-none\" aria-label=\"Siguiente\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22hidden%20lg%3Aflex%20absolute%20top-1%2F2%20-translate-y-1%2F2%20z-10%20w-11%20h-11%20rounded-full%20items-center%20justify-center%20bg-unsafe-white%20text-%5B%23292929%5D%20border%20border-%5B%23E5E7EB%5D%20shadow-md%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20hover%3Aborder-primary%20transition-all%20duration-200%20-right-5%20opacity-0%20pointer-events-none%5C%22%20aria-label%3D%5C%22Siguiente%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[1]/h2[1]/svg[1]",
+        "aria": "/document[1]/main[1]/heading[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 543,
+        "top": 809,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<svg class=\"inline-block ml-2 -mt-1\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 28 28\" height=\"28\" width=\"28\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22inline-block%20ml-2%20-mt-1%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2028%2028%5C%22%20height%3D%5C%2228%5C%22%20width%3D%5C%2228%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'region' is not a widget role",
+      "messageArgs": [
+        "region"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 272,
+        "top": 865,
+        "height": 278,
+        "width": 1376
+      },
+      "snippet": "<div tabindex=\"0\" aria-label=\"Carrusel de pizzas destacadas\" role=\"region\" class=\"pizza-carousel flex gap-3 overflow-x-auto pb-2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'region'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Carrusel%20de%20pizzas%20destacadas%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22pizza-carousel%20flex%20gap-3%20overflow-x-auto%20pb-2%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22region%22%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 272,
+        "top": 865,
+        "height": 46,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute top-0 left-0 right-0 flex items-center justify-between px-2.5 pt-2.5 pb-2 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(rgba(255%2C%20255%2C%20255%2C%200.88)%200%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20top-0%20left-0%20right-0%20flex%20items-center%20justify-between%20px-2.5%20pt-2.5%20pb-2%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 484,
+        "top": 875,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<button aria-label=\"Agregar a favoritos\" class=\"pointer-events-auto p-1 rounded-full transition-colors hover:bg-unsafe-white/60 focus:outline-none focus:ring-2 focus:ring-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Agregar%20a%20favoritos%5C%22%20class%3D%5C%22pointer-events-auto%20p-1%20rounded-full%20transition-colors%20hover%3Abg-unsafe-white%2F60%20focus%3Aoutline-none%20focus%3Aring-2%20focus%3Aring-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 272,
+        "top": 1053,
+        "height": 82,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(0deg, rgba(255, 235, 230, 0.92) 0%, rgba(255, 240, 235, 0.75) 60%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute bottom-0 left-0 right-0 px-2.5 pb-2.5 pt-6 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(0deg%2C%20rgba(255%2C%20235%2C%20230%2C%200.92)%200%25%2C%20rgba(255%2C%20240%2C%20235%2C%200.75)%2060%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20bottom-0%20left-0%20right-0%20px-2.5%20pb-2.5%20pt-6%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$29.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$29.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 282,
+        "top": 1097,
+        "height": 28,
+        "width": 230
+      },
+      "snippet": "<div class=\"flex items-end justify-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2429.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20items-end%20justify-between%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2429.900%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[1]/a[2]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 480,
+        "top": 1093,
+        "height": 22,
+        "width": 22
+      },
+      "snippet": "<svg stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"white\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"22\" width=\"22\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22white%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2222%5C%22%20width%3D%5C%2222%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 534,
+        "top": 865,
+        "height": 46,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute top-0 left-0 right-0 flex items-center justify-between px-2.5 pt-2.5 pb-2 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(rgba(255%2C%20255%2C%20255%2C%200.88)%200%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20top-0%20left-0%20right-0%20flex%20items-center%20justify-between%20px-2.5%20pt-2.5%20pb-2%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 746,
+        "top": 875,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<button aria-label=\"Agregar a favoritos\" class=\"pointer-events-auto p-1 rounded-full transition-colors hover:bg-unsafe-white/60 focus:outline-none focus:ring-2 focus:ring-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Agregar%20a%20favoritos%5C%22%20class%3D%5C%22pointer-events-auto%20p-1%20rounded-full%20transition-colors%20hover%3Abg-unsafe-white%2F60%20focus%3Aoutline-none%20focus%3Aring-2%20focus%3Aring-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 534,
+        "top": 1037,
+        "height": 98,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(0deg, rgba(255, 235, 230, 0.92) 0%, rgba(255, 240, 235, 0.75) 60%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute bottom-0 left-0 right-0 px-2.5 pb-2.5 pt-6 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(0deg%2C%20rgba(255%2C%20235%2C%20230%2C%200.92)%200%25%2C%20rgba(255%2C%20240%2C%20235%2C%200.75)%2060%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20bottom-0%20left-0%20right-0%20px-2.5%20pb-2.5%20pt-6%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$32.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$32.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 544,
+        "top": 1097,
+        "height": 28,
+        "width": 230
+      },
+      "snippet": "<div class=\"flex items-end justify-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2432.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20items-end%20justify-between%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2432.900%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[2]/a[2]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[4]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 742,
+        "top": 1093,
+        "height": 22,
+        "width": 22
+      },
+      "snippet": "<svg stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"white\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"22\" width=\"22\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22white%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2222%5C%22%20width%3D%5C%2222%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 796,
+        "top": 865,
+        "height": 46,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute top-0 left-0 right-0 flex items-center justify-between px-2.5 pt-2.5 pb-2 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(rgba(255%2C%20255%2C%20255%2C%200.88)%200%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20top-0%20left-0%20right-0%20flex%20items-center%20justify-between%20px-2.5%20pt-2.5%20pb-2%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 875,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<button aria-label=\"Agregar a favoritos\" class=\"pointer-events-auto p-1 rounded-full transition-colors hover:bg-unsafe-white/60 focus:outline-none focus:ring-2 focus:ring-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Agregar%20a%20favoritos%5C%22%20class%3D%5C%22pointer-events-auto%20p-1%20rounded-full%20transition-colors%20hover%3Abg-unsafe-white%2F60%20focus%3Aoutline-none%20focus%3Aring-2%20focus%3Aring-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 796,
+        "top": 1053,
+        "height": 82,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(0deg, rgba(255, 235, 230, 0.92) 0%, rgba(255, 240, 235, 0.75) 60%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute bottom-0 left-0 right-0 px-2.5 pb-2.5 pt-6 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(0deg%2C%20rgba(255%2C%20235%2C%20230%2C%200.92)%200%25%2C%20rgba(255%2C%20240%2C%20235%2C%200.75)%2060%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20bottom-0%20left-0%20right-0%20px-2.5%20pb-2.5%20pt-6%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$29.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$29.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 806,
+        "top": 1097,
+        "height": 28,
+        "width": 230
+      },
+      "snippet": "<div class=\"flex items-end justify-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2429.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20items-end%20justify-between%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2429.900%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/a[2]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[6]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1004,
+        "top": 1093,
+        "height": 22,
+        "width": 22
+      },
+      "snippet": "<svg stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"white\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"22\" width=\"22\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22white%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2222%5C%22%20width%3D%5C%2222%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[4]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1058,
+        "top": 865,
+        "height": 46,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute top-0 left-0 right-0 flex items-center justify-between px-2.5 pt-2.5 pb-2 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(rgba(255%2C%20255%2C%20255%2C%200.88)%200%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20top-0%20left-0%20right-0%20flex%20items-center%20justify-between%20px-2.5%20pt-2.5%20pb-2%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[4]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1270,
+        "top": 875,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<button aria-label=\"Agregar a favoritos\" class=\"pointer-events-auto p-1 rounded-full transition-colors hover:bg-unsafe-white/60 focus:outline-none focus:ring-2 focus:ring-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Agregar%20a%20favoritos%5C%22%20class%3D%5C%22pointer-events-auto%20p-1%20rounded-full%20transition-colors%20hover%3Abg-unsafe-white%2F60%20focus%3Aoutline-none%20focus%3Aring-2%20focus%3Aring-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[4]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1058,
+        "top": 1037,
+        "height": 98,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(0deg, rgba(255, 235, 230, 0.92) 0%, rgba(255, 240, 235, 0.75) 60%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute bottom-0 left-0 right-0 px-2.5 pb-2.5 pt-6 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(0deg%2C%20rgba(255%2C%20235%2C%20230%2C%200.92)%200%25%2C%20rgba(255%2C%20240%2C%20235%2C%200.75)%2060%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20bottom-0%20left-0%20right-0%20px-2.5%20pb-2.5%20pt-6%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[4]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$32.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$32.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1068,
+        "top": 1097,
+        "height": 28,
+        "width": 230
+      },
+      "snippet": "<div class=\"flex items-end justify-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2432.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20items-end%20justify-between%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2432.900%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[4]/a[2]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[8]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1266,
+        "top": 1093,
+        "height": 22,
+        "width": 22
+      },
+      "snippet": "<svg stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"white\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"22\" width=\"22\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22white%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2222%5C%22%20width%3D%5C%2222%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[5]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1320,
+        "top": 865,
+        "height": 46,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute top-0 left-0 right-0 flex items-center justify-between px-2.5 pt-2.5 pb-2 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(rgba(255%2C%20255%2C%20255%2C%200.88)%200%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20top-0%20left-0%20right-0%20flex%20items-center%20justify-between%20px-2.5%20pt-2.5%20pb-2%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[5]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1532,
+        "top": 875,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<button aria-label=\"Agregar a favoritos\" class=\"pointer-events-auto p-1 rounded-full transition-colors hover:bg-unsafe-white/60 focus:outline-none focus:ring-2 focus:ring-primary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Agregar%20a%20favoritos%5C%22%20class%3D%5C%22pointer-events-auto%20p-1%20rounded-full%20transition-colors%20hover%3Abg-unsafe-white%2F60%20focus%3Aoutline-none%20focus%3Aring-2%20focus%3Aring-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[5]/div[2]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1320,
+        "top": 1037,
+        "height": 98,
+        "width": 250
+      },
+      "snippet": "<div style=\"background: linear-gradient(0deg, rgba(255, 235, 230, 0.92) 0%, rgba(255, 240, 235, 0.75) 60%, rgba(255, 255, 255, 0) 100%);\" class=\"absolute bottom-0 left-0 right-0 px-2.5 pb-2.5 pt-6 pointer-events-none\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22background%3A%20linear-gradient(0deg%2C%20rgba(255%2C%20235%2C%20230%2C%200.92)%200%25%2C%20rgba(255%2C%20240%2C%20235%2C%200.75)%2060%25%2C%20rgba(255%2C%20255%2C%20255%2C%200)%20100%25)%3B%5C%22%20class%3D%5C%22absolute%20bottom-0%20left-0%20right-0%20px-2.5%20pb-2.5%20pt-6%20pointer-events-none%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[5]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$29.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$29.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1330,
+        "top": 1097,
+        "height": 28,
+        "width": 230
+      },
+      "snippet": "<div class=\"flex items-end justify-between\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2429.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20items-end%20justify-between%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2429.900%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/section[1]/div[1]/div[3]/div[1]/div[5]/a[2]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/link[10]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1528,
+        "top": 1093,
+        "height": 22,
+        "width": 22
+      },
+      "snippet": "<svg stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"white\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"22\" width=\"22\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22white%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2222%5C%22%20width%3D%5C%2222%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 661,
+        "top": 1503,
+        "height": 17,
+        "width": 81
+      },
+      "snippet": "<a class=\"\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://tofuu.getjusto.com/buckets-prod%2FqnWobTwREDWC8sLsQ-JENOS_MENU_2026.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Fbuckets-prod%252FqnWobTwREDWC8sLsQ-JENOS_MENU_2026.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 661,
+        "top": 1503,
+        "height": 17,
+        "width": 81
+      },
+      "snippet": "<a class=\"\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://tofuu.getjusto.com/buckets-prod%2FqnWobTwREDWC8sLsQ-JENOS_MENU_2026.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Fbuckets-prod%252FqnWobTwREDWC8sLsQ-JENOS_MENU_2026.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 1419,
+        "height": 17,
+        "width": 69
+      },
+      "snippet": "<a rel=\"noreferrer\" href=\"https://www.instagram.com/jenospizza/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fjenospizza%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 1447,
+        "height": 17,
+        "width": 66
+      },
+      "snippet": "<a rel=\"noreferrer\" href=\"https://web.facebook.com/jenospizza?locale=es_LA\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fweb.facebook.com%2Fjenospizza%3Flocale%3Des_LA%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 1475,
+        "height": 17,
+        "width": 41
+      },
+      "snippet": "<a rel=\"noreferrer\" href=\"https://www.tiktok.com/@jenos.pizza?_t=8lfDtbDlpob&_r=1\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40jenos.pizza%3F_t%3D8lfDtbDlpob%26_r%3D1%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[12]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 889,
+        "top": 1662,
+        "height": 20,
+        "width": 143
+      },
+      "snippet": "<a class=\"inline-flex items-center justify-center space-x-2 text-sm\" rel=\"noreferrer\" target=\"_blank\" href=\"https://getjusto.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20justify-center%20space-x-2%20text-sm%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fgetjusto.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

@@ -1,0 +1,3029 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.fiberline.com.co/",
+  "titulo": "Inicio - FIBERLINE",
+  "elementos_dom": 927,
+  "fecha": "2026-12-05T16:51:46.965Z",
+  "conteos": {
+    "manual": 5,
+    "potentialviolation": 36,
+    "recommendation": 3,
+    "violation": 48,
+    "potentialrecommendation": 3
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style id=\"wp-img-auto-sizes-contain-inline-css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20id%3D%5C%22wp-img-auto-sizes-contain-inline-css%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[10]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 10,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://www.fiberline.com.co/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.13.0\" id=\"astra-theme-css-css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fwp-content%2Fthemes%2Fastra%2Fassets%2Fcss%2Fminified%2Fmain.min.css%3Fver%3D4.13.0%5C%22%20id%3D%5C%22astra-theme-css-css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'region' is not a widget role",
+      "messageArgs": [
+        "region"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 965,
+        "height": 115,
+        "width": 1920
+      },
+      "snippet": "<div role=\"region\" aria-label=\"We value your privacy\" tabindex=\"0\" class=\"cky-consent-container cky-banner-bottom\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'region'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20role%3D%5C%22region%5C%22%20aria-label%3D%5C%22We%20value%20your%20privacy%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22cky-consent-container%20cky-banner-bottom%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22region%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/region[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'We value your privacy' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "We value your privacy"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 25,
+        "top": 983,
+        "height": 24,
+        "width": 1870
+      },
+      "snippet": "<p style=\"color:#212121\" data-cky-tag=\"title\" aria-level=\"1\" role=\"heading\" class=\"cky-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'We%20value%20your%20privacy'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%20style%3D%5C%22color%3A%23212121%5C%22%20data-cky-tag%3D%5C%22title%5C%22%20aria-level%3D%5C%221%5C%22%20role%3D%5C%22heading%5C%22%20class%3D%5C%22cky-title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22We%20value%20your%20privacy%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/region[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1526,
+        "top": 1019,
+        "height": 44,
+        "width": 124
+      },
+      "snippet": "<button style=\"color:#1863DC;background-color:transparent;border-color:#1863DC\" data-cky-tag=\"settings-button\" aria-label=\"Customise\" class=\"cky-btn cky-btn-customize\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%231863DC%3Bbackground-color%3Atransparent%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22settings-button%5C%22%20aria-label%3D%5C%22Customise%5C%22%20class%3D%5C%22cky-btn%20cky-btn-customize%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/region[1]/button[1]"
+      },
+      "ruleTime": 50,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1526,
+        "top": 1019,
+        "height": 44,
+        "width": 124
+      },
+      "snippet": "<button style=\"color:#1863DC;background-color:transparent;border-color:#1863DC\" data-cky-tag=\"settings-button\" aria-label=\"Customise\" class=\"cky-btn cky-btn-customize\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%231863DC%3Bbackground-color%3Atransparent%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22settings-button%5C%22%20aria-label%3D%5C%22Customise%5C%22%20class%3D%5C%22cky-btn%20cky-btn-customize%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/region[1]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1657,
+        "top": 1019,
+        "height": 44,
+        "width": 114
+      },
+      "snippet": "<button style=\"color:#1863DC;background-color:transparent;border-color:#1863DC\" data-cky-tag=\"reject-button\" aria-label=\"Reject All\" class=\"cky-btn cky-btn-reject\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%231863DC%3Bbackground-color%3Atransparent%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22reject-button%5C%22%20aria-label%3D%5C%22Reject%20All%5C%22%20class%3D%5C%22cky-btn%20cky-btn-reject%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/region[1]/button[2]"
+      },
+      "ruleTime": 50,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1657,
+        "top": 1019,
+        "height": 44,
+        "width": 114
+      },
+      "snippet": "<button style=\"color:#1863DC;background-color:transparent;border-color:#1863DC\" data-cky-tag=\"reject-button\" aria-label=\"Reject All\" class=\"cky-btn cky-btn-reject\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%231863DC%3Bbackground-color%3Atransparent%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22reject-button%5C%22%20aria-label%3D%5C%22Reject%20All%5C%22%20class%3D%5C%22cky-btn%20cky-btn-reject%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/region[1]/button[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1779,
+        "top": 1019,
+        "height": 44,
+        "width": 117
+      },
+      "snippet": "<button style=\"color:#FFFFFF;background-color:#1863DC;border-color:#1863DC\" data-cky-tag=\"accept-button\" aria-label=\"Accept All\" class=\"cky-btn cky-btn-accept\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%23FFFFFF%3Bbackground-color%3A%231863DC%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22accept-button%5C%22%20aria-label%3D%5C%22Accept%20All%5C%22%20class%3D%5C%22cky-btn%20cky-btn-accept%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/region[1]/button[3]"
+      },
+      "ruleTime": 49,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1779,
+        "top": 1019,
+        "height": 44,
+        "width": 117
+      },
+      "snippet": "<button style=\"color:#FFFFFF;background-color:#1863DC;border-color:#1863DC\" data-cky-tag=\"accept-button\" aria-label=\"Accept All\" class=\"cky-btn cky-btn-accept\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22color%3A%23FFFFFF%3Bbackground-color%3A%231863DC%3Bborder-color%3A%231863DC%5C%22%20data-cky-tag%3D%5C%22accept-button%5C%22%20aria-label%3D%5C%22Accept%20All%5C%22%20class%3D%5C%22cky-btn%20cky-btn-accept%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 44,
+        "height": 19,
+        "width": 120
+      },
+      "snippet": "<a aria-label=\"FIBERLINE\" itemprop=\"url\" rel=\"home\" class=\"custom-logo-link transparent-custom-logo\" href=\"https://www.fiberline.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22FIBERLINE%5C%22%20itemprop%3D%5C%22url%5C%22%20rel%3D%5C%22home%5C%22%20class%3D%5C%22custom-logo-link%20transparent-custom-logo%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 652,
+        "top": 15,
+        "height": 80,
+        "width": 73
+      },
+      "snippet": "<a class=\"menu-link\" aria-current=\"page\" href=\"https://www.fiberline.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20aria-current%3D%5C%22page%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.71 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.71",
+        16,
+        400,
+        "#f3faf6",
+        "#a7c5d7",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 652,
+        "top": 15,
+        "height": 80,
+        "width": 73
+      },
+      "snippet": "<a class=\"menu-link\" aria-current=\"page\" href=\"https://www.fiberline.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.71%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20aria-current%3D%5C%22page%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.71%22%2C16%2C400%2C%22%23f3faf6%22%2C%22%23a7c5d7%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 725,
+        "top": 15,
+        "height": 80,
+        "width": 98
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/about/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fabout%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.41",
+        16,
+        400,
+        "#ffffff",
+        "#d5dada",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 725,
+        "top": 15,
+        "height": 80,
+        "width": 98
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/about/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fabout%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23d5dada%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 823,
+        "top": 15,
+        "height": 80,
+        "width": 81
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/services/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fservices%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.41",
+        16,
+        400,
+        "#ffffff",
+        "#d5dada",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 823,
+        "top": 15,
+        "height": 80,
+        "width": 81
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/services/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fservices%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23d5dada%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 903,
+        "top": 15,
+        "height": 80,
+        "width": 105
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/projects/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fprojects%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.41",
+        16,
+        400,
+        "#ffffff",
+        "#d5dada",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 903,
+        "top": 15,
+        "height": 80,
+        "width": 105
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/projects/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fprojects%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23d5dada%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 15,
+        "height": 80,
+        "width": 152
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/contact/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fcontact%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.41",
+        16,
+        400,
+        "#ffffff",
+        "#d5dada",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 15,
+        "height": 80,
+        "width": 152
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/contact/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fcontact%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23d5dada%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1160,
+        "top": 15,
+        "height": 80,
+        "width": 109
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/normativa/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fnormativa%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/nav[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.41 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "1.41",
+        16,
+        400,
+        "#ffffff",
+        "#d5dada",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1160,
+        "top": 15,
+        "height": 80,
+        "width": 109
+      },
+      "snippet": "<a class=\"menu-link\" href=\"https://www.fiberline.com.co/normativa/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22menu-link%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fnormativa%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.41%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23d5dada%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1355,
+        "top": 28,
+        "height": 55,
+        "width": 206
+      },
+      "snippet": "<a aria-label=\"TEST DE VELOCIDAD\" role=\"button\" target=\"_self\" href=\"https://www.speedtest.net/es\" class=\"ast-custom-button-link\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22TEST%20DE%20VELOCIDAD%5C%22%20role%3D%5C%22button%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.speedtest.net%2Fes%5C%22%20class%3D%5C%22ast-custom-button-link%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/a[1]/div[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'TEST DE VELOCIDAD' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "TEST DE VELOCIDAD"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1355,
+        "top": 28,
+        "height": 55,
+        "width": 206
+      },
+      "snippet": "<div class=\"ast-custom-button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'TEST%20DE%20VELOCIDAD'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22ast-custom-button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22TEST%20DE%20VELOCIDAD%22%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<div data-settings=\"{\"background_background\":\"classic\",\"shape_divider_bottom\":\"mountains\"}\" data-e-type=\"container\" data-element_type=\"container\" data-id=\"3c4bd21\" class=\"elementor-element elementor-element-3c4bd21 e-flex e-con-boxed e-con e-parent e-lazyloaded\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20data-settings%3D%5C%22%7B%5C%22background_background%5C%22%3A%5C%22classic%5C%22%2C%5C%22shape_divider_bottom%5C%22%3A%5C%22mountains%5C%22%7D%5C%22%20data-e-type%3D%5C%22container%5C%22%20data-element_type%3D%5C%22container%5C%22%20data-id%3D%5C%223c4bd21%5C%22%20class%3D%5C%22elementor-element%20elementor-element-3c4bd21%20e-flex%20e-con-boxed%20e-con%20e-parent%20e-lazyloaded%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 54px and weight of 600",
+      "messageArgs": [
+        "1.00",
+        54,
+        600
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 260,
+        "top": 402,
+        "height": 130,
+        "width": 772
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2054px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C54%2C600%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 27px and weight of 400",
+      "messageArgs": [
+        "1.00",
+        27,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 230,
+        "top": 550,
+        "height": 90,
+        "width": 745
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2027px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C27%2C400%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 240,
+        "top": 740,
+        "height": 50,
+        "width": 173
+      },
+      "snippet": "<a href=\"https://api.whatsapp.com/send/?phone=573123912562&text=Hola%2C+estoy+interesado+en+contratar+Internet+Fibra+%C3%93ptica.+%C2%BFMe+puedes+dar+informaci%C3%B3n+de+planes+y+cobertura%3F&type=phone_number&app_absent=0\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%2F%3Fphone%3D573123912562%26text%3DHola%252C%2Bestoy%2Binteresado%2Ben%2Bcontratar%2BInternet%2BFibra%2B%25C3%2593ptica.%2B%25C2%25BFMe%2Bpuedes%2Bdar%2Binformaci%25C3%25B3n%2Bde%2Bplanes%2By%2Bcobertura%253F%26type%3Dphone_number%26app_absent%3D0%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[1]/span[1]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "2.07",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 293,
+        "top": 753,
+        "height": 24,
+        "width": 90
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.07%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[2]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 469,
+        "top": 740,
+        "height": 54,
+        "width": 163
+      },
+      "snippet": "<a href=\"https://www.fiberline.com.co/services/\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fservices%2F%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 18px and weight of 700",
+      "messageArgs": [
+        "1.00",
+        18,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 501,
+        "top": 755,
+        "height": 24,
+        "width": 99
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C18%2C700%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 390,
+        "top": 1090,
+        "height": 887,
+        "width": 1140
+      },
+      "snippet": "<section class=\"flw-about\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Csection%20class%3D%5C%22flw-about%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 11px and weight of 700",
+      "messageArgs": [
+        "3.05",
+        11,
+        700
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 963,
+        "top": 1166,
+        "height": 33,
+        "width": 174
+      },
+      "snippet": "<span class=\"flw-about__tag\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22flw-about__tag%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.05%22%2C11%2C700%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 981,
+        "top": 1178,
+        "height": 8,
+        "width": 8
+      },
+      "snippet": "<svg fill=\"currentColor\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22currentColor%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/ul[1]/li[1]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 988,
+        "top": 1532,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"#1e88e5\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22%231e88e5%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/ul[1]/li[2]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[2]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 988,
+        "top": 1597,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"#1e88e5\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22%231e88e5%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/ul[1]/li[3]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[3]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 988,
+        "top": 1663,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"#1e88e5\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22%231e88e5%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 963,
+        "top": 1853,
+        "height": 49,
+        "width": 196
+      },
+      "snippet": "<a class=\"flw-about__btn flw-about__btn--primary\" href=\"https://www.fiberline.com.co/about/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flw-about__btn%20flw-about__btn--primary%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fabout%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 12.5px and weight of 800",
+      "messageArgs": [
+        "3.68",
+        12.5,
+        800
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 963,
+        "top": 1853,
+        "height": 49,
+        "width": 196
+      },
+      "snippet": "<a class=\"flw-about__btn flw-about__btn--primary\" href=\"https://www.fiberline.com.co/about/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012.5px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22flw-about__btn%20flw-about__btn--primary%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fabout%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.68%22%2C12.5%2C800%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[2]/a[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1117,
+        "top": 1869,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[3]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1987,
+        "height": 406,
+        "width": 1920
+      },
+      "snippet": "<div data-settings=\"{\"background_background\":\"classic\",\"shape_divider_top\":\"mountains\"}\" data-e-type=\"container\" data-element_type=\"container\" data-id=\"fcc24f4\" class=\"elementor-element elementor-element-fcc24f4 e-flex e-con-boxed e-con e-parent\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20data-settings%3D%5C%22%7B%5C%22background_background%5C%22%3A%5C%22classic%5C%22%2C%5C%22shape_divider_top%5C%22%3A%5C%22mountains%5C%22%7D%5C%22%20data-e-type%3D%5C%22container%5C%22%20data-element_type%3D%5C%22container%5C%22%20data-id%3D%5C%22fcc24f4%5C%22%20class%3D%5C%22elementor-element%20elementor-element-fcc24f4%20e-flex%20e-con-boxed%20e-con%20e-parent%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.06 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 700",
+      "messageArgs": [
+        "3.06",
+        11,
+        700,
+        "#1e88e5",
+        "#dfecf9",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 881,
+        "top": 2733,
+        "height": 31,
+        "width": 160
+      },
+      "snippet": "<span class=\"fls-zonas__tag\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zonas__tag%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.06%22%2C11%2C700%2C%22%231e88e5%22%2C%22%23dfecf9%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 2899,
+        "height": 553,
+        "width": 535
+      },
+      "snippet": "<a class=\"fls-zona fls-zona--bogota\" rel=\"noopener\" target=\"_blank\" href=\"https://www.fiberline.com.co/services/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22fls-zona%20fls-zona--bogota%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fservices%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/graphics-document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 2899,
+        "height": 553,
+        "width": 535
+      },
+      "snippet": "<svg preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20preserveAspectRatio%3D%5C%22xMidYMid%20slice%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20viewBox%3D%5C%220%200%20400%20400%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/graphics-document[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 462,
+        "top": 2954,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<svg stroke-width=\"0.5\" stroke=\"#fff\" fill=\"#fff\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-width%3D%5C%220.5%5C%22%20stroke%3D%5C%22%23fff%5C%22%20fill%3D%5C%22%23fff%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.86 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 700",
+      "messageArgs": [
+        "1.86",
+        11,
+        700,
+        "#4fc3f7",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 442,
+        "top": 3030,
+        "height": 19,
+        "width": 168
+      },
+      "snippet": "<span class=\"fls-zona__location\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.86%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__location%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.86%22%2C11%2C700%2C%22%234fc3f7%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/graphics-document[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 442,
+        "top": 3033,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<svg fill=\"currentColor\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22currentColor%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 36px and weight of 800",
+      "messageArgs": [
+        "1.07",
+        36,
+        800
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 442,
+        "top": 3056,
+        "height": 36,
+        "width": 471
+      },
+      "snippet": "<h3 class=\"fls-zona__city\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2036px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Ch3%20class%3D%5C%22fls-zona__city%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.07%22%2C36%2C800%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 13.5px and weight of 400",
+      "messageArgs": [
+        "1.06",
+        13.5,
+        400,
+        "#fdfefe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 442,
+        "top": 3106,
+        "height": 44,
+        "width": 471
+      },
+      "snippet": "<p class=\"fls-zona__description\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013.5px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22fls-zona__description%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C13.5%2C400%2C%22%23fdfefe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.86 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.86",
+        22,
+        800,
+        "#4fc3f7",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 442,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.86%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.86%22%2C22%2C800%2C%22%234fc3f7%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[1]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 470,
+        "top": 3222,
+        "height": 14,
+        "width": 94
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.86 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.86",
+        22,
+        800,
+        "#4fc3f7",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 604,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.86%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.86%22%2C22%2C800%2C%22%234fc3f7%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[2]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 649,
+        "top": 3222,
+        "height": 14,
+        "width": 59
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[3]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.86 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.86",
+        22,
+        800,
+        "#4fc3f7",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 766,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.86%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.86%22%2C22%2C800%2C%22%234fc3f7%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[1]/div[3]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 810,
+        "top": 3222,
+        "height": 14,
+        "width": 61
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 10px and weight of 700",
+      "messageArgs": [
+        "1.12",
+        10,
+        700,
+        "#f4fafe",
+        "#dbeffa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 459,
+        "top": 3301,
+        "height": 17,
+        "width": 36
+      },
+      "snippet": "<span class=\"fls-zona__price-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C10%2C700%2C%22%23f4fafe%22%2C%22%23dbeffa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[2]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.18 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.18",
+        22,
+        800,
+        "#ffffff",
+        "#dbeffa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 501,
+        "top": 3291,
+        "height": 37,
+        "width": 91
+      },
+      "snippet": "<span class=\"fls-zona__price-amount\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.18%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-amount%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.18%22%2C22%2C800%2C%22%23ffffff%22%2C%22%23dbeffa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[2]/div[2]/span[3]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 500",
+      "messageArgs": [
+        "1.12",
+        12,
+        500,
+        "#f4fafe",
+        "#dbeffa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 598,
+        "top": 3304,
+        "height": 20,
+        "width": 28
+      },
+      "snippet": "<span class=\"fls-zona__price-period\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-period%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C12%2C500%2C%22%23f4fafe%22%2C%22%23dbeffa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[1]/div[2]/div[3]/span[2]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]/graphics-document[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 869,
+        "top": 3384,
+        "height": 14,
+        "width": 14
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 2899,
+        "height": 553,
+        "width": 535
+      },
+      "snippet": "<a class=\"fls-zona fls-zona--aguadedios\" rel=\"noopener\" target=\"_blank\" href=\"https://www.fiberline.com.co/services/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22fls-zona%20fls-zona--aguadedios%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.fiberline.com.co%2Fservices%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 975,
+        "top": 2899,
+        "height": 553,
+        "width": 535
+      },
+      "snippet": "<svg preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20preserveAspectRatio%3D%5C%22xMidYMid%20slice%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20viewBox%3D%5C%220%200%20400%20400%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/graphics-document[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1027,
+        "top": 2954,
+        "height": 30,
+        "width": 30
+      },
+      "snippet": "<svg stroke-width=\"0.5\" stroke=\"#fff\" fill=\"#fff\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-width%3D%5C%220.5%5C%22%20stroke%3D%5C%22%23fff%5C%22%20fill%3D%5C%22%23fff%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.31 with its background is less than the WCAG AA minimum requirements for text of size 11px and weight of 700",
+      "messageArgs": [
+        "1.31",
+        11,
+        700,
+        "#86efac",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1007,
+        "top": 3030,
+        "height": 19,
+        "width": 128
+      },
+      "snippet": "<span class=\"fls-zona__location fls-zona__location--green\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.31%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2011px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__location%20fls-zona__location--green%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.31%22%2C11%2C700%2C%22%2386efac%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/span[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/graphics-document[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1007,
+        "top": 3033,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<svg fill=\"currentColor\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22currentColor%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_text_shadow",
+      "message": "Verify the contrast ratio of the text with shadow meets the WCAG AA minimum requirements for text of size 36px and weight of 800",
+      "messageArgs": [
+        "1.07",
+        36,
+        800
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1007,
+        "top": 3056,
+        "height": 36,
+        "width": 471
+      },
+      "snippet": "<h3 class=\"fls-zona__city fls-zona__city--green\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20with%20shadow%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2036px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Ch3%20class%3D%5C%22fls-zona__city%20fls-zona__city--green%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_text_shadow%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.07%22%2C36%2C800%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 13.5px and weight of 400",
+      "messageArgs": [
+        "1.06",
+        13.5,
+        400,
+        "#fdfefe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1007,
+        "top": 3106,
+        "height": 44,
+        "width": 471
+      },
+      "snippet": "<p class=\"fls-zona__description\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013.5px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22fls-zona__description%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C13.5%2C400%2C%22%23fdfefe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.31 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.31",
+        22,
+        800,
+        "#86efac",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1007,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num fls-zona__stat-num--green\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.31%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%20fls-zona__stat-num--green%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.31%22%2C22%2C800%2C%22%2386efac%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[1]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1035,
+        "top": 3222,
+        "height": 14,
+        "width": 94
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.31 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.31",
+        22,
+        800,
+        "#86efac",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1169,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num fls-zona__stat-num--green\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.31%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%20fls-zona__stat-num--green%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.31%22%2C22%2C800%2C%22%2386efac%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[2]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1222,
+        "top": 3222,
+        "height": 14,
+        "width": 43
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[3]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.31 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.31",
+        22,
+        800,
+        "#86efac",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1331,
+        "top": 3188,
+        "height": 22,
+        "width": 148
+      },
+      "snippet": "<span class=\"fls-zona__stat-num fls-zona__stat-num--green\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.31%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-num%20fls-zona__stat-num--green%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.31%22%2C22%2C800%2C%22%2386efac%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[1]/div[3]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.06 with its background is less than the WCAG AA minimum requirements for text of size 10.5px and weight of 600",
+      "messageArgs": [
+        "1.06",
+        10.5,
+        600,
+        "#fcfdfe",
+        "#f4f7fb",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1375,
+        "top": 3222,
+        "height": 14,
+        "width": 61
+      },
+      "snippet": "<span class=\"fls-zona__stat-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.06%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010.5px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__stat-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.06%22%2C10.5%2C600%2C%22%23fcfdfe%22%2C%22%23f4f7fb%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.09 with its background is less than the WCAG AA minimum requirements for text of size 10px and weight of 700",
+      "messageArgs": [
+        "1.09",
+        10,
+        700,
+        "#f7fcfa",
+        "#e4f6ef",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1024,
+        "top": 3301,
+        "height": 17,
+        "width": 36
+      },
+      "snippet": "<span class=\"fls-zona__price-label\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.09%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2010px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-label%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.09%22%2C10%2C700%2C%22%23f7fcfa%22%2C%22%23e4f6ef%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[2]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.12 with its background is less than the WCAG AA minimum requirements for text of size 22px and weight of 800",
+      "messageArgs": [
+        "1.12",
+        22,
+        800,
+        "#ffffff",
+        "#e4f6ef",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1066,
+        "top": 3291,
+        "height": 37,
+        "width": 91
+      },
+      "snippet": "<span class=\"fls-zona__price-amount\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.12%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2022px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-amount%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.12%22%2C22%2C800%2C%22%23ffffff%22%2C%22%23e4f6ef%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[2]/div[2]/span[3]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.09 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 500",
+      "messageArgs": [
+        "1.09",
+        12,
+        500,
+        "#f7fcfa",
+        "#e4f6ef",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 3304,
+        "height": 20,
+        "width": 28
+      },
+      "snippet": "<span class=\"fls-zona__price-period\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.09%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22fls-zona__price-period%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.09%22%2C12%2C500%2C%22%23f7fcfa%22%2C%22%23e4f6ef%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/a[2]/div[2]/div[3]/span[2]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]/graphics-document[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1434,
+        "top": 3384,
+        "height": 14,
+        "width": 14
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2.5\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222.5%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/section[1]/div[1]/p[1]/svg[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[12]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 676,
+        "top": 3498,
+        "height": 18,
+        "width": 18
+      },
+      "snippet": "<svg stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"#1e88e5\" fill=\"none\" viewBox=\"0 0 24 24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22%231e88e5%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[11]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        54,
+        600,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 3652,
+        "height": 65,
+        "width": 530
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C54%2C600%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[2]/div[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[13]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 410,
+        "top": 3752,
+        "height": 27,
+        "width": 530
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/h6[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[12]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.81 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 600",
+      "messageArgs": [
+        "1.81",
+        18,
+        600,
+        "#e3bd2c",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 507,
+        "top": 3909,
+        "height": 22,
+        "width": 72
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.81%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.81%22%2C18%2C600%2C%22%23e3bd2c%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[14]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 430,
+        "top": 3952,
+        "height": 132,
+        "width": 225
+      },
+      "snippet": "<p class=\"elementor-icon-box-description\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-description%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[2]/h6[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[13]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.81 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 600",
+      "messageArgs": [
+        "1.81",
+        18,
+        600,
+        "#e3bd2c",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 746,
+        "top": 3909,
+        "height": 22,
+        "width": 124
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.81%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.81%22%2C18%2C600%2C%22%23e3bd2c%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[15]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        16,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 695,
+        "top": 3952,
+        "height": 106,
+        "width": 225
+      },
+      "snippet": "<p class=\"elementor-icon-box-description\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-description%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C16%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        13.5,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 472,
+        "top": 4968,
+        "height": 44,
+        "width": 669
+      },
+      "snippet": "<div class=\"fiber-denuncia__copy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22fiber-denuncia__copy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C13.5%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/strong[1]",
+        "aria": "/document[1]/main[1]/article[1]/region[1]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        14.5,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 472,
+        "top": 4968,
+        "height": 22,
+        "width": 669
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C14.5%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/region[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1297,
+        "top": 4968,
+        "height": 45,
+        "width": 210
+      },
+      "snippet": "<a aria-label=\"Denunciar contenido en la plataforma MASI del MinTIC (abre en pestaña nueva)\" rel=\"noopener\" target=\"_blank\" href=\"https://www.mintic.gov.co/portal/inicio/Micrositios/Promocion-y-Prevencion/Denuncias-MASI/\" class=\"fiber-denuncia__btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Denunciar%20contenido%20en%20la%20plataforma%20MASI%20del%20MinTIC%20(abre%20en%20pesta%C3%B1a%20nueva)%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mintic.gov.co%2Fportal%2Finicio%2FMicrositios%2FPromocion-y-Prevencion%2FDenuncias-MASI%2F%5C%22%20class%3D%5C%22fiber-denuncia__btn%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/region[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1297,
+        "top": 4968,
+        "height": 45,
+        "width": 210
+      },
+      "snippet": "<a aria-label=\"Denunciar contenido en la plataforma MASI del MinTIC (abre en pestaña nueva)\" rel=\"noopener\" target=\"_blank\" href=\"https://www.mintic.gov.co/portal/inicio/Micrositios/Promocion-y-Prevencion/Denuncias-MASI/\" class=\"fiber-denuncia__btn\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Denunciar%20contenido%20en%20la%20plataforma%20MASI%20del%20MinTIC%20(abre%20en%20pesta%C3%B1a%20nueva)%5C%22%20rel%3D%5C%22noopener%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mintic.gov.co%2Fportal%2Finicio%2FMicrositios%2FPromocion-y-Prevencion%2FDenuncias-MASI%2F%5C%22%20class%3D%5C%22fiber-denuncia__btn%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/footer[1]/div[1]/div[1]/div[1]/div[1]/aside[1]/section[1]/figure[1]",
+        "aria": "/document[1]/contentinfo[1]/region[1]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 5118,
+        "height": 137,
+        "width": 206
+      },
+      "snippet": "<figure class=\"wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wp-block-gallery%20has-nested-images%20columns-default%20is-cropped%20wp-block-gallery-1%20is-layout-flex%20wp-block-gallery-is-layout-flex%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[5]/footer[1]/div[1]/div[1]/div[1]/div[1]/aside[1]/section[1]/figure[1]/figure[1]",
+        "aria": "/document[1]/contentinfo[1]/region[1]/figure[1]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 360,
+        "top": 5118,
+        "height": 137,
+        "width": 206
+      },
+      "snippet": "<figure class=\"wp-block-image size-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wp-block-image%20size-full%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/div[2]/div[1]/h3[1]",
+        "aria": "/document[1]/dialog[2]/heading[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        20,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1944,
+        "top": 27,
+        "height": 26,
+        "width": 180
+      },
+      "snippet": "<h3 id=\"power-coupons-drawer-heading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch3%20id%3D%5C%22power-coupons-drawer-heading%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C20%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_hidden_nontabbable",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/dialog[2]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element \"button\" should not be focusable within the subtree of an element with an 'aria-hidden' attribute with value 'true'",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2221,
+        "top": 20,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Close coupon drawer\" class=\"power-coupons-drawer-close\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_hidden_nontabbable.html#%7B%22message%22%3A%22Element%20%5C%22button%5C%22%20should%20not%20be%20focusable%20within%20the%20subtree%20of%20an%20element%20with%20an%20'aria-hidden'%20attribute%20with%20value%20'true'%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Close%20coupon%20drawer%5C%22%20class%3D%5C%22power-coupons-drawer-close%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_hidden_nontabbable%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/div[2]/div[1]/button[1]",
+        "aria": "/document[1]/dialog[2]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2221,
+        "top": 20,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button aria-label=\"Close coupon drawer\" class=\"power-coupons-drawer-close\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Close%20coupon%20drawer%5C%22%20class%3D%5C%22power-coupons-drawer-close%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[6]/div[2]/div[2]/div[1]/p[1]",
+        "aria": "/document[1]/dialog[2]/region[1]/status[1]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        14,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2045,
+        "top": 229,
+        "height": 24,
+        "width": 117
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C14%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[8]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/graphics-document[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 15,
+        "top": 1015,
+        "height": 50,
+        "width": 50
+      },
+      "snippet": "<svg viewBox=\"0 0 1219.547 1225.016\" height=\"50px\" width=\"50px\" style=\"pointer-events:none; display:block; height:50px; width:50px;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20viewBox%3D%5C%220%200%201219.547%201225.016%5C%22%20height%3D%5C%2250px%5C%22%20width%3D%5C%2250px%5C%22%20style%3D%5C%22pointer-events%3Anone%3B%20display%3Ablock%3B%20height%3A50px%3B%20width%3A50px%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

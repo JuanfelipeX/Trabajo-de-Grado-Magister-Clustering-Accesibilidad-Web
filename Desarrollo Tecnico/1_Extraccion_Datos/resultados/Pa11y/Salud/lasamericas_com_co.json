@@ -1,0 +1,278 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Las Americas Auna",
+  "url_final": "https://www.lasamericas.com.co/es-es/",
+  "fecha": "2026-12-05T16:55:54.681Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form method=\"post\" action=\"/es-es/\" id=\"Form\" enctype=\"multipart/form-data\">\n<div class=\"aspNetHidden\">\n<in...</form>",
+      "selector": "#Form",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/\"></a>",
+      "selector": "#logo > a:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<select onchange=\"location=this.options[this.selectedIndex].value;\">\n                              ...</select>",
+      "selector": "#transversal > div:nth-child(1) > select",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<select onchange=\"location=this.options[this.selectedIndex].value;\">\n                              ...</select>",
+      "selector": "#transversal > div:nth-child(1) > select",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.74:1. Recommendation:  change text colour to #383838.",
+      "context": "<option value=\"\">Español</option>",
+      "selector": "#transversal > div:nth-child(1) > select > option:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.74:1. Recommendation:  change text colour to #383838.",
+      "context": "<option value=\"/eng/\">Inglés</option>",
+      "selector": "#transversal > div:nth-child(1) > select > option:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a href=\"/contactenos\" class=\"contactUs\">Contáctenos</a>",
+      "selector": "#transversal > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.6:1. Recommendation:  change background to #008296.",
+      "context": "<a href=\"javascript:void(0);\" class=\"ourCompanies\">Nuestras empresas</a>",
+      "selector": "#transversal > div:nth-child(3) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a class=\"searchBtn visible\" href=\"javascript:void(0);\"></a>",
+      "selector": "#search > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.EmptyNoId",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with no link content and no name and/or ID attribute.",
+      "context": "<a class=\"dnnSearchBoxClearText\" title=\"Clear search text\"></a>",
+      "selector": "#dnn_buscador_ClassicSearch > span > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h2></h2>",
+      "selector": "#dnn_ctr440_HtmlModule_lblContent > h2",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a href=\"https://www.youtube.com/user/canallasamericastv/videos?view_as=subscriber\" class=\"button\" target=\"_blank\">Ingresar a Las Américas TV</a>",
+      "selector": "#dnn_ctr443_HtmlModule_lblContent > p:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a class=\"button\" href=\"https://www.youtube.com/channel/UCOWLmeHBoFNmnPEj_Vd5a5w\" target=\"_blank\" style=\"font-family: inherit; font-weight: bold; font-size: 13px; text-align: center; width: 100%;\">Las Américas TV</a>",
+      "selector": "#dnn_ctr447_HtmlModule_lblContent > p > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a class=\"button\" href=\"/Blog-Auna\" target=\"_blank\" style=\"font-family: inherit; font-size: 13px; font-weight: bold; text-align: center; width: 100%;\">Blog Auna</a>",
+      "selector": "#dnn_ctr448_HtmlModule_lblContent > p > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a class=\"button\" href=\"https://agendamientoweblasamericasauna.com.co/paciente\" target=\"_blank\" style=\"font-family: inherit; font-size: 13px; font-weight: bold; text-align: center; width: 100%;\">Directorio médico</a>",
+      "selector": "#dnn_ctr449_HtmlModule_lblContent > p > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.64:1. Recommendation:  change background to #6f7d00.",
+      "context": "<a class=\"button\" href=\"/oficina-internacional\" target=\"_blank\" style=\"font-family: inherit; font-size: 13px; font-weight: bold; text-align: center; width: 100%;\">Pacientes internacionales</a>",
+      "selector": "#dnn_ctr450_HtmlModule_lblContent > p > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://conexionlasamericas.com/2021/suscribe.html \" target=\"_blank\"><img alt=\"\" src=\"/portals/0/Ima...</a>",
+      "selector": "#dnn_ctr4991_HtmlModule_lblContent > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"/politica-de-tratamiento-de-datos-personales\" target=\"_blank\"><img alt=\"\" src=\"/portals/4/Ima...</a>",
+      "selector": "#dnn_ctr451_HtmlModule_lblContent > p > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"https://www.supersalud.gov.co/es-co/Paginas/Home.aspx\" target=\"_blank\">\n                        <img s...</a>",
+      "selector": "#Form > footer > div:nth-child(2) > div > div:nth-child(3) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+      "context": "<img src=\"/Portals/0/Images/Footer/Potenciador-Salud.png\">",
+      "selector": "#Form > footer > div:nth-child(2) > div > div:nth-child(3) > img",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.6:1. Recommendation:  change background to #008296.",
+      "context": "<span style=\"color: #ffffff;\">Promotora Médica Las Américas S...</span>",
+      "selector": "#dnn_ctr431_HtmlModule_lblContent > p:nth-child(3) > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.6:1. Recommendation:  change background to #008296.",
+      "context": "<span style=\"color: #ffffff;\">Nit:&nbsp;800067065-9</span>",
+      "selector": "#dnn_ctr431_HtmlModule_lblContent > p:nth-child(4) > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.6:1. Recommendation:  change background to #008296.",
+      "context": "<span style=\"color: #ffffff;\">Diagonal 75B N. 2A-80/140 Fijo ...</span>",
+      "selector": "#dnn_ctr431_HtmlModule_lblContent > p:nth-child(5) > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.59:1. Recommendation:  change background to #005e6c.",
+      "context": "<a href=\"/contactenos\">Peticiones y reclamos</a>",
+      "selector": "#dnn_ctr432_HtmlModule_lblContent > ul > li:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.59:1. Recommendation:  change background to #005e6c.",
+      "context": "<a href=\"/mapa-del-sitio\">Mapa del sitio</a>",
+      "selector": "#dnn_ctr432_HtmlModule_lblContent > ul > li:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.59:1. Recommendation:  change background to #005e6c.",
+      "context": "<a href=\"/terminos-y-condiciones\">Términos y condiciones</a>",
+      "selector": "#dnn_ctr432_HtmlModule_lblContent > ul > li:nth-child(3) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.59:1. Recommendation:  change background to #005e6c.",
+      "context": "<a href=\"/es-es/trabaje-con-nosotros/envie-su-hoja-de-vida\" target=\"_blank\">Trabaja con nosotros</a>",
+      "selector": "#dnn_ctr432_HtmlModule_lblContent > ul > li:nth-child(4) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

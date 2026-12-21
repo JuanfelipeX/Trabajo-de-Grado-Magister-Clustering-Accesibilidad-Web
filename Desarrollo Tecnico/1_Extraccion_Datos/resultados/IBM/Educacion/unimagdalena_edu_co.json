@@ -1,0 +1,3770 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://unimagdalena.edu.co/",
+  "titulo": "Universidad del Magdalena",
+  "elementos_dom": 729,
+  "fecha": "2026-12-05T18:06:17.845Z",
+  "conteos": {
+    "manual": 15,
+    "potentialviolation": 47,
+    "potentialrecommendation": 55,
+    "violation": 12,
+    "recommendation": 1
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[6]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link rel=\"stylesheet\" href=\"https://cdn.unimagdalena.edu.co/code/css/normalize.min.css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20rel%3D%5C%22stylesheet%5C%22%20href%3D%5C%22https%3A%2F%2Fcdn.unimagdalena.edu.co%2Fcode%2Fcss%2Fnormalize.min.css%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[7]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 4,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link crossorigin=\"anonymous\" integrity=\"sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh\" href=\"https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20crossorigin%3D%5C%22anonymous%5C%22%20integrity%3D%5C%22sha384-Vkoo8x4CGsO3%2BHhxv8T%2FQ5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh%5C%22%20href%3D%5C%22https%3A%2F%2Fstackpath.bootstrapcdn.com%2Fbootstrap%2F4.4.1%2Fcss%2Fbootstrap.min.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[2]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 555,
+        "top": 3,
+        "height": 23,
+        "width": 114
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener noreferrer\" title=\"Ir a GOV.CO\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20title%3D%5C%22Ir%20a%20GOV.CO%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[2]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 555,
+        "top": 3,
+        "height": 23,
+        "width": 114
+      },
+      "snippet": "<a target=\"_blank\" rel=\"noopener noreferrer\" title=\"Ir a GOV.CO\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20title%3D%5C%22Ir%20a%20GOV.CO%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 669,
+        "top": 5,
+        "height": 21,
+        "width": 316
+      },
+      "snippet": "<a class=\"btn btn-xs btn-link font-weight-normal\" href=\"/Transparencia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22%2FTransparencia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1234,
+        "top": 5,
+        "height": 21,
+        "width": 72
+      },
+      "snippet": "<a class=\"btn btn-xs btn-link font-weight-normal\" href=\"/Publico/Participa\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22%2FPublico%2FParticipa%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1306,
+        "top": 4,
+        "height": 21,
+        "width": 31
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Facebook\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.facebook.com/UniversidadDelMagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Facebook%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FUniversidadDelMagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1306,
+        "top": 4,
+        "height": 21,
+        "width": 31
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Facebook\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.facebook.com/UniversidadDelMagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Facebook%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FUniversidadDelMagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[4]",
+        "aria": "/document[1]/banner[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1337,
+        "top": 4,
+        "height": 21,
+        "width": 31
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Twitter\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://twitter.com/unimagdalena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Twitter%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Funimagdalena%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[4]",
+        "aria": "/document[1]/banner[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "violation_spacing",
+      "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1337,
+        "top": 4,
+        "height": 21,
+        "width": 31
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Twitter\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://twitter.com/unimagdalena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Undersized%20target%20%5C%22a%5C%22%20does%20not%20have%20sufficient%20spacing%20of%2012%20CSS%20pixels%20from%20another%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Twitter%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Funimagdalena%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22violation_spacing%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[5]",
+        "aria": "/document[1]/banner[1]/link[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1368,
+        "top": 4,
+        "height": 21,
+        "width": 30
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Instagram\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.instagram.com/unimagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Instagram%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Funimagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[5]",
+        "aria": "/document[1]/banner[1]/link[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1368,
+        "top": 4,
+        "height": 21,
+        "width": 30
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Instagram\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.instagram.com/unimagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Instagram%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Funimagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[6]",
+        "aria": "/document[1]/banner[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1397,
+        "top": 4,
+        "height": 21,
+        "width": 33
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Youtube\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.youtube.com/user/unimagdalenatv\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Youtube%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fuser%2Funimagdalenatv%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/a[6]",
+        "aria": "/document[1]/banner[1]/link[9]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_overlap",
+      "message": "Ensure the overlapped target \"a\" meets a minimum target size or has sufficient spacing from the overlapping target \"a\"",
+      "messageArgs": [
+        "a",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1397,
+        "top": 4,
+        "height": 21,
+        "width": 33
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" title=\"Youtube\" class=\"btn btn-xs btn-link font-weight-normal\" href=\"https://www.youtube.com/user/unimagdalenatv\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Ensure%20the%20overlapped%20target%20%5C%22a%5C%22%20meets%20a%20minimum%20target%20size%20or%20has%20sufficient%20spacing%20from%20the%20overlapping%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Youtube%5C%22%20class%3D%5C%22btn%20btn-xs%20btn-link%20font-weight-normal%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fuser%2Funimagdalenatv%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_overlap%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22a%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "form_submit_button_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/form[2]",
+        "aria": "/document[1]/banner[1]/form[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify the <form> element has a submit button or an image button",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1821,
+        "top": 2,
+        "height": 24,
+        "width": 71
+      },
+      "snippet": "<form title=\"Selección de idioma\" method=\"get\" action=\"/Home/ChangeIdioma\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/form_submit_button_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cform%3E%20element%20has%20a%20submit%20button%20or%20an%20image%20button%22%2C%22snippet%22%3A%22%3Cform%20title%3D%5C%22Selecci%C3%B3n%20de%20idioma%5C%22%20method%3D%5C%22get%5C%22%20action%3D%5C%22%2FHome%2FChangeIdioma%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22form_submit_button_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_onchange_review",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/form[2]/select[1]",
+        "aria": "/document[1]/banner[1]/form[2]/combobox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warning",
+      "message": "Confirm that the user is advised if, due to a change of element value, a form automatically submits, a new window opens, or a change in focus occurs",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1821,
+        "top": 6,
+        "height": 19,
+        "width": 70
+      },
+      "snippet": "<select onchange=\"this.form.submit();\" name=\"idioma\" id=\"langPortal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_onchange_review.html#%7B%22message%22%3A%22Confirm%20that%20the%20user%20is%20advised%20if%2C%20due%20to%20a%20change%20of%20element%20value%2C%20a%20form%20automatically%20submits%2C%20a%20new%20window%20opens%2C%20or%20a%20change%20in%20focus%20occurs%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22this.form.submit()%3B%5C%22%20name%3D%5C%22idioma%5C%22%20id%3D%5C%22langPortal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warning%22%2C%22ruleId%22%3A%22input_onchange_review%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "script_select_review",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/form[2]/select[1]",
+        "aria": "/document[1]/banner[1]/form[2]/combobox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that no change of context or action occurs when selection options in this component receive focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1821,
+        "top": 6,
+        "height": 19,
+        "width": 70
+      },
+      "snippet": "<select onchange=\"this.form.submit();\" name=\"idioma\" id=\"langPortal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/script_select_review.html#%7B%22message%22%3A%22Verify%20that%20no%20change%20of%20context%20or%20action%20occurs%20when%20selection%20options%20in%20this%20component%20receive%20focus%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22this.form.submit()%3B%5C%22%20name%3D%5C%22idioma%5C%22%20id%3D%5C%22langPortal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_select_review%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "target_spacing_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/form[2]/select[1]",
+        "aria": "/document[1]/banner[1]/form[2]/combobox[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "violation_spacing",
+      "message": "Undersized target \"select\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+      "messageArgs": [
+        "select",
+        "a"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1821,
+        "top": 6,
+        "height": 19,
+        "width": 70
+      },
+      "snippet": "<select onchange=\"this.form.submit();\" name=\"idioma\" id=\"langPortal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/target_spacing_sufficient.html#%7B%22message%22%3A%22Undersized%20target%20%5C%22select%5C%22%20does%20not%20have%20sufficient%20spacing%20of%2012%20CSS%20pixels%20from%20another%20target%20%5C%22a%5C%22%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22this.form.submit()%3B%5C%22%20name%3D%5C%22idioma%5C%22%20id%3D%5C%22langPortal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22violation_spacing%22%2C%22ruleId%22%3A%22target_spacing_sufficient%22%2C%22msgArgs%22%3A%5B%22select%22%2C%22a%22%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/form[2]/select[1]",
+        "aria": "/document[1]/banner[1]/form[2]/combobox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1821,
+        "top": 6,
+        "height": 19,
+        "width": 70
+      },
+      "snippet": "<select onchange=\"this.form.submit();\" name=\"idioma\" id=\"langPortal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cselect%20onchange%3D%5C%22this.form.submit()%3B%5C%22%20name%3D%5C%22idioma%5C%22%20id%3D%5C%22langPortal%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_keyboard_handler_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/nav[1]/ul[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/menubar[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_keyboard_access",
+      "message": "Verify the <ul> element with \"menubar\" role has keyboard access",
+      "messageArgs": [
+        "ul",
+        "menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 681,
+        "top": 46,
+        "height": 66,
+        "width": 859
+      },
+      "snippet": "<ul role=\"menubar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_keyboard_handler_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cul%3E%20element%20with%20%5C%22menubar%5C%22%20role%20has%20keyboard%20access%22%2C%22snippet%22%3A%22%3Cul%20role%3D%5C%22menubar%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_keyboard_access%22%2C%22ruleId%22%3A%22aria_keyboard_handler_exists%22%2C%22msgArgs%22%3A%5B%22ul%22%2C%22menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_child_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/nav[1]/ul[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/menubar[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_invalid_child",
+      "message": "The element with role \"menubar\" owns the child element with the role \"link\" that is not one of the allowed role(s): \"menuitem, menuitemcheckbox, menuitemradio\"",
+      "messageArgs": [
+        "menubar",
+        "link",
+        "menuitem, menuitemcheckbox, menuitemradio"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 681,
+        "top": 46,
+        "height": 66,
+        "width": 859
+      },
+      "snippet": "<ul role=\"menubar\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_child_valid.html#%7B%22message%22%3A%22The%20element%20with%20role%20%5C%22menubar%5C%22%20owns%20the%20child%20element%20with%20the%20role%20%5C%22link%5C%22%20that%20is%20not%20one%20of%20the%20allowed%20role(s)%3A%20%5C%22menuitem%2C%20menuitemcheckbox%2C%20menuitemradio%5C%22%22%2C%22snippet%22%3A%22%3Cul%20role%3D%5C%22menubar%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_invalid_child%22%2C%22ruleId%22%3A%22aria_child_valid%22%2C%22msgArgs%22%3A%5B%22menubar%22%2C%22link%22%2C%22menuitem%2C%20menuitemcheckbox%2C%20menuitemradio%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/nav[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/menubar[1]/menuitem[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1133,
+        "top": 46,
+        "height": 59,
+        "width": 92
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://investigacion.unimagdalena.edu.co/\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Finvestigacion.unimagdalena.edu.co%2F%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 132,
+        "height": 680,
+        "width": 1920
+      },
+      "snippet": "<a title=\"INSCRIPCIONES POSGRADOS\" target=\"_blank\" href=\"https://www.unimagdalena.edu.co/UnidadesOrganizativas/Direccion/1005\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22INSCRIPCIONES%20POSGRADOS%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.unimagdalena.edu.co%2FUnidadesOrganizativas%2FDireccion%2F1005%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/list[2]/listitem[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 432,
+        "height": 48,
+        "width": 68
+      },
+      "snippet": "<a aria-label=\"Noticias\" role=\"button\" title=\"Noticias\" href=\"#news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Noticias%5C%22%20role%3D%5C%22button%5C%22%20title%3D%5C%22Noticias%5C%22%20href%3D%5C%22%23news%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/list[2]/listitem[2]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 480,
+        "height": 48,
+        "width": 68
+      },
+      "snippet": "<a aria-label=\"Multimedia\" role=\"button\" title=\"Multimedia\" href=\"#multimedia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Multimedia%5C%22%20role%3D%5C%22button%5C%22%20title%3D%5C%22Multimedia%5C%22%20href%3D%5C%22%23multimedia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/list[2]/listitem[3]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 528,
+        "height": 48,
+        "width": 68
+      },
+      "snippet": "<a aria-label=\"Eventos\" role=\"button\" title=\"Eventos\" href=\"#events\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Eventos%5C%22%20role%3D%5C%22button%5C%22%20title%3D%5C%22Eventos%5C%22%20href%3D%5C%22%23events%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/list[2]/listitem[4]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 576,
+        "height": 48,
+        "width": 68
+      },
+      "snippet": "<a aria-label=\"Avisos\" role=\"button\" title=\"Avisos\" href=\"#announcements\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Avisos%5C%22%20role%3D%5C%22button%5C%22%20title%3D%5C%22Avisos%5C%22%20href%3D%5C%22%23announcements%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[1]/div[1]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[1]/list[2]/listitem[5]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1852,
+        "top": 624,
+        "height": 48,
+        "width": 68
+      },
+      "snippet": "<a aria-label=\"WhatsApp\" role=\"button\" title=\"WhatsApp\" href=\"https://wa.me/573104500400?text=Hola%2C%20quisiera%20más%20información\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22WhatsApp%5C%22%20role%3D%5C%22button%5C%22%20title%3D%5C%22WhatsApp%5C%22%20href%3D%5C%22https%3A%2F%2Fwa.me%2F573104500400%3Ftext%3DHola%252C%2520quisiera%2520m%C3%A1s%2520informaci%C3%B3n%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[1]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '77,509 Graduados' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "77,509 Graduados"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -428,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'77%2C509%20Graduados'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2277%2C509%20Graduados%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[2]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '120 Convenios internacionales' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "120 Convenios internacionales"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": -178,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'120%20Convenios%20internacionales'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22120%20Convenios%20internacionales%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[3]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '28,227 Estudiantes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "28,227 Estudiantes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 72,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'28%2C227%20Estudiantes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2228%2C227%20Estudiantes%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[4]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[4]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '1,204 Docentes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "1,204 Docentes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 322,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'1%2C204%20Docentes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%221%2C204%20Docentes%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[5]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[5]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '77,509 Graduados' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "77,509 Graduados"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 572,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'77%2C509%20Graduados'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2277%2C509%20Graduados%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[6]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[6]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '120 Convenios internacionales' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "120 Convenios internacionales"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 822,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'120%20Convenios%20internacionales'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22120%20Convenios%20internacionales%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[7]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[7]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '28,227 Estudiantes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "28,227 Estudiantes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1072,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'28%2C227%20Estudiantes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2228%2C227%20Estudiantes%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[8]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[8]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '1,204 Docentes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "1,204 Docentes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1322,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'1%2C204%20Docentes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%221%2C204%20Docentes%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[9]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[9]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '77,509 Graduados' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "77,509 Graduados"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1572,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'77%2C509%20Graduados'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2277%2C509%20Graduados%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[10]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[10]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '120 Convenios internacionales' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "120 Convenios internacionales"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1822,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'120%20Convenios%20internacionales'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22120%20Convenios%20internacionales%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[11]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[11]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '28,227 Estudiantes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "28,227 Estudiantes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2072,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'28%2C227%20Estudiantes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2228%2C227%20Estudiantes%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/section[1]/div[1]/div[2]/div[1]/ul[1]/li[12]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[1]/listitem[12]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '1,204 Docentes' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "1,204 Docentes"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2322,
+        "top": 832,
+        "height": 72,
+        "width": 250
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'1%2C204%20Docentes'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%221%2C204%20Docentes%22%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 980,
+        "height": 526,
+        "width": 1920
+      },
+      "snippet": "<div id=\"info\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22info%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_sensory_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/article[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[2]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_other",
+      "message": "Confirm the user instruction is still understandable without the word(s) 'largest'",
+      "messageArgs": [
+        "largest"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 406,
+        "top": 1071,
+        "height": 72,
+        "width": 539
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_sensory_misuse.html#%7B%22message%22%3A%22Confirm%20the%20user%20instruction%20is%20still%20understandable%20without%20the%20word(s)%20'largest'%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_other%22%2C%22ruleId%22%3A%22text_sensory_misuse%22%2C%22msgArgs%22%3A%5B%22largest%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[2]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 406,
+        "top": 1367,
+        "height": 42,
+        "width": 539
+      },
+      "snippet": "<a class=\"d-block bg-white shadow-sm p-2 border font-weight-bold mb-2 text-center text-md-left\" href=\"/Publico/Sostenibilidad\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22d-block%20bg-white%20shadow-sm%20p-2%20border%20font-weight-bold%20mb-2%20text-center%20text-md-left%5C%22%20href%3D%5C%22%2FPublico%2FSostenibilidad%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/article[2]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 406,
+        "top": 1417,
+        "height": 42,
+        "width": 539
+      },
+      "snippet": "<a class=\"d-block bg-white shadow-sm p-2 border font-weight-bold text-center text-md-left\" href=\"/Transparencia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22d-block%20bg-white%20shadow-sm%20p-2%20border%20font-weight-bold%20text-center%20text-md-left%5C%22%20href%3D%5C%22%2FTransparencia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1074,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"https://admisiones.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1120,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"https://pse.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22https%3A%2F%2Fpse.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1166,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"http://gairaca.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22http%3A%2F%2Fgairaca.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1212,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"https://bancodehojasdevida.unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22https%3A%2F%2Fbancodehojasdevida.unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1258,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"http://bienestar.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22http%3A%2F%2Fbienestar.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1304,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"https://videosferas.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22https%3A%2F%2Fvideosferas.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[7]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[7]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1350,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"https://campusvirtual.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22https%3A%2F%2Fcampusvirtual.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/article[1]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[3]/list[1]/listitem[8]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 1396,
+        "height": 40,
+        "width": 521
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"shadow-sm\" href=\"/sitios/unimap/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22shadow-sm%5C%22%20href%3D%5C%22%2Fsitios%2Funimap%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1506,
+        "height": 317,
+        "width": 1920
+      },
+      "snippet": "<div id=\"bannerOferta\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22bannerOferta%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1213,
+        "top": 1603,
+        "height": 80,
+        "width": 281
+      },
+      "snippet": "<a class=\"btn btn-primary\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/VistaAdmisiones.jsp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-primary%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2FVistaAdmisiones.jsp%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[1]/div[2]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1260,
+        "top": 1691,
+        "height": 28,
+        "width": 114
+      },
+      "snippet": "<a title=\"Proceso de inscripción postgrados\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/inscripcionPOS/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Proceso%20de%20inscripci%C3%B3n%20postgrados%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2FinscripcionPOS%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[2]/div[1]/div[2]/a[3]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1374,
+        "top": 1691,
+        "height": 28,
+        "width": 73
+      },
+      "snippet": "<a title=\"Proceso de inscripción CREO\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/inscripcionDIS/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Proceso%20de%20inscripci%C3%B3n%20CREO%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2FinscripcionDIS%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[2]",
+        "aria": "/document[1]/main[1]/article[1]/article[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1823,
+        "height": 760,
+        "width": 1920
+      },
+      "snippet": "<article id=\"news\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Carticle%20id%3D%5C%22news%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 2583,
+        "height": 348,
+        "width": 1920
+      },
+      "snippet": "<div id=\"multimedia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22multimedia%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[1]/h3[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 509,
+        "top": 2626,
+        "height": 38,
+        "width": 334
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.youtube.com/playlist?list=PLyV-BfS52b0crxH-_e7tzlqlC8zMRiOKQ\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fplaylist%3Flist%3DPLyV-BfS52b0crxH-_e7tzlqlC8zMRiOKQ%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[1]/div[2]/h3[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1107,
+        "top": 2626,
+        "height": 38,
+        "width": 277
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.youtube.com/user/unimagdalenatv/featured\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fuser%2Funimagdalenatv%2Ffeatured%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 755,
+        "top": 2722,
+        "height": 19,
+        "width": 412
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://radio.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fradio.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[2]/div[1]/a[1]/div[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.26",
+        14,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 779,
+        "top": 2712,
+        "height": 51,
+        "width": 245
+      },
+      "snippet": "<p class=\"nombre\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22nombre%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.26%22%2C14%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[2]/div[1]/a[1]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]/paragraph[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 20px and weight of 400",
+      "messageArgs": [
+        "3.26",
+        20,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 787,
+        "top": 2733,
+        "height": 30,
+        "width": 228
+      },
+      "snippet": "<span id=\"nombre-emisora\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20id%3D%5C%22nombre-emisora%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.26%22%2C20%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[2]/div[1]/a[1]/div[1]/p[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]/paragraph[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.26",
+        14,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 2717,
+        "height": 39,
+        "width": 27
+      },
+      "snippet": "<span id=\"fm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20id%3D%5C%22fm%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.26%22%2C14%2C400%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[2]/div[1]/a[1]/div[1]/p[2]/span[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[4]/paragraph[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 12px and weight of 400",
+      "messageArgs": [
+        "3.26",
+        12,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1116,
+        "top": 2717,
+        "height": 18,
+        "width": 27
+      },
+      "snippet": "<span id=\"mhz\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20id%3D%5C%22mhz%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.26%22%2C12%2C400%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[3]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 595,
+        "top": 2836,
+        "height": 53,
+        "width": 160
+      },
+      "snippet": "<a title=\"Enlace para ingresar al instagram de la Universidad del Magdalena\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.instagram.com/unimagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Enlace%20para%20ingresar%20al%20instagram%20de%20la%20Universidad%20del%20Magdalena%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Funimagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[3]/div[3]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 785,
+        "top": 2836,
+        "height": 53,
+        "width": 350
+      },
+      "snippet": "<a title=\"Enlace para ingresar al facebook de la Universidad del Magdalena\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.facebook.com/UniversidadDelMagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Enlace%20para%20ingresar%20al%20facebook%20de%20la%20Universidad%20del%20Magdalena%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FUniversidadDelMagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[3]/div[1]/div[3]/div[4]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1165,
+        "top": 2836,
+        "height": 53,
+        "width": 160
+      },
+      "snippet": "<a title=\"Enlace para ingresar al twitter de la Universidad del Magdalena\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://twitter.com/unimagdalena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Enlace%20para%20ingresar%20al%20twitter%20de%20la%20Universidad%20del%20Magdalena%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Funimagdalena%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[3]",
+        "aria": "/document[1]/main[1]/article[1]/article[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 2930,
+        "height": 329,
+        "width": 1920
+      },
+      "snippet": "<article id=\"events\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Carticle%20id%3D%5C%22events%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3259,
+        "height": 599,
+        "width": 1920
+      },
+      "snippet": "<article id=\"announcements\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Carticle%20id%3D%5C%22announcements%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_markup_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[1]/div[1]/div[1]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the heading element is a genuine heading",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 437,
+        "top": 3437,
+        "height": 88,
+        "width": 491
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_markup_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20heading%20element%20is%20a%20genuine%20heading%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22heading_markup_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "heading_markup_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[2]/div[1]/div[1]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the heading element is a genuine heading",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 3426,
+        "height": 110,
+        "width": 491
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_markup_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20heading%20element%20is%20a%20genuine%20heading%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22heading_markup_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_quoted_correctly",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[2]/div[1]/div[1]/h3[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "If the following text is a quotation, mark it as a <q> or <blockquote> element: \"Por medio de la cual se modific ...  11 de septiembre de 2020 (...)\"",
+      "messageArgs": [
+        "\"Por medio de la cual se modific ...  11 de septiembre de 2020 (...)\""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 3425,
+        "height": 112,
+        "width": 480
+      },
+      "snippet": "<a href=\"/presentacionPublicacion/VerAviso/489385\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_quoted_correctly.html#%7B%22message%22%3A%22If%20the%20following%20text%20is%20a%20quotation%2C%20mark%20it%20as%20a%20%3Cq%3E%20or%20%3Cblockquote%3E%20element%3A%20%5C%22Por%20medio%20de%20la%20cual%20se%20modific%20...%20%2011%20de%20septiembre%20de%202020%20(...)%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FpresentacionPublicacion%2FVerAviso%2F489385%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22text_quoted_correctly%22%2C%22msgArgs%22%3A%5B%22%5C%22Por%20medio%20de%20la%20cual%20se%20modific%20...%20%2011%20de%20septiembre%20de%202020%20(...)%5C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "text_quoted_correctly",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[2]/div[1]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "If the following text is a quotation, mark it as a <q> or <blockquote> element: \"Por medio de la cual se modific ...  11 de septiembre de 2020 (...)\"",
+      "messageArgs": [
+        "\"Por medio de la cual se modific ...  11 de septiembre de 2020 (...)\""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1482,
+        "top": 3543,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<span class=\"sr-only\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_quoted_correctly.html#%7B%22message%22%3A%22If%20the%20following%20text%20is%20a%20quotation%2C%20mark%20it%20as%20a%20%3Cq%3E%20or%20%3Cblockquote%3E%20element%3A%20%5C%22Por%20medio%20de%20la%20cual%20se%20modific%20...%20%2011%20de%20septiembre%20de%202020%20(...)%5C%22%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22sr-only%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22text_quoted_correctly%22%2C%22msgArgs%22%3A%5B%22%5C%22Por%20medio%20de%20la%20cual%20se%20modific%20...%20%2011%20de%20septiembre%20de%202020%20(...)%5C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "heading_markup_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[3]/div[1]/div[1]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the heading element is a genuine heading",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 437,
+        "top": 3629,
+        "height": 88,
+        "width": 491
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_markup_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20heading%20element%20is%20a%20genuine%20heading%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22heading_markup_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_quoted_correctly",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[3]/div[1]/div[1]/h3[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "If the following text is a quotation, mark it as a <q> or <blockquote> element: \"Por la cual se apertura el proc ... a el periodo académico 2027-I: \"",
+      "messageArgs": [
+        "\"Por la cual se apertura el proc ... a el periodo académico 2027-I: \""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 437,
+        "top": 3628,
+        "height": 90,
+        "width": 444
+      },
+      "snippet": "<a href=\"/presentacionPublicacion/VerAviso/489356\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_quoted_correctly.html#%7B%22message%22%3A%22If%20the%20following%20text%20is%20a%20quotation%2C%20mark%20it%20as%20a%20%3Cq%3E%20or%20%3Cblockquote%3E%20element%3A%20%5C%22Por%20la%20cual%20se%20apertura%20el%20proc%20...%20a%20el%20periodo%20acad%C3%A9mico%202027-I%3A%20%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FpresentacionPublicacion%2FVerAviso%2F489356%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22text_quoted_correctly%22%2C%22msgArgs%22%3A%5B%22%5C%22Por%20la%20cual%20se%20apertura%20el%20proc%20...%20a%20el%20periodo%20acad%C3%A9mico%202027-I%3A%20%5C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "text_quoted_correctly",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[3]/div[1]/a[1]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "If the following text is a quotation, mark it as a <q> or <blockquote> element: \"Por la cual se apertura el proc ... a el periodo académico 2027-I: \"",
+      "messageArgs": [
+        "\"Por la cual se apertura el proc ... a el periodo académico 2027-I: \""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 927,
+        "top": 3724,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<span class=\"sr-only\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_quoted_correctly.html#%7B%22message%22%3A%22If%20the%20following%20text%20is%20a%20quotation%2C%20mark%20it%20as%20a%20%3Cq%3E%20or%20%3Cblockquote%3E%20element%3A%20%5C%22Por%20la%20cual%20se%20apertura%20el%20proc%20...%20a%20el%20periodo%20acad%C3%A9mico%202027-I%3A%20%5C%22%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22sr-only%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22text_quoted_correctly%22%2C%22msgArgs%22%3A%5B%22%5C%22Por%20la%20cual%20se%20apertura%20el%20proc%20...%20a%20el%20periodo%20acad%C3%A9mico%202027-I%3A%20%5C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "heading_markup_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/article[4]/div[1]/div[1]/section[4]/div[1]/div[1]/h3[1]",
+        "aria": "/document[1]/main[1]/article[1]/article[6]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that the heading element is a genuine heading",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 3629,
+        "height": 88,
+        "width": 491
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/heading_markup_misuse.html#%7B%22message%22%3A%22Verify%20that%20the%20heading%20element%20is%20a%20genuine%20heading%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22heading_markup_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3858,
+        "height": 747,
+        "width": 1920
+      },
+      "snippet": "<div id=\"enlacesRelacionados\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20id%3D%5C%22enlacesRelacionados%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[1]/div[1]/div[3]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1130,
+        "top": 4197,
+        "height": 41,
+        "width": 251
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://unimagdalena.edu.co/sitios/CasaMuseoGabo\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Funimagdalena.edu.co%2Fsitios%2FCasaMuseoGabo%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1295,
+        "top": 4302,
+        "height": 40,
+        "width": 183
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/Public/Docs/reglamento_estudiantil.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FPublic%2FDocs%2Freglamento_estudiantil.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1295,
+        "top": 4302,
+        "height": 40,
+        "width": 183
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/Public/Docs/reglamento_estudiantil.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FPublic%2FDocs%2Freglamento_estudiantil.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[3]/listitem[8]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 935,
+        "top": 4362,
+        "height": 40,
+        "width": 238
+      },
+      "snippet": "<a href=\"/Content/Public/Docs/cupon_procinal.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FContent%2FPublic%2FDocs%2Fcupon_procinal.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/ul[1]/li[9]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/list[3]/listitem[9]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1172,
+        "top": 4362,
+        "height": 40,
+        "width": 194
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://go.duolingo.com/UniMagdalena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fgo.duolingo.com%2FUniMagdalena%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/div[1]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/main[1]/article[1]/paragraph[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Política de sostenibilidad' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Política de sostenibilidad"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 426,
+        "top": 4447,
+        "height": 29,
+        "width": 1068
+      },
+      "snippet": "<p class=\"h4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Pol%C3%ADtica%20de%20sostenibilidad'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22h4%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Pol%C3%ADtica%20de%20sostenibilidad%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 818,
+        "top": 4548,
+        "height": 36,
+        "width": 128
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"btn btn-success d-block d-sm-inline-block mb-2 mb-sm-0 mr-sm-1 text-uppercase\" href=\"https://normas.unimagdalena.edu.co:8002//content/normas/as/acuerdosuperior_220200803133324_14.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22btn%20btn-success%20d-block%20d-sm-inline-block%20mb-2%20mb-sm-0%20mr-sm-1%20text-uppercase%5C%22%20href%3D%5C%22https%3A%2F%2Fnormas.unimagdalena.edu.co%3A8002%2F%2Fcontent%2Fnormas%2Fas%2Facuerdosuperior_220200803133324_14.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/main[1]/div[1]/article[1]/div[4]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 818,
+        "top": 4548,
+        "height": 36,
+        "width": 128
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" class=\"btn btn-success d-block d-sm-inline-block mb-2 mb-sm-0 mr-sm-1 text-uppercase\" href=\"https://normas.unimagdalena.edu.co:8002//content/normas/as/acuerdosuperior_220200803133324_14.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20class%3D%5C%22btn%20btn-success%20d-block%20d-sm-inline-block%20mb-2%20mb-sm-0%20mr-sm-1%20text-uppercase%5C%22%20href%3D%5C%22https%3A%2F%2Fnormas.unimagdalena.edu.co%3A8002%2F%2Fcontent%2Fnormas%2Fas%2Facuerdosuperior_220200803133324_14.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 4895,
+        "height": 19,
+        "width": 238
+      },
+      "snippet": "<a title=\"Ministerio de Educación Nacional\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.mineducacion.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ministerio%20de%20Educaci%C3%B3n%20Nacional%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.mineducacion.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 4919,
+        "height": 19,
+        "width": 43
+      },
+      "snippet": "<a title=\"Instituto Colombiano para la Evaluación de la Educación\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.icfes.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Instituto%20Colombiano%20para%20la%20Evaluaci%C3%B3n%20de%20la%20Educaci%C3%B3n%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.icfes.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 4943,
+        "height": 19,
+        "width": 86
+      },
+      "snippet": "<a title=\"Ministerio de Ciencia, Tecnología e Innovación\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://minciencias.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Ministerio%20de%20Ciencia%2C%20Tecnolog%C3%ADa%20e%20Innovaci%C3%B3n%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fminciencias.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 4967,
+        "height": 19,
+        "width": 53
+      },
+      "snippet": "<a title=\"Instituto Colombiano de Crédito Educativo y Estudios Técnicos en el Exterior\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://portal.icetex.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Instituto%20Colombiano%20de%20Cr%C3%A9dito%20Educativo%20y%20Estudios%20T%C3%A9cnicos%20en%20el%20Exterior%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fportal.icetex.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 4991,
+        "height": 43,
+        "width": 175
+      },
+      "snippet": "<a title=\"Contraloría General de la República\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.contraloria.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Contralor%C3%ADa%20General%20de%20la%20Rep%C3%BAblica%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.contraloria.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 5039,
+        "height": 43,
+        "width": 188
+      },
+      "snippet": "<a title=\"Procuraduría General de la Nación\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.procuraduria.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Procuradur%C3%ADa%20General%20de%20la%20Naci%C3%B3n%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.procuraduria.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[7]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[7]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 5087,
+        "height": 19,
+        "width": 60
+      },
+      "snippet": "<a title=\"Red Nacional Académica de Tecnología Avanzada\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.renata.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Red%20Nacional%20Acad%C3%A9mica%20de%20Tecnolog%C3%ADa%20Avanzada%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.renata.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[8]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 5111,
+        "height": 19,
+        "width": 138
+      },
+      "snippet": "<a title=\"Red de Universidades Universia Colombia\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.universia.net.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Red%20de%20Universidades%20Universia%20Colombia%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.universia.net.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[9]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[9]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 5135,
+        "height": 19,
+        "width": 132
+      },
+      "snippet": "<a title=\"Portal Educativo Colombia Aprende\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.colombiaaprende.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Portal%20Educativo%20Colombia%20Aprende%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.colombiaaprende.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[10]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[10]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 423,
+        "top": 5159,
+        "height": 19,
+        "width": 124
+      },
+      "snippet": "<a title=\"Estrategia de Gobierno en Línea\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://estrategia.gobiernoenlinea.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20title%3D%5C%22Estrategia%20de%20Gobierno%20en%20L%C3%ADnea%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Festrategia.gobiernoenlinea.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 4895,
+        "height": 43,
+        "width": 200
+      },
+      "snippet": "<a href=\"/Transparencia\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FTransparencia%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 4943,
+        "height": 19,
+        "width": 111
+      },
+      "snippet": "<a href=\"https://pse.unimagdalena.edu.co/\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fpse.unimagdalena.edu.co%2F%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 4967,
+        "height": 19,
+        "width": 71
+      },
+      "snippet": "<a href=\"/Publico/PortalNinos\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FPortalNinos%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[4]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 4991,
+        "height": 19,
+        "width": 222
+      },
+      "snippet": "<a href=\"/Publico/Contacto\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FContacto%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[5]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5015,
+        "height": 19,
+        "width": 195
+      },
+      "snippet": "<a href=\"/Publico/PreguntasFrecuentes\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FPreguntasFrecuentes%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[6]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5039,
+        "height": 43,
+        "width": 187
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://cogui.unimagdalena.edu.co/index.php?option=com_samco&view=pqr&Itemid=867\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fcogui.unimagdalena.edu.co%2Findex.php%3Foption%3Dcom_samco%26view%3Dpqr%26Itemid%3D867%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[6]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5039,
+        "height": 43,
+        "width": 187
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://cogui.unimagdalena.edu.co/index.php?option=com_samco&view=pqr&Itemid=867\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fcogui.unimagdalena.edu.co%2Findex.php%3Foption%3Dcom_samco%26view%3Dpqr%26Itemid%3D867%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[7]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[7]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5087,
+        "height": 19,
+        "width": 175
+      },
+      "snippet": "<a href=\"/Publico/ProteccionDatosPersonales\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FProteccionDatosPersonales%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[8]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5111,
+        "height": 43,
+        "width": 217
+      },
+      "snippet": "<a href=\"/Content/DocumentosSubItems/subitem-20171129151642_181.pdf\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FContent%2FDocumentosSubItems%2Fsubitem-20171129151642_181.pdf%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[8]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5111,
+        "height": 43,
+        "width": 217
+      },
+      "snippet": "<a href=\"/Content/DocumentosSubItems/subitem-20171129151642_181.pdf\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FContent%2FDocumentosSubItems%2Fsubitem-20171129151642_181.pdf%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[9]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[9]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5159,
+        "height": 43,
+        "width": 164
+      },
+      "snippet": "<a href=\"/Publico/Mecanismos\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FMecanismos%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_parent_required",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[2]/ul[1]/li[10]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[10]/menuitem[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"menuitem\" role is not contained in or owned by an element with one of the following roles: \"group, menu, menubar\"",
+      "messageArgs": [
+        "menuitem",
+        "group, menu, menubar"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 708,
+        "top": 5207,
+        "height": 19,
+        "width": 63
+      },
+      "snippet": "<a href=\"/Publico/Glosario\" role=\"menuitem\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_parent_required.html#%7B%22message%22%3A%22Element%20with%20%5C%22menuitem%5C%22%20role%20is%20not%20contained%20in%20or%20owned%20by%20an%20element%20with%20one%20of%20the%20following%20roles%3A%20%5C%22group%2C%20menu%2C%20menubar%5C%22%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2FPublico%2FGlosario%5C%22%20role%3D%5C%22menuitem%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_parent_required%22%2C%22msgArgs%22%3A%5B%22menuitem%22%2C%22group%2C%20menu%2C%20menubar%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 4895,
+        "height": 19,
+        "width": 139
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/Public/Docs/reglamento_estudiantil.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FPublic%2FDocs%2Freglamento_estudiantil.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 4895,
+        "height": 19,
+        "width": 139
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/Public/Docs/reglamento_estudiantil.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FPublic%2FDocs%2Freglamento_estudiantil.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 4919,
+        "height": 19,
+        "width": 137
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/eventos/index.jsp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2Feventos%2Findex.jsp%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 4967,
+        "height": 43,
+        "width": 229
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/filecomp/publicaciones/pdf/Acuerdo_Superior_017_de_2018.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2Ffilecomp%2Fpublicaciones%2Fpdf%2FAcuerdo_Superior_017_de_2018.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 4967,
+        "height": 43,
+        "width": 229
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://admisiones.unimagdalena.edu.co/filecomp/publicaciones/pdf/Acuerdo_Superior_017_de_2018.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fadmisiones.unimagdalena.edu.co%2Ffilecomp%2Fpublicaciones%2Fpdf%2FAcuerdo_Superior_017_de_2018.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 5015,
+        "height": 43,
+        "width": 219
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/ArchivosPublicaciones/Publicacion_132772/documento_1_20210301191112.306.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FArchivosPublicaciones%2FPublicacion_132772%2Fdocumento_1_20210301191112.306.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 5015,
+        "height": 43,
+        "width": 219
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"/Content/ArchivosPublicaciones/Publicacion_132772/documento_1_20210301191112.306.pdf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%2FContent%2FArchivosPublicaciones%2FPublicacion_132772%2Fdocumento_1_20210301191112.306.pdf%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[3]/ul[1]/li[7]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[3]/listitem[7]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 992,
+        "top": 5087,
+        "height": 19,
+        "width": 175
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://normas.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fnormas.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[4]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1277,
+        "top": 4895,
+        "height": 19,
+        "width": 159
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://bienestar.unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fbienestar.unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[4]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1277,
+        "top": 4919,
+        "height": 19,
+        "width": 110
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://campusvirtual.unimagdalena.edu.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fcampusvirtual.unimagdalena.edu.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[4]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1277,
+        "top": 4991,
+        "height": 43,
+        "width": 221
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://consultorio.unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fconsultorio.unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[2]/div[1]/div[1]/div[4]/ul[1]/li[8]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[8]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1277,
+        "top": 5087,
+        "height": 19,
+        "width": 174
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"http://portal.unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fportal.unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[5]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 648,
+        "top": 5372,
+        "height": 19,
+        "width": 658
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://goo.gl/maps/tad2rQS5Jqj\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fgoo.gl%2Fmaps%2Ftad2rQS5Jqj%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[5]/listitem[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 833,
+        "top": 5396,
+        "height": 19,
+        "width": 291
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"mailto:ciudadano@unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Aciudadano%40unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[1]/ul[1]/li[6]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[5]/listitem[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 735,
+        "top": 5420,
+        "height": 19,
+        "width": 487
+      },
+      "snippet": "<a rel=\"noopener noreferrer\" target=\"_blank\" href=\"mailto:notificacionjudicial@unimagdalena.edu.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22mailto%3Anotificacionjudicial%40unimagdalena.edu.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 843,
+        "top": 5512,
+        "height": 47,
+        "width": 56
+      },
+      "snippet": "<a aria-label=\"Visita nuestra página de Facebook\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Facebook\" class=\"btn btn-social\" href=\"https://www.facebook.com/UniversidadDelMagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Visita%20nuestra%20p%C3%A1gina%20de%20Facebook%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Facebook%5C%22%20class%3D%5C%22btn%20btn-social%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FUniversidadDelMagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[2]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 903,
+        "top": 5512,
+        "height": 47,
+        "width": 56
+      },
+      "snippet": "<a aria-label=\"Visita nuestra página de Twitter\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Twitter\" class=\"btn btn-social\" href=\"https://twitter.com/unimagdalena\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Visita%20nuestra%20p%C3%A1gina%20de%20Twitter%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Twitter%5C%22%20class%3D%5C%22btn%20btn-social%5C%22%20href%3D%5C%22https%3A%2F%2Ftwitter.com%2Funimagdalena%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[2]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 962,
+        "top": 5512,
+        "height": 47,
+        "width": 52
+      },
+      "snippet": "<a aria-label=\"Visita nuestra página de Instagram\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Instagram\" class=\"btn btn-social\" href=\"https://www.instagram.com/unimagdalena/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Visita%20nuestra%20p%C3%A1gina%20de%20Instagram%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Instagram%5C%22%20class%3D%5C%22btn%20btn-social%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Funimagdalena%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[2]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1018,
+        "top": 5512,
+        "height": 47,
+        "width": 60
+      },
+      "snippet": "<a aria-label=\"Visita nuestro canal de Youtube\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Youtube\" class=\"btn btn-social\" href=\"https://www.youtube.com/user/unimagdalenatv\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Visita%20nuestro%20canal%20de%20Youtube%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20title%3D%5C%22Youtube%5C%22%20class%3D%5C%22btn%20btn-social%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fuser%2Funimagdalenatv%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[4]/p[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 959,
+        "top": 5694,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a class=\"sr-only\" id=\"goto-up\" href=\"#goto-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22sr-only%5C%22%20id%3D%5C%22goto-up%5C%22%20href%3D%5C%22%23goto-content%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[3]/div[1]/div[1]/div[4]/p[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 959,
+        "top": 5694,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a class=\"sr-only\" id=\"goto-up\" href=\"#goto-content\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22sr-only%5C%22%20id%3D%5C%22goto-up%5C%22%20href%3D%5C%22%23goto-content%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

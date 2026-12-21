@@ -1,0 +1,545 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.comfenalcoantioquia.com.co/home/",
+  "titulo": "home",
+  "elementos_dom": 167,
+  "fecha": "2026-12-05T22:16:40.098Z",
+  "conteos": {
+    "violation": 6,
+    "potentialviolation": 9,
+    "potentialrecommendation": 1,
+    "manual": 2
+  },
+  "resultados": [
+    {
+      "ruleId": "html_lang_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Specified 'lang' attribute does not include a valid primary language",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 38,
+        "width": 1920
+      },
+      "snippet": "<html lang=\"es_CO\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_lang_valid.html#%7B%22message%22%3A%22Specified%20'lang'%20attribute%20does%20not%20include%20a%20valid%20primary%20language%22%2C%22snippet%22%3A%22%3Chtml%20lang%3D%5C%22es_CO%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22html_lang_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 38,
+        "width": 1920
+      },
+      "snippet": "<html lang=\"es_CO\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%20lang%3D%5C%22es_CO%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "meta_viewport_zoomable",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/meta[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_zoomable",
+      "message": "Confirm the 'meta[name=viewport]' with \" maximum-scale=1\" can be zoomed by user",
+      "messageArgs": [
+        " maximum-scale=1"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<meta content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1\" name=\"viewport\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/meta_viewport_zoomable.html#%7B%22message%22%3A%22Confirm%20the%20'meta%5Bname%3Dviewport%5D'%20with%20%5C%22%20maximum-scale%3D1%5C%22%20can%20be%20zoomed%20by%20user%22%2C%22snippet%22%3A%22%3Cmeta%20content%3D%5C%22width%3Ddevice-width%2C%20initial-scale%3D1%2C%20maximum-scale%3D1%2C%20minimum-scale%3D1%5C%22%20name%3D%5C%22viewport%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_zoomable%22%2C%22ruleId%22%3A%22meta_viewport_zoomable%22%2C%22msgArgs%22%3A%5B%22%20maximum-scale%3D1%22%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 15,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link type=\"text/css\" href=\"/contenthandler/!ut/p/digest!QNtlfGeVkrF7WCjY6Rj5eA/sp/mashup:ra:collection?soffset=0&eoffset=18&themeID=ZJ_GI161102POFSE06IA8UM3G4OB5&locale=en&mime-type=text%2Fcss&lm=1790986328289&entry=wp_toolbar_common__0.0%3Ahead_css&entry=wp_dialog_css__0.0%3Ahead_css&entry=wp_toolbar_logo__0.0%3Ahead_css&entry=wp_theme_portal_edit_85__0.0%3Ahead_css&entry=wp_theme_portal_85__0.0%3Ahead_css&entry=wp_portlet_css__0.0%3Ahead_css&entry=wp_toolbar_common_actionbar__0.0%3Ahead_css&entry=wp_simple_contextmenu_css__0.0%3Ahead_css&entry=wp_toolbar_actionbar__0.0%3Ahead_css&entry=comfe_modulos_trasversales__0.0%3Ahead_css&entry=wp_toolbar_sitepreview__0.0%3Ahead_css&entry=wp_toolbar_moremenu__0.0%3Ahead_css&entry=comfe_reset_wcm__0.0%3Ahead_css&entry=wp_toolbar_projectmenu__0.0%3Ahead_css&entry=wp_analytics_aggregator__0.0%3Ahead_css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20type%3D%5C%22text%2Fcss%5C%22%20href%3D%5C%22%2Fcontenthandler%2F!ut%2Fp%2Fdigest!QNtlfGeVkrF7WCjY6Rj5eA%2Fsp%2Fmashup%3Ara%3Acollection%3Fsoffset%3D0%26eoffset%3D18%26themeID%3DZJ_GI161102POFSE06IA8UM3G4OB5%26locale%3Den%26mime-type%3Dtext%252Fcss%26lm%3D1790986328289%26entry%3Dwp_toolbar_common__0.0%253Ahead_css%26entry%3Dwp_dialog_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_logo__0.0%253Ahead_css%26entry%3Dwp_theme_portal_edit_85__0.0%253Ahead_css%26entry%3Dwp_theme_portal_85__0.0%253Ahead_css%26entry%3Dwp_portlet_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_common_actionbar__0.0%253Ahead_css%26entry%3Dwp_simple_contextmenu_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_actionbar__0.0%253Ahead_css%26entry%3Dcomfe_modulos_trasversales__0.0%253Ahead_css%26entry%3Dwp_toolbar_sitepreview__0.0%253Ahead_css%26entry%3Dwp_toolbar_moremenu__0.0%253Ahead_css%26entry%3Dcomfe_reset_wcm__0.0%253Ahead_css%26entry%3Dwp_toolbar_projectmenu__0.0%253Ahead_css%26entry%3Dwp_analytics_aggregator__0.0%253Ahead_css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link type=\"text/css\" href=\"/contenthandler/!ut/p/digest!QNtlfGeVkrF7WCjY6Rj5eA/sp/mashup:ra:collection?soffset=0&eoffset=18&themeID=ZJ_GI161102POFSE06IA8UM3G4OB5&locale=en&mime-type=text%2Fcss&lm=1790986328289&entry=wp_toolbar_common__0.0%3Ahead_css&entry=wp_dialog_css__0.0%3Ahead_css&entry=wp_toolbar_logo__0.0%3Ahead_css&entry=wp_theme_portal_edit_85__0.0%3Ahead_css&entry=wp_theme_portal_85__0.0%3Ahead_css&entry=wp_portlet_css__0.0%3Ahead_css&entry=wp_toolbar_common_actionbar__0.0%3Ahead_css&entry=wp_simple_contextmenu_css__0.0%3Ahead_css&entry=wp_toolbar_actionbar__0.0%3Ahead_css&entry=comfe_modulos_trasversales__0.0%3Ahead_css&entry=wp_toolbar_sitepreview__0.0%3Ahead_css&entry=wp_toolbar_moremenu__0.0%3Ahead_css&entry=comfe_reset_wcm__0.0%3Ahead_css&entry=wp_toolbar_projectmenu__0.0%3Ahead_css&entry=wp_analytics_aggregator__0.0%3Ahead_css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20type%3D%5C%22text%2Fcss%5C%22%20href%3D%5C%22%2Fcontenthandler%2F!ut%2Fp%2Fdigest!QNtlfGeVkrF7WCjY6Rj5eA%2Fsp%2Fmashup%3Ara%3Acollection%3Fsoffset%3D0%26eoffset%3D18%26themeID%3DZJ_GI161102POFSE06IA8UM3G4OB5%26locale%3Den%26mime-type%3Dtext%252Fcss%26lm%3D1790986328289%26entry%3Dwp_toolbar_common__0.0%253Ahead_css%26entry%3Dwp_dialog_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_logo__0.0%253Ahead_css%26entry%3Dwp_theme_portal_edit_85__0.0%253Ahead_css%26entry%3Dwp_theme_portal_85__0.0%253Ahead_css%26entry%3Dwp_portlet_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_common_actionbar__0.0%253Ahead_css%26entry%3Dwp_simple_contextmenu_css__0.0%253Ahead_css%26entry%3Dwp_toolbar_actionbar__0.0%253Ahead_css%26entry%3Dcomfe_modulos_trasversales__0.0%253Ahead_css%26entry%3Dwp_toolbar_sitepreview__0.0%253Ahead_css%26entry%3Dwp_toolbar_moremenu__0.0%253Ahead_css%26entry%3Dcomfe_reset_wcm__0.0%253Ahead_css%26entry%3Dwp_toolbar_projectmenu__0.0%253Ahead_css%26entry%3Dwp_analytics_aggregator__0.0%253Ahead_css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[5]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link crossorigin=\"anonymous\" integrity=\"sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Clink%20crossorigin%3D%5C%22anonymous%5C%22%20integrity%3D%5C%22sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM%5C%22%20href%3D%5C%22https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fbootstrap%405.3.0%2Fdist%2Fcss%2Fbootstrap.min.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The ARIA role 'region' is not valid for the element <section>",
+      "messageArgs": [
+        "region",
+        "section"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 460,
+        "top": 0,
+        "height": 0,
+        "width": 460
+      },
+      "snippet": "<section role=\"region\" class=\"ibmPortalControl wpthemeControl wpthemeHidden a11yRegionTarget\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'region'%20is%20not%20valid%20for%20the%20element%20%3Csection%3E%22%2C%22snippet%22%3A%22%3Csection%20role%3D%5C%22region%5C%22%20class%3D%5C%22ibmPortalControl%20wpthemeControl%20wpthemeHidden%20a11yRegionTarget%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22region%22%2C%22section%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_region_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"region\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 460,
+        "top": 0,
+        "height": 0,
+        "width": 460
+      },
+      "snippet": "<section role=\"region\" class=\"ibmPortalControl wpthemeControl wpthemeHidden a11yRegionTarget\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_region_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22region%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Csection%20role%3D%5C%22region%5C%22%20class%3D%5C%22ibmPortalControl%20wpthemeControl%20wpthemeHidden%20a11yRegionTarget%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_region_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"staticBackdropLabel\" specified for the ARIA property 'aria-labelledby' value is not valid",
+      "messageArgs": [
+        "staticBackdropLabel",
+        "aria-labelledby",
+        "div"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<div style=\"display: block;\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"staticBackdropLabel\" tabindex=\"-1\" data-bs-keyboard=\"false\" data-bs-backdrop=\"static\" id=\"StaticModalComfenalco\" class=\"modal fade show\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22staticBackdropLabel%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-labelledby'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22display%3A%20block%3B%5C%22%20role%3D%5C%22dialog%5C%22%20aria-modal%3D%5C%22true%5C%22%20aria-labelledby%3D%5C%22staticBackdropLabel%5C%22%20tabindex%3D%5C%22-1%5C%22%20data-bs-keyboard%3D%5C%22false%5C%22%20data-bs-backdrop%3D%5C%22static%5C%22%20id%3D%5C%22StaticModalComfenalco%5C%22%20class%3D%5C%22modal%20fade%20show%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22staticBackdropLabel%22%2C%22aria-labelledby%22%2C%22div%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/svg[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 868,
+        "top": 167,
+        "height": 62,
+        "width": 184
+      },
+      "snippet": "<svg xml:space=\"preserve\" viewBox=\"0 0 209.1 70.6\" y=\"0px\" x=\"0px\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\" baseProfile=\"tiny\" version=\"1.1\" id=\"Capa_1\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xml%3Aspace%3D%5C%22preserve%5C%22%20viewBox%3D%5C%220%200%20209.1%2070.6%5C%22%20y%3D%5C%220px%5C%22%20x%3D%5C%220px%5C%22%20xmlns%3Axlink%3D%5C%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20baseProfile%3D%5C%22tiny%5C%22%20version%3D%5C%221.1%5C%22%20id%3D%5C%22Capa_1%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/heading[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        40,
+        600,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 652,
+        "top": 305,
+        "height": 53,
+        "width": 641
+      },
+      "snippet": "<h2>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch2%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C40%2C600%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/h3[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        32,
+        600,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 707,
+        "top": 366,
+        "height": 45,
+        "width": 531
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C32%2C600%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 436,
+        "top": 776,
+        "height": 54,
+        "width": 209
+      },
+      "snippet": "<a class=\"btn btn-Comfenalco-Personas\" href=\"/personas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-Comfenalco-Personas%5C%22%20href%3D%5C%22%2Fpersonas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/link[1]"
+      },
+      "ruleTime": 37,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 436,
+        "top": 776,
+        "height": 54,
+        "width": 209
+      },
+      "snippet": "<a class=\"btn btn-Comfenalco-Personas\" href=\"/personas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-Comfenalco-Personas%5C%22%20href%3D%5C%22%2Fpersonas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1135,
+        "top": 776,
+        "height": 54,
+        "width": 207
+      },
+      "snippet": "<a class=\"btn btn-Comfenalco-Personas\" href=\"/empresas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-Comfenalco-Personas%5C%22%20href%3D%5C%22%2Fempresas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[1]/section[1]/div[2]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/dialog[1]/link[2]"
+      },
+      "ruleTime": 30,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1135,
+        "top": 776,
+        "height": 54,
+        "width": 207
+      },
+      "snippet": "<a class=\"btn btn-Comfenalco-Personas\" href=\"/empresas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22btn%20btn-Comfenalco-Personas%5C%22%20href%3D%5C%22%2Fempresas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/span[2]/div[2]",
+        "aria": "/document[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1,
+        "top": -99978,
+        "height": 28,
+        "width": 88
+      },
+      "snippet": "<div class=\"wpthemeMenuLoading wpthemeMenuLoadingText wpthemeTemplateLoading\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22wpthemeMenuLoading%20wpthemeMenuLoadingText%20wpthemeTemplateLoading%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/img[1]",
+        "aria": "/document[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 30,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<img src=\"https://tracker.metricool.com/c3po.jpg?hash=959b9eb09884123c607a01bf43b35f8c\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Ftracker.metricool.com%2Fc3po.jpg%3Fhash%3D959b9eb09884123c607a01bf43b35f8c%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

@@ -1,0 +1,2429 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://laika.com.co/",
+  "titulo": "Laika Mascotas - Universo peludo",
+  "elementos_dom": 2586,
+  "fecha": "2026-12-12T17:24:37.554Z",
+  "conteos": {
+    "potentialviolation": 21,
+    "manual": 1,
+    "potentialrecommendation": 7,
+    "violation": 50,
+    "recommendation": 1
+  },
+  "resultados": [
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1455,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.youtube.com/channel/UC_Syn3ptKsOheb1Yz2MzGgA\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUC_Syn3ptKsOheb1Yz2MzGgA%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1455,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.youtube.com/channel/UC_Syn3ptKsOheb1Yz2MzGgA\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUC_Syn3ptKsOheb1Yz2MzGgA%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1488,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.facebook.com/Laikamascotascolombia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FLaikamascotascolombia%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/banner[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1488,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.facebook.com/Laikamascotascolombia\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FLaikamascotascolombia%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1520,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.instagram.com/laikamascotas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Flaikamascotas%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[3]",
+        "aria": "/document[1]/banner[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1520,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.instagram.com/laikamascotas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Flaikamascotas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[4]",
+        "aria": "/document[1]/banner[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1552,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.tiktok.com/@laikamascotas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40laikamascotas%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[4]",
+        "aria": "/document[1]/banner[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1552,
+        "top": 8,
+        "height": 20,
+        "width": 17
+      },
+      "snippet": "<a rel=\"noreferrer\" class=\"cursor-pointer text-white\" target=\"_blank\" href=\"https://www.tiktok.com/@laikamascotas\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20class%3D%5C%22cursor-pointer%20text-white%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.tiktok.com%2F%40laikamascotas%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 48,
+        "height": 80,
+        "width": 80
+      },
+      "snippet": "<a class=\"py-1\" href=\"/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22py-1%5C%22%20href%3D%5C%22%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/link[7]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 48,
+        "height": 80,
+        "width": 80
+      },
+      "snippet": "<svg viewBox=\"0 0 32 33\" fill=\"none\" height=\"80\" width=\"80\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20viewBox%3D%5C%220%200%2032%2033%5C%22%20fill%3D%5C%22none%5C%22%20height%3D%5C%2280%5C%22%20width%3D%5C%2280%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_form_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/form[1]",
+        "aria": "/document[1]/banner[1]/form[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"form\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 588,
+        "top": 62,
+        "height": 52,
+        "width": 640
+      },
+      "snippet": "<form class=\"background-white relative flex items-center rounded-[5px] bg-white border-1 border-solid\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_form_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22form%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cform%20class%3D%5C%22background-white%20relative%20flex%20items-center%20rounded-%5B5px%5D%20bg-white%20border-1%20border-solid%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_form_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/form[1]/input[1]",
+        "aria": "/document[1]/banner[1]/form[1]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_placeholder_only",
+      "message": "The ‘placeholder’ is the only visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 589,
+        "top": 63,
+        "height": 50,
+        "width": 594
+      },
+      "snippet": "<input value=\"\" class=\"block h-[50px] min-h-[50px] w-full border-[0] bg-transparent pl-4 text-sm font-normal text-gray-500 placeholder:text-gray-500 max-[991px]:h-[40px] max-[991px]:min-h-[40px]\" placeholder=\"Buscar productos, marcas y más...\" type=\"text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20%E2%80%98placeholder%E2%80%99%20is%20the%20only%20visible%20label%22%2C%22snippet%22%3A%22%3Cinput%20value%3D%5C%22%5C%22%20class%3D%5C%22block%20h-%5B50px%5D%20min-h-%5B50px%5D%20w-full%20border-%5B0%5D%20bg-transparent%20pl-4%20text-sm%20font-normal%20text-gray-500%20placeholder%3Atext-gray-500%20max-%5B991px%5D%3Ah-%5B40px%5D%20max-%5B991px%5D%3Amin-h-%5B40px%5D%5C%22%20placeholder%3D%5C%22Buscar%20productos%2C%20marcas%20y%20m%C3%A1s...%5C%22%20type%3D%5C%22text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_placeholder_only%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+        "aria": "/document[1]/banner[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1182,
+        "top": 68,
+        "height": 40,
+        "width": 45
+      },
+      "snippet": "<button class=\"relative flex h-[40px] w-[48px] basis-[48px] items-center justify-center text-gray-500\" type=\"submit\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22relative%20flex%20h-%5B40px%5D%20w-%5B48px%5D%20basis-%5B48px%5D%20items-center%20justify-center%20text-gray-500%5C%22%20type%3D%5C%22submit%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_child_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/ul[1]",
+        "aria": "/document[1]/banner[1]/list[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_invalid_child",
+      "message": "The element with role \"list\" owns the child element with the role \"graphics-document\" that is not one of the allowed role(s): \"listitem\"",
+      "messageArgs": [
+        "list",
+        "graphics-document",
+        "listitem"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1383,
+        "top": 76,
+        "height": 24,
+        "width": 186
+      },
+      "snippet": "<ul class=\"flex w-full justify-between pl-[0]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_child_valid.html#%7B%22message%22%3A%22The%20element%20with%20role%20%5C%22list%5C%22%20owns%20the%20child%20element%20with%20the%20role%20%5C%22graphics-document%5C%22%20that%20is%20not%20one%20of%20the%20allowed%20role(s)%3A%20%5C%22listitem%5C%22%22%2C%22snippet%22%3A%22%3Cul%20class%3D%5C%22flex%20w-full%20justify-between%20pl-%5B0%5D%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_invalid_child%22%2C%22ruleId%22%3A%22aria_child_valid%22%2C%22msgArgs%22%3A%5B%22list%22%2C%22graphics-document%22%2C%22listitem%22%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/header[1]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/ul[1]/a[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/list[3]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1536,
+        "top": 76,
+        "height": 24,
+        "width": 24
+      },
+      "snippet": "<svg class=\"feather feather-shopping-cart size-6 text-white\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"2\" stroke=\"currentColor\" fill=\"none\" viewBox=\"0 0 24 24\" height=\"24\" width=\"24\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22feather%20feather-shopping-cart%20size-6%20text-white%5C%22%20stroke-linejoin%3D%5C%22round%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20stroke-width%3D%5C%222%5C%22%20stroke%3D%5C%22currentColor%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2024%2024%5C%22%20height%3D%5C%2224%5C%22%20width%3D%5C%2224%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_region_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"region\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 242,
+        "height": 244,
+        "width": 1216
+      },
+      "snippet": "<div data-slot=\"carousel\" aria-roledescription=\"carousel\" role=\"region\" class=\"relative h-full w-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_region_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22region%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Cdiv%20data-slot%3D%5C%22carousel%5C%22%20aria-roledescription%3D%5C%22carousel%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22relative%20h-full%20w-full%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_region_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/group[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -864,
+        "top": 242,
+        "height": 220,
+        "width": 1216
+      },
+      "snippet": "<a href=\"/promociones\" class=\"relative block h-[220px] w-full max-md:h-[140px]\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpromociones%5C%22%20class%3D%5C%22relative%20block%20h-%5B220px%5D%20w-full%20max-md%3Ah-%5B140px%5D%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/main[1]/region[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 900,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 1\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%201%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[2]",
+        "aria": "/document[1]/main[1]/region[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 918,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 2\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-primary\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%202%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-primary%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[3]",
+        "aria": "/document[1]/main[1]/region[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 936,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 3\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%203%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[4]",
+        "aria": "/document[1]/main[1]/region[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 954,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 4\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%204%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[5]",
+        "aria": "/document[1]/main[1]/region[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 972,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 5\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%205%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[6]",
+        "aria": "/document[1]/main[1]/region[1]/button[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 990,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 6\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%206%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[1]/section[1]/div[1]/div[2]/button[7]",
+        "aria": "/document[1]/main[1]/region[1]/button[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1008,
+        "top": 474,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 7\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%207%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[2]/div[1]/div[1]/section[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 534,
+        "height": 300,
+        "width": 600
+      },
+      "snippet": "<a href=\"/perros\" class=\"flex h-full w-full items-center gap-2 rounded-md bg-[#FDF28B] md:p-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fperros%5C%22%20class%3D%5C%22flex%20h-full%20w-full%20items-center%20gap-2%20rounded-md%20bg-%5B%23FDF28B%5D%20md%3Ap-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[2]/div[1]/div[1]/section[2]/a[1]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 968,
+        "top": 534,
+        "height": 300,
+        "width": 600
+      },
+      "snippet": "<a href=\"/gatos\" class=\"flex h-full w-full items-center gap-2 rounded-md bg-[#A2E4F6] md:p-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fgatos%5C%22%20class%3D%5C%22flex%20h-full%20w-full%20items-center%20gap-2%20rounded-md%20bg-%5B%23A2E4F6%5D%20md%3Ap-0%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_region_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"region\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 956,
+        "height": 524,
+        "width": 1216
+      },
+      "snippet": "<div data-slot=\"carousel\" aria-roledescription=\"carousel\" role=\"region\" class=\"relative w-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_region_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22region%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Cdiv%20data-slot%3D%5C%22carousel%5C%22%20aria-roledescription%3D%5C%22carousel%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22relative%20w-full%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_region_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 365,
+        "top": 1262,
+        "height": 28,
+        "width": 80
+      },
+      "snippet": "<a href=\"/fresh-step-multi-cat-con-frebreze?from=favoriteProducts\" aria-label=\"Ver detalle de Fresh Step - Arena Multi Cat con Frebreze\" class=\"hover:text-primary cursor-pointer text-xl font-medium text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Ffresh-step-multi-cat-con-frebreze%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Fresh%20Step%20-%20Arena%20Multi%20Cat%20con%20Frebreze%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-medium%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[1]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 365,
+        "top": 1314,
+        "height": 30,
+        "width": 172
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[1]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 441,
+        "top": 1320,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[2]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 609,
+        "top": 1262,
+        "height": 28,
+        "width": 89
+      },
+      "snippet": "<a href=\"/fresh-breath-combo-kit-para-cachorro-59-ml-2-cepillos?from=favoriteProducts\" aria-label=\"Ver detalle de Fresh Breath - Combo Kit Para Cachorro 59 Ml + 2 Cepillos.\" class=\"hover:text-primary cursor-pointer text-xl font-medium text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Ffresh-breath-combo-kit-para-cachorro-59-ml-2-cepillos%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Fresh%20Breath%20-%20Combo%20Kit%20Para%20Cachorro%2059%20Ml%20%2B%202%20Cepillos.%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-medium%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[2]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 609,
+        "top": 1314,
+        "height": 30,
+        "width": 180
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[2]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 692,
+        "top": 1320,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"radix-_r_0_\" specified for the ARIA property 'aria-controls' value is not valid",
+      "messageArgs": [
+        "radix-_r_0_",
+        "aria-controls",
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 840,
+        "top": 957,
+        "height": 26,
+        "width": 83
+      },
+      "snippet": "<button style=\"padding: 5px 10px;\" data-slot=\"popover-trigger\" data-state=\"closed\" aria-controls=\"radix-_r_0_\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Ver información de la oferta\" class=\"z-10 flex items-center rounded-tl-[4px] rounded-br-[4px] text-left text-xs font-semibold bg-success absolute cursor-pointer gap-1\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22radix-_r_0_%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-controls'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22padding%3A%205px%2010px%3B%5C%22%20data-slot%3D%5C%22popover-trigger%5C%22%20data-state%3D%5C%22closed%5C%22%20aria-controls%3D%5C%22radix-_r_0_%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20aria-label%3D%5C%22Ver%20informaci%C3%B3n%20de%20la%20oferta%5C%22%20class%3D%5C%22z-10%20flex%20items-center%20rounded-tl-%5B4px%5D%20rounded-br-%5B4px%5D%20text-left%20text-xs%20font-semibold%20bg-success%20absolute%20cursor-pointer%20gap-1%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22radix-_r_0_%22%2C%22aria-controls%22%2C%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/button[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 600",
+      "messageArgs": [
+        "3.20",
+        12,
+        600,
+        "#ffffff",
+        "#4da15a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 850,
+        "top": 962,
+        "height": 16,
+        "width": 47
+      },
+      "snippet": "<span class=\"text-xs font-semibold text-white uppercase\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-xs%20font-semibold%20text-white%20uppercase%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C600%2C%22%23ffffff%22%2C%22%234da15a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '10 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "10 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-end\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'10%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-end%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2210%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '10 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "10 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-between gap-0.5\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'10%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-between%20gap-0.5%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%2210%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 700",
+      "messageArgs": [
+        "3.20",
+        12,
+        700,
+        "#4da15a",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1253,
+        "height": 16,
+        "width": 202
+      },
+      "snippet": "<span class=\"text-success text-xs font-bold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-success%20text-xs%20font-bold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C700%2C%22%234da15a%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1271,
+        "height": 28,
+        "width": 84
+      },
+      "snippet": "<a href=\"/hills-prescription-diet-metabolic-weight-managment-dog?from=favoriteProducts\" aria-label=\"Ver detalle de Hills Pd Metabolic - Alimento Perro Mantenimiento Peso Sabor Pollo\" class=\"hover:text-primary cursor-pointer text-xl font-semibold text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fhills-prescription-diet-metabolic-weight-managment-dog%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Hills%20Pd%20Metabolic%20-%20Alimento%20Perro%20Mantenimiento%20Peso%20Sabor%20Pollo%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-semibold%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 852,
+        "top": 1323,
+        "height": 30,
+        "width": 175
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[3]/button[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 931,
+        "top": 1329,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"radix-_r_1_\" specified for the ARIA property 'aria-controls' value is not valid",
+      "messageArgs": [
+        "radix-_r_1_",
+        "aria-controls",
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1083,
+        "top": 957,
+        "height": 26,
+        "width": 83
+      },
+      "snippet": "<button style=\"padding: 5px 10px;\" data-slot=\"popover-trigger\" data-state=\"closed\" aria-controls=\"radix-_r_1_\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Ver información de la oferta\" class=\"z-10 flex items-center rounded-tl-[4px] rounded-br-[4px] text-left text-xs font-semibold bg-success absolute cursor-pointer gap-1\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22radix-_r_1_%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-controls'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22padding%3A%205px%2010px%3B%5C%22%20data-slot%3D%5C%22popover-trigger%5C%22%20data-state%3D%5C%22closed%5C%22%20aria-controls%3D%5C%22radix-_r_1_%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20aria-label%3D%5C%22Ver%20informaci%C3%B3n%20de%20la%20oferta%5C%22%20class%3D%5C%22z-10%20flex%20items-center%20rounded-tl-%5B4px%5D%20rounded-br-%5B4px%5D%20text-left%20text-xs%20font-semibold%20bg-success%20absolute%20cursor-pointer%20gap-1%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22radix-_r_1_%22%2C%22aria-controls%22%2C%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/button[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 600",
+      "messageArgs": [
+        "3.20",
+        12,
+        600,
+        "#ffffff",
+        "#4da15a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1093,
+        "top": 962,
+        "height": 16,
+        "width": 47
+      },
+      "snippet": "<span class=\"text-xs font-semibold text-white uppercase\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-xs%20font-semibold%20text-white%20uppercase%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C600%2C%22%23ffffff%22%2C%22%234da15a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '5 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "5 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-end\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'5%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-end%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%225%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '5 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "5 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-between gap-0.5\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'5%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-between%20gap-0.5%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%225%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 700",
+      "messageArgs": [
+        "3.20",
+        12,
+        700,
+        "#4da15a",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 1253,
+        "height": 16,
+        "width": 202
+      },
+      "snippet": "<span class=\"text-success text-xs font-bold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-success%20text-xs%20font-bold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C700%2C%22%234da15a%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 1271,
+        "height": 28,
+        "width": 80
+      },
+      "snippet": "<a href=\"/nexgard-perros-de-4-hasta-10-kg?from=favoriteProducts\" aria-label=\"Ver detalle de NexGard - Perros De 4.1 Hasta 10 Kg.\" class=\"hover:text-primary cursor-pointer text-xl font-semibold text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fnexgard-perros-de-4-hasta-10-kg%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20NexGard%20-%20Perros%20De%204.1%20Hasta%2010%20Kg.%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-semibold%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]/button[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1095,
+        "top": 1323,
+        "height": 30,
+        "width": 171
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[4]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1169,
+        "top": 1329,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[5]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1338,
+        "top": 1262,
+        "height": 28,
+        "width": 71
+      },
+      "snippet": "<a href=\"/bonnat-grain-free-feline-sterilized?from=favoriteProducts\" aria-label=\"Ver detalle de Bonnat - Grain Free Feline Sterilized\" class=\"hover:text-primary cursor-pointer text-xl font-medium text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fbonnat-grain-free-feline-sterilized%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Bonnat%20-%20Grain%20Free%20Feline%20Sterilized%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-medium%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[5]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1338,
+        "top": 1314,
+        "height": 30,
+        "width": 173
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[5]/button[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1415,
+        "top": 1320,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[6]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1581,
+        "top": 1262,
+        "height": 28,
+        "width": 81
+      },
+      "snippet": "<a href=\"/reelds-galletas-blandas-swesi-bombonera?from=favoriteProducts\" aria-label=\"Ver detalle de Reeld´s Galletas Blandas Swesi Bombonera\" class=\"hover:text-primary cursor-pointer text-xl font-medium text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Freelds-galletas-blandas-swesi-bombonera%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Reeld%C2%B4s%20Galletas%20Blandas%20Swesi%20Bombonera%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-medium%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[6]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1581,
+        "top": 1314,
+        "height": 30,
+        "width": 174
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[6]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1658,
+        "top": 1320,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_id_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The 'id' \"radix-_r_2_\" specified for the ARIA property 'aria-controls' value is not valid",
+      "messageArgs": [
+        "radix-_r_2_",
+        "aria-controls",
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1813,
+        "top": 957,
+        "height": 26,
+        "width": 83
+      },
+      "snippet": "<button style=\"padding: 5px 10px;\" data-slot=\"popover-trigger\" data-state=\"closed\" aria-controls=\"radix-_r_2_\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Ver información de la oferta\" class=\"z-10 flex items-center rounded-tl-[4px] rounded-br-[4px] text-left text-xs font-semibold bg-success absolute cursor-pointer gap-1\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_id_unique.html#%7B%22message%22%3A%22The%20'id'%20%5C%22radix-_r_2_%5C%22%20specified%20for%20the%20ARIA%20property%20'aria-controls'%20value%20is%20not%20valid%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22padding%3A%205px%2010px%3B%5C%22%20data-slot%3D%5C%22popover-trigger%5C%22%20data-state%3D%5C%22closed%5C%22%20aria-controls%3D%5C%22radix-_r_2_%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22dialog%5C%22%20aria-label%3D%5C%22Ver%20informaci%C3%B3n%20de%20la%20oferta%5C%22%20class%3D%5C%22z-10%20flex%20items-center%20rounded-tl-%5B4px%5D%20rounded-br-%5B4px%5D%20text-left%20text-xs%20font-semibold%20bg-success%20absolute%20cursor-pointer%20gap-1%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_id_unique%22%2C%22msgArgs%22%3A%5B%22radix-_r_2_%22%2C%22aria-controls%22%2C%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/button[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 600",
+      "messageArgs": [
+        "3.20",
+        12,
+        600,
+        "#ffffff",
+        "#4da15a",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1823,
+        "top": 962,
+        "height": 16,
+        "width": 47
+      },
+      "snippet": "<span class=\"text-xs font-semibold text-white uppercase\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-xs%20font-semibold%20text-white%20uppercase%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C600%2C%22%23ffffff%22%2C%22%234da15a%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '5 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "5 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-end\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'5%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-end%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%225%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '5 % OFF' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "5 % OFF"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 1253,
+        "height": 100,
+        "width": 202
+      },
+      "snippet": "<div class=\"flex flex-col justify-between gap-0.5\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'5%20%25%20OFF'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22flex%20flex-col%20justify-between%20gap-0.5%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%225%20%25%20OFF%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.20 with its background is less than the WCAG AA minimum requirements for text of size 12px and weight of 700",
+      "messageArgs": [
+        "3.20",
+        12,
+        700,
+        "#4da15a",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 1253,
+        "height": 16,
+        "width": 202
+      },
+      "snippet": "<span class=\"text-success text-xs font-bold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.20%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2012px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-success%20text-xs%20font-bold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.20%22%2C12%2C700%2C%22%234da15a%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 1271,
+        "height": 28,
+        "width": 70
+      },
+      "snippet": "<a href=\"/natural-salvaje-dieta-al-vapor-de-pollo-sin-refrigeracion?from=favoriteProducts\" aria-label=\"Ver detalle de Salvaje - Dieta Cocinada Al Vapor Natural sin Refrigeración de Pollo\" class=\"hover:text-primary cursor-pointer text-xl font-semibold text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fnatural-salvaje-dieta-al-vapor-de-pollo-sin-refrigeracion%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Salvaje%20-%20Dieta%20Cocinada%20Al%20Vapor%20Natural%20sin%20Refrigeraci%C3%B3n%20de%20Pollo%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-semibold%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1825,
+        "top": 1323,
+        "height": 30,
+        "width": 165
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[7]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1893,
+        "top": 1329,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[8]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2068,
+        "top": 1262,
+        "height": 28,
+        "width": 68
+      },
+      "snippet": "<a href=\"/supernova-tilapia-en-salsa-para-gatos?from=favoriteProducts\" aria-label=\"Ver detalle de Supernova - Tilapia en Salsa para Gatos\" class=\"hover:text-primary cursor-pointer text-xl font-medium text-gray-900 transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fsupernova-tilapia-en-salsa-para-gatos%3Ffrom%3DfavoriteProducts%5C%22%20aria-label%3D%5C%22Ver%20detalle%20de%20Supernova%20-%20Tilapia%20en%20Salsa%20para%20Gatos%5C%22%20class%3D%5C%22hover%3Atext-primary%20cursor-pointer%20text-xl%20font-medium%20text-gray-900%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/group[8]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2068,
+        "top": 1314,
+        "height": 30,
+        "width": 164
+      },
+      "snippet": "<button class=\"border-membership hover:bg-membership/5 mt-1 h-[30px] w-fit max-w-full cursor-pointer items-center gap-0.5 rounded-md border bg-white p-1 transition-colors hidden md:flex\" aria-label=\"Ver precios Laika Member\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22border-membership%20hover%3Abg-membership%2F5%20mt-1%20h-%5B30px%5D%20w-fit%20max-w-full%20cursor-pointer%20items-center%20gap-0.5%20rounded-md%20border%20bg-white%20p-1%20transition-colors%20hidden%20md%3Aflex%5C%22%20aria-label%3D%5C%22Ver%20precios%20Laika%20Member%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/div[2]/div[1]/button[2]/span[2]/span[1]",
+        "aria": "/document[1]/main[1]/region[2]/group[8]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.66 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 600",
+      "messageArgs": [
+        "1.66",
+        13,
+        600,
+        "#f5c244",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2135,
+        "top": 1320,
+        "height": 20,
+        "width": 24
+      },
+      "snippet": "<span class=\"text-membership text-[13px] font-semibold\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.66%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20600%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22text-membership%20text-%5B13px%5D%20font-semibold%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.66%22%2C13%2C600%2C%22%23f5c244%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "aria": "/document[1]/main[1]/region[2]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 945,
+        "top": 1468,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 1\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-primary\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%201%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-primary%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[3]/section[1]/div[1]/div[1]/div[2]/div[2]/button[2]",
+        "aria": "/document[1]/main[1]/region[2]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 963,
+        "top": 1468,
+        "height": 12,
+        "width": 12
+      },
+      "snippet": "<button aria-label=\"Ir al slide 2\" class=\"inline-block cursor-pointer rounded-full border opacity-100 transition-all duration-300 ease-in-out mx-[2px] h-[10px] md:mx-[3px] md:h-[12px] w-[10px] md:w-[12px] border-primary bg-transparent\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20aria-label%3D%5C%22Ir%20al%20slide%202%5C%22%20class%3D%5C%22inline-block%20cursor-pointer%20rounded-full%20border%20opacity-100%20transition-all%20duration-300%20ease-in-out%20mx-%5B2px%5D%20h-%5B10px%5D%20md%3Amx-%5B3px%5D%20md%3Ah-%5B12px%5D%20w-%5B10px%5D%20md%3Aw-%5B12px%5D%20border-primary%20bg-transparent%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_region_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/main[1]/div[7]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"region\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 3002,
+        "height": 408,
+        "width": 1216
+      },
+      "snippet": "<div data-slot=\"carousel\" aria-roledescription=\"carousel\" role=\"region\" class=\"relative w-full\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_region_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22region%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Cdiv%20data-slot%3D%5C%22carousel%5C%22%20aria-roledescription%3D%5C%22carousel%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22relative%20w-full%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_region_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 3611,
+        "height": 17,
+        "width": 140
+      },
+      "snippet": "<a class=\"text-sm text-gray-700 transition-colors duration-200 hover:text-[#3C2654] max-[767px]:text-xs\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://proyectoe.buk.co/trabaja-con-nosotros?filter=auxiliu#SER_LAIKER_DE_CORAZÓN\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-sm%20text-gray-700%20transition-colors%20duration-200%20hover%3Atext-%5B%233C2654%5D%20max-%5B767px%5D%3Atext-xs%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fproyectoe.buk.co%2Ftrabaja-con-nosotros%3Ffilter%3Dauxiliu%23SER_LAIKER_DE_CORAZ%C3%93N%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 3683,
+        "height": 17,
+        "width": 30
+      },
+      "snippet": "<a class=\"text-sm text-gray-700 transition-colors duration-200 hover:text-[#3C2654] max-[767px]:text-xs\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://blog.laika.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-sm%20text-gray-700%20transition-colors%20duration-200%20hover%3Atext-%5B%233C2654%5D%20max-%5B767px%5D%3Atext-xs%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fblog.laika.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_form_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"form\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1301,
+        "top": 3643,
+        "height": 40,
+        "width": 268
+      },
+      "snippet": "<form>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_form_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22form%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cform%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_form_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/input[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/textbox[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_placeholder_only",
+      "message": "The ‘placeholder’ is the only visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1301,
+        "top": 3643,
+        "height": 40,
+        "width": 216
+      },
+      "snippet": "<input value=\"\" name=\"email\" class=\"border-input ring-offset-background placeholder:text-muted-foreground focus:border-primary h-10 w-full rounded-lg border border-gray-300 px-3 py-2 text-base font-light text-black file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-sm placeholder:font-light focus:border focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 text-sm font-light max-md:text-xs \" placeholder=\"Correo electrónico\" type=\"email\" id=\"email\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20%E2%80%98placeholder%E2%80%99%20is%20the%20only%20visible%20label%22%2C%22snippet%22%3A%22%3Cinput%20value%3D%5C%22%5C%22%20name%3D%5C%22email%5C%22%20class%3D%5C%22border-input%20ring-offset-background%20placeholder%3Atext-muted-foreground%20focus%3Aborder-primary%20h-10%20w-full%20rounded-lg%20border%20border-gray-300%20px-3%20py-2%20text-base%20font-light%20text-black%20file%3Aborder-0%20file%3Abg-transparent%20file%3Atext-sm%20file%3Afont-medium%20placeholder%3Atext-sm%20placeholder%3Afont-light%20focus%3Aborder%20focus-visible%3Aoutline-none%20disabled%3Acursor-not-allowed%20disabled%3Aopacity-50%20text-sm%20font-light%20max-md%3Atext-xs%20%5C%22%20placeholder%3D%5C%22Correo%20electr%C3%B3nico%5C%22%20type%3D%5C%22email%5C%22%20id%3D%5C%22email%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_placeholder_only%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[1]/div[1]/div[2]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/form[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1520,
+        "top": 3643,
+        "height": 40,
+        "width": 48
+      },
+      "snippet": "<button type=\"submit\" class=\"flex w-full items-center justify-center gap-1 rounded-lg border px-6 py-2.5 cursor-pointer bg-primary border-primary text-white hover:bg-primary-dark bg-primary! flex h-10! w-10! shrink-0 items-center justify-center rounded-md border-none! text-white transition-colors duration-200 hover:bg-[#8B6BAE]! disabled:opacity-50\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22submit%5C%22%20class%3D%5C%22flex%20w-full%20items-center%20justify-center%20gap-1%20rounded-lg%20border%20px-6%20py-2.5%20cursor-pointer%20bg-primary%20border-primary%20text-white%20hover%3Abg-primary-dark%20bg-primary!%20flex%20h-10!%20w-10!%20shrink-0%20items-center%20justify-center%20rounded-md%20border-none!%20text-white%20transition-colors%20duration-200%20hover%3Abg-%5B%238B6BAE%5D!%20disabled%3Aopacity-50%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 3857,
+        "height": 17,
+        "width": 153
+      },
+      "snippet": "<a class=\"text-primary-vibrant hover:text-primary-dark font-normal hover:underline\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.sic.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-primary-vibrant%20hover%3Atext-primary-dark%20font-normal%20hover%3Aunderline%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.sic.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.23 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.23",
+        14,
+        400,
+        "#a675f7",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 3857,
+        "height": 17,
+        "width": 153
+      },
+      "snippet": "<a class=\"text-primary-vibrant hover:text-primary-dark font-normal hover:underline\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.sic.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.23%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-primary-vibrant%20hover%3Atext-primary-dark%20font-normal%20hover%3Aunderline%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.sic.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.23%22%2C14%2C400%2C%22%23a675f7%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.23 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.23",
+        14,
+        400,
+        "#a675f7",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 418,
+        "top": 3881,
+        "height": 17,
+        "width": 122
+      },
+      "snippet": "<a class=\"text-primary-vibrant hover:text-primary-dark font-normal hover:underline\" href=\"tel:+573009108496\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.23%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-primary-vibrant%20hover%3Atext-primary-dark%20font-normal%20hover%3Aunderline%5C%22%20href%3D%5C%22tel%3A%2B573009108496%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.23%22%2C14%2C400%2C%22%23a675f7%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[2]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.23 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.23",
+        14,
+        400,
+        "#a675f7",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 849,
+        "top": 3881,
+        "height": 17,
+        "width": 178
+      },
+      "snippet": "<a class=\"text-primary-vibrant hover:text-primary-dark font-normal underline\" href=\"mailto:contabilidad@laika.com.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.23%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22text-primary-vibrant%20hover%3Atext-primary-dark%20font-normal%20underline%5C%22%20href%3D%5C%22mailto%3Acontabilidad%40laika.com.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.23%22%2C14%2C400%2C%22%23a675f7%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    }
+  ]
+}

@@ -1,0 +1,3279 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.cohan.org.co/",
+  "titulo": "Cohan – Más Vital",
+  "elementos_dom": 849,
+  "fecha": "2026-12-13T02:49:42.295Z",
+  "conteos": {
+    "potentialviolation": 24,
+    "manual": 1,
+    "potentialrecommendation": 6,
+    "violation": 33,
+    "recommendation": 46
+  },
+  "resultados": [
+    {
+      "ruleId": "html_skipnav_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<html style=\"overflow-y: hidden;\" lang=\"es\" class=\"js_active vc_desktop vc_transform vc_transform js\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/html_skipnav_exists.html#%7B%22message%22%3A%22Verify%20there%20is%20a%20way%20to%20bypass%20blocks%20of%20content%20that%20are%20repeated%20on%20multiple%20Web%20pages%22%2C%22snippet%22%3A%22%3Chtml%20style%3D%5C%22overflow-y%3A%20hidden%3B%5C%22%20lang%3D%5C%22es%5C%22%20class%3D%5C%22js_active%20vc_desktop%20vc_transform%20vc_transform%20js%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22html_skipnav_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<html style=\"overflow-y: hidden;\" lang=\"es\" class=\"js_active vc_desktop vc_transform vc_transform js\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Chtml%20style%3D%5C%22overflow-y%3A%20hidden%3B%5C%22%20lang%3D%5C%22es%5C%22%20class%3D%5C%22js_active%20vc_desktop%20vc_transform%20vc_transform%20js%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "meta_viewport_zoomable",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/meta[2]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_zoomable",
+      "message": "Confirm the 'meta[name=viewport]' with \" maximum-scale=1\" can be zoomed by user",
+      "messageArgs": [
+        " maximum-scale=1"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<meta content=\"width=device-width, initial-scale=1, maximum-scale=1\" name=\"viewport\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/meta_viewport_zoomable.html#%7B%22message%22%3A%22Confirm%20the%20'meta%5Bname%3Dviewport%5D'%20with%20%5C%22%20maximum-scale%3D1%5C%22%20can%20be%20zoomed%20by%20user%22%2C%22snippet%22%3A%22%3Cmeta%20content%3D%5C%22width%3Ddevice-width%2C%20initial-scale%3D1%2C%20maximum-scale%3D1%5C%22%20name%3D%5C%22viewport%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_zoomable%22%2C%22ruleId%22%3A%22meta_viewport_zoomable%22%2C%22msgArgs%22%3A%5B%22%20maximum-scale%3D1%22%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style type=\"text/css\" id=\"wp-emoji-styles-inline-css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20type%3D%5C%22text%2Fcss%5C%22%20id%3D%5C%22wp-emoji-styles-inline-css%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_background_decorative",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[11]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify the CSS background image does not convey important information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style id=\"wp-custom-css\" type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_background_decorative.html#%7B%22message%22%3A%22Verify%20the%20CSS%20background%20image%20does%20not%20convey%20important%20information%22%2C%22snippet%22%3A%22%3Cstyle%20id%3D%5C%22wp-custom-css%5C%22%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_background_decorative%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1865,
+        "top": 0,
+        "height": 45,
+        "width": 45
+      },
+      "snippet": "<a class=\"sliding-top-control\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22sliding-top-control%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/header[1]/div[2]/div[1]/div[1]/div[1]/div[2]/nav[1]/ul[1]/li[1]/a[1]/span[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 4.41 with its background is less than the WCAG AA minimum requirements for text of size 18px and weight of 400",
+      "messageArgs": [
+        "4.41",
+        18,
+        400,
+        "#64c2c8",
+        "#184882",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 783,
+        "height": 30,
+        "width": 55
+      },
+      "snippet": "<span>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%204.41%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2018px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%224.41%22%2C18%2C400%2C%22%2364c2c8%22%2C%22%23184882%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[2]/header[1]/div[2]/div[1]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1581,
+        "top": 785,
+        "height": 20,
+        "width": 28
+      },
+      "snippet": "<a href=\"#\" id=\"search_button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23%5C%22%20id%3D%5C%22search_button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 331,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 331,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/mundo-asociados/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fmundo-asociados%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 331,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/mundo-asociados/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fmundo-asociados%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[1]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 331,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados.png 713w\" title=\"Mundo asociados\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Mundo-asociados-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados.png%20713w%5C%22%20title%3D%5C%22Mundo%20asociados%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FMundo-asociados-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 556,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 556,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/dispensacion-de-medicamentos/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fdispensacion-de-medicamentos%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 556,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/dispensacion-de-medicamentos/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fdispensacion-de-medicamentos%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[2]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 556,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos.png 713w\" title=\"Dispensacion de medicamentos\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Dispensacion-de-medicamentos-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos.png%20713w%5C%22%20title%3D%5C%22Dispensacion%20de%20medicamentos%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FDispensacion-de-medicamentos-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_blank\" href=\"https://politecnicocohan.edu.co/cursos-virtuales/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fpolitecnicocohan.edu.co%2Fcursos-virtuales%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_blank\" href=\"https://politecnicocohan.edu.co/cursos-virtuales/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fpolitecnicocohan.edu.co%2Fcursos-virtuales%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_blank\" href=\"https://politecnicocohan.edu.co/cursos-virtuales/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fpolitecnicocohan.edu.co%2Fcursos-virtuales%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[3]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan.png 714w\" title=\"Politecnico cohan\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Politecnico-cohan-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan.png%20714w%5C%22%20title%3D%5C%22Politecnico%20cohan%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FPolitecnico-cohan-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/turno-virtual/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fturno-virtual%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/turno-virtual/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fturno-virtual%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[4]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual.png 713w\" title=\"Turno virtual\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Turno-virtual-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual.png%20713w%5C%22%20title%3D%5C%22Turno%20virtual%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FTurno-virtual-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1231,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1231,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.avalpaycenter.com/wps/portal/portal-de-pagos/web/pagos-aval/resultado-busqueda/realizar-pago?idConv=0623\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.avalpaycenter.com%2Fwps%2Fportal%2Fportal-de-pagos%2Fweb%2Fpagos-aval%2Fresultado-busqueda%2Frealizar-pago%3FidConv%3D0623%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[5]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1231,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.avalpaycenter.com/wps/portal/portal-de-pagos/web/pagos-aval/resultado-busqueda/realizar-pago?idConv=0623\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.avalpaycenter.com%2Fwps%2Fportal%2Fportal-de-pagos%2Fweb%2Fpagos-aval%2Fresultado-busqueda%2Frealizar-pago%3FidConv%3D0623%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[5]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1231,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-350x350.png 350w, https://www.cohan.org.co/wp-content/uploads/2026/09/PSE.png 714w\" title=\"PSE\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/09/PSE-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-350x350.png%20350w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE.png%20714w%5C%22%20title%3D%5C%22PSE%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPSE-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1456,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[6]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1456,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://portaldepagos.cohan.org.co:449/portalrecaudo/Login.aspx\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fportaldepagos.cohan.org.co%3A449%2Fportalrecaudo%2FLogin.aspx%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[6]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1456,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://portaldepagos.cohan.org.co:449/portalrecaudo/Login.aspx\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fportaldepagos.cohan.org.co%3A449%2Fportalrecaudo%2FLogin.aspx%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[6]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1456,
+        "top": 860,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-350x350.png 350w, https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos.png 714w\" title=\"Pasarela de pagos\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/09/Pasarela-de-pagos-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-350x350.png%20350w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos.png%20714w%5C%22%20title%3D%5C%22Pasarela%20de%20pagos%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F09%2FPasarela-de-pagos-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[7]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion-112x75.png 112w\" title=\"comercializacion\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/comercializacion.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion-112x75.png%20112w%5C%22%20title%3D%5C%22comercializacion%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2Fcomercializacion.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1356,
+        "height": 81,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[1]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1352,
+        "height": 88,
+        "width": 362
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1453,
+        "height": 112,
+        "width": 399
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[8]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1-112x75.png 112w\" title=\"SF\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/SF-1.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1-112x75.png%20112w%5C%22%20title%3D%5C%22SF%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FSF-1.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1356,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[2]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1352,
+        "height": 61,
+        "width": 303
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1426,
+        "height": 135,
+        "width": 408
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[3]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[3]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[9]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1065,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario-112x75.png 112w\" title=\"Intrahospitalario\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Intrahospitalario.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario-112x75.png%20112w%5C%22%20title%3D%5C%22Intrahospitalario%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FIntrahospitalario.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1356,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[3]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1352,
+        "height": 61,
+        "width": 300
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[3]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1426,
+        "height": 158,
+        "width": 415
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[10]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1-112x75.png 112w\" title=\"CEDI\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/CEDI-1.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1-112x75.png%20112w%5C%22%20title%3D%5C%22CEDI%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCEDI-1.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1876,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[4]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1872,
+        "height": 61,
+        "width": 401
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 1946,
+        "height": 89,
+        "width": 412
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[11]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1-112x75.png 112w\" title=\"CDDP\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/CDDP-1.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1-112x75.png%20112w%5C%22%20title%3D%5C%22CDDP%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FCDDP-1.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1876,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[5]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1872,
+        "height": 61,
+        "width": 376
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 1946,
+        "height": 89,
+        "width": 397
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[3]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[12]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[3]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[12]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1586,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion-112x75.png 112w\" title=\"Negociacion\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Negociacion.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion-112x75.png%20112w%5C%22%20title%3D%5C%22Negociacion%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNegociacion.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1876,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[6]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1872,
+        "height": 61,
+        "width": 336
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[3]/div[1]/div[1]/div[3]/div[1]/p[1]",
+        "aria": "/document[1]/paragraph[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 1945,
+        "height": 138,
+        "width": 420
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/heading[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2145,
+        "height": 30,
+        "width": 1320
+      },
+      "snippet": "<h2 class=\"vc_custom_heading vc_do_custom_heading titulo-grande wpb_animate_when_almost_visible wpb_fadeInUp fadeInUp\" style=\"color: #254681;text-align: center;font-family:Source Sans Pro;font-weight:700;font-style:normal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22vc_custom_heading%20vc_do_custom_heading%20titulo-grande%20wpb_animate_when_almost_visible%20wpb_fadeInUp%20fadeInUp%5C%22%20style%3D%5C%22color%3A%20%23254681%3Btext-align%3A%20center%3Bfont-family%3ASource%20Sans%20Pro%3Bfont-weight%3A700%3Bfont-style%3Anormal%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[13]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2252,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2543,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[8]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2539,
+        "height": 61,
+        "width": 322
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2613,
+        "height": 158,
+        "width": 410
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 2252,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[14]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 2252,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-112x75.png 112w, https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1-524x350.png 524w\" title=\"COHANDRO_1\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/06/COHANDRO_1.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-112x75.png%20112w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1-524x350.png%20524w%5C%22%20title%3D%5C%22COHANDRO_1%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FCOHANDRO_1.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 2543,
+        "height": 81,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[9]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 2539,
+        "height": 88,
+        "width": 358
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[3]/div[1]/p[1]/span[1]",
+        "aria": "/document[1]/paragraph[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 759,
+        "top": 2640,
+        "height": 158,
+        "width": 417
+      },
+      "snippet": "<span style=\"font-weight: 400;\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cspan%20style%3D%5C%22font-weight%3A%20400%3B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[15]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2252,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[15]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2252,
+        "height": 281,
+        "width": 420
+      },
+      "snippet": "<img sizes=\"(max-width: 800px) 100vw, 800px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro.png 800w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-300x200.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-768x513.png 768w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-219x146.png 219w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-50x33.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-112x75.png 112w, https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro-524x350.png 524w\" title=\"Nuevo SF centro\" alt=\"\" class=\"vc_single_image-img attachment-large\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/06/Nuevo-SF-centro.png\" height=\"534\" width=\"800\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20800px)%20100vw%2C%20800px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro.png%20800w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-300x200.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-768x513.png%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-219x146.png%20219w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-50x33.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-112x75.png%20112w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro-524x350.png%20524w%5C%22%20title%3D%5C%22Nuevo%20SF%20centro%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-large%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F06%2FNuevo-SF-centro.png%5C%22%20height%3D%5C%22534%5C%22%20width%3D%5C%22800%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]",
+        "aria": "/document[1]/heading[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2543,
+        "height": 54,
+        "width": 420
+      },
+      "snippet": "<h3>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch3%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[3]/div[1]/h3[1]/span[1]/strong[1]",
+        "aria": "/document[1]/heading[10]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        25,
+        700,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2539,
+        "height": 61,
+        "width": 363
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C25%2C700%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[3]/div[1]/p[1]",
+        "aria": "/document[1]/paragraph[9]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2612,
+        "height": 138,
+        "width": 420
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[3]/div[3]/div[1]/div[1]/div[3]/div[1]/p[2]",
+        "aria": "/document[1]/paragraph[10]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        15,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1209,
+        "top": 2765,
+        "height": 115,
+        "width": 420
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C15%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/heading[11]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 2920,
+        "height": 30,
+        "width": 1320
+      },
+      "snippet": "<h2 class=\"vc_custom_heading vc_do_custom_heading titulo-grande wpb_animate_when_almost_visible wpb_fadeInUp fadeInUp\" style=\"color: #254681;text-align: center;font-family:Source Sans Pro;font-weight:700;font-style:normal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22vc_custom_heading%20vc_do_custom_heading%20titulo-grande%20wpb_animate_when_almost_visible%20wpb_fadeInUp%20fadeInUp%5C%22%20style%3D%5C%22color%3A%20%23254681%3Btext-align%3A%20center%3Bfont-family%3ASource%20Sans%20Pro%3Bfont-weight%3A700%3Bfont-style%3Anormal%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_src_valid",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify <frame> content is accessible",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 321,
+        "top": 3007,
+        "height": 300,
+        "width": 873
+      },
+      "snippet": "<iframe allowfullscreen=\"\" style=\"border:0\" frameborder=\"0\" height=\"300\" width=\"1080\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%3A0x330015cd75b5d99c!2sCooperativa+Cohan!5e0!3m2!1ses!2sco!4v1467839897066\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_src_valid.html#%7B%22message%22%3A%22Verify%20%3Cframe%3E%20content%20is%20accessible%22%2C%22snippet%22%3A%22%3Ciframe%20allowfullscreen%3D%5C%22%5C%22%20style%3D%5C%22border%3A0%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22300%5C%22%20width%3D%5C%221080%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fembed%3Fpb%3D!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%253A0x330015cd75b5d99c!2sCooperativa%2BCohan!5e0!3m2!1ses!2sco!4v1467839897066%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22frame_src_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "frame_title_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Inline frame does not have a 'title' attribute",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 321,
+        "top": 3007,
+        "height": 300,
+        "width": 873
+      },
+      "snippet": "<iframe allowfullscreen=\"\" style=\"border:0\" frameborder=\"0\" height=\"300\" width=\"1080\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%3A0x330015cd75b5d99c!2sCooperativa+Cohan!5e0!3m2!1ses!2sco!4v1467839897066\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/frame_title_exists.html#%7B%22message%22%3A%22Inline%20frame%20does%20not%20have%20a%20'title'%20attribute%22%2C%22snippet%22%3A%22%3Ciframe%20allowfullscreen%3D%5C%22%5C%22%20style%3D%5C%22border%3A0%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22300%5C%22%20width%3D%5C%221080%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fembed%3Fpb%3D!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%253A0x330015cd75b5d99c!2sCooperativa%2BCohan!5e0!3m2!1ses!2sco!4v1467839897066%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22frame_title_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/iframe[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 30,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 321,
+        "top": 3007,
+        "height": 300,
+        "width": 873
+      },
+      "snippet": "<iframe allowfullscreen=\"\" style=\"border:0\" frameborder=\"0\" height=\"300\" width=\"1080\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%3A0x330015cd75b5d99c!2sCooperativa+Cohan!5e0!3m2!1ses!2sco!4v1467839897066\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ciframe%20allowfullscreen%3D%5C%22%5C%22%20style%3D%5C%22border%3A0%5C%22%20frameborder%3D%5C%220%5C%22%20height%3D%5C%22300%5C%22%20width%3D%5C%221080%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fembed%3Fpb%3D!1m18!1m12!1m3!1d3966.28468205577!2d-75.57605893982281!3d6.226146129141216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429cad1a986f7%253A0x330015cd75b5d99c!2sCooperativa%2BCohan!5e0!3m2!1ses!2sco!4v1467839897066%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[2]/h4[1]",
+        "aria": "/document[1]/heading[12]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1309,
+        "top": 3037,
+        "height": 25,
+        "width": 320
+      },
+      "snippet": "<h4>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch4%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[2]/div[2]/h4[1]",
+        "aria": "/document[1]/heading[13]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1309,
+        "top": 3117,
+        "height": 25,
+        "width": 320
+      },
+      "snippet": "<h4>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch4%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/div[3]/div[2]/h4[1]",
+        "aria": "/document[1]/heading[14]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1309,
+        "top": 3197,
+        "height": 25,
+        "width": 320
+      },
+      "snippet": "<h4>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch4%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[3]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[16]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[16]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/trabaja-con-nosotros-3/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Ftrabaja-con-nosotros-3%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[16]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/trabaja-con-nosotros-3/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Ftrabaja-con-nosotros-3%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[3]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[16]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 781,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros.png 713w\" title=\"Trabaja con nosotros\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Trabaja-con-nosotros-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros.png%20713w%5C%22%20title%3D%5C%22Trabaja%20con%20nosotros%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FTrabaja-con-nosotros-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[4]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[17]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[17]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/medios-cohan/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fmedios-cohan%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]",
+        "aria": "/document[1]/figure[17]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<a class=\"vc_single_image-wrapper   vc_box_border_grey\" target=\"_self\" href=\"https://www.cohan.org.co/medios-cohan/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22vc_single_image-wrapper%20%20%20vc_box_border_grey%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fmedios-cohan%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/div[4]/div[1]/div[1]/div[1]/figure[1]/a[1]/img[1]",
+        "aria": "/document[1]/figure[17]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1006,
+        "top": 3345,
+        "height": 150,
+        "width": 150
+      },
+      "snippet": "<img sizes=\"(max-width: 150px) 100vw, 150px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-150x150.png 150w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-300x300.png 300w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-146x146.png 146w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-50x50.png 50w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-75x75.png 75w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-85x85.png 85w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-80x80.png 80w, https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios.png 714w\" title=\"Nuestros medios\" alt=\"\" class=\"vc_single_image-img attachment-thumbnail\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/02/Nuestros-medios-150x150.png\" height=\"150\" width=\"150\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%20150px)%20100vw%2C%20150px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-150x150.png%20150w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-300x300.png%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-146x146.png%20146w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-50x50.png%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-75x75.png%2075w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-85x85.png%2085w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-80x80.png%2080w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios.png%20714w%5C%22%20title%3D%5C%22Nuestros%20medios%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-thumbnail%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F02%2FNuestros-medios-150x150.png%5C%22%20height%3D%5C%22150%5C%22%20width%3D%5C%22150%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "figure_label_exists",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/div[1]/div[1]/div[1]/div[1]/figure[1]",
+        "aria": "/document[1]/figure[18]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "The <figure> element does not have an associated label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3530,
+        "height": 150,
+        "width": 1920
+      },
+      "snippet": "<figure class=\"wpb_wrapper vc_figure\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/figure_label_exists.html#%7B%22message%22%3A%22The%20%3Cfigure%3E%20element%20does%20not%20have%20an%20associated%20label%22%2C%22snippet%22%3A%22%3Cfigure%20class%3D%5C%22wpb_wrapper%20vc_figure%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22figure_label_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_null",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/div[1]/div[1]/div[1]/div[1]/figure[1]/div[1]/img[1]",
+        "aria": "/document[1]/figure[18]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_decorative",
+      "message": "The image 'alt' attribute is empty, but the 'title' attribute is not empty",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3530,
+        "height": 150,
+        "width": 1920
+      },
+      "snippet": "<img sizes=\"(max-width: 2560px) 100vw, 2560px\" srcset=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-scaled.jpg 2560w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-300x23.jpg 300w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-1024x80.jpg 1024w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-768x60.jpg 768w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-1536x119.jpg 1536w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-2048x159.jpg 2048w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-260x20.jpg 260w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-50x4.jpg 50w, https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-150x12.jpg 150w\" title=\"Logos footer\" alt=\"\" class=\"vc_single_image-img attachment-full\" src=\"https://www.cohan.org.co/wp-content/uploads/2026/01/Logos-footer-2-scaled.jpg\" height=\"199\" width=\"2560\" decoding=\"async\" loading=\"lazy\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_null.html#%7B%22message%22%3A%22The%20image%20'alt'%20attribute%20is%20empty%2C%20but%20the%20'title'%20attribute%20is%20not%20empty%22%2C%22snippet%22%3A%22%3Cimg%20sizes%3D%5C%22(max-width%3A%202560px)%20100vw%2C%202560px%5C%22%20srcset%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-scaled.jpg%202560w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-300x23.jpg%20300w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-1024x80.jpg%201024w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-768x60.jpg%20768w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-1536x119.jpg%201536w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-2048x159.jpg%202048w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-260x20.jpg%20260w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-50x4.jpg%2050w%2C%20https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-150x12.jpg%20150w%5C%22%20title%3D%5C%22Logos%20footer%5C%22%20alt%3D%5C%22%5C%22%20class%3D%5C%22vc_single_image-img%20attachment-full%5C%22%20src%3D%5C%22https%3A%2F%2Fwww.cohan.org.co%2Fwp-content%2Fuploads%2F2026%2F01%2FLogos-footer-2-scaled.jpg%5C%22%20height%3D%5C%22199%5C%22%20width%3D%5C%222560%5C%22%20decoding%3D%5C%22async%5C%22%20loading%3D%5C%22lazy%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_decorative%22%2C%22ruleId%22%3A%22img_alt_null%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_misuse",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"contentinfo\" role is present without an element with \"main\" role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 3679,
+        "height": 277,
+        "width": 1910
+      },
+      "snippet": "<footer class=\"clearfix\" id=\"Footer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_misuse.html#%7B%22message%22%3A%22Element%20with%20%5C%22contentinfo%5C%22%20role%20is%20present%20without%20an%20element%20with%20%5C%22main%5C%22%20role%22%2C%22snippet%22%3A%22%3Cfooter%20class%3D%5C%22clearfix%5C%22%20id%3D%5C%22Footer%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_contentinfo_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_complementary_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[1]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"complementary\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 3694,
+        "height": 163,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_complementary_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22complementary%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-4%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_complementary_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[1]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"complementary\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "complementary",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 309,
+        "top": 3694,
+        "height": 163,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-4\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22complementary%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-4%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22complementary%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_complementary_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[2]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"complementary\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 749,
+        "top": 3694,
+        "height": 137,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-6\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_complementary_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22complementary%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-6%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_complementary_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[2]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"complementary\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "complementary",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 749,
+        "top": 3694,
+        "height": 137,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-6\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22complementary%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-6%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22complementary%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_complementary_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[3]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"complementary\" role does not have a label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1189,
+        "top": 3694,
+        "height": 134,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-9\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_complementary_labelled.html#%7B%22message%22%3A%22Element%20with%20%5C%22complementary%5C%22%20role%20does%20not%20have%20a%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-9%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_complementary_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_landmark_name_unique",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[1]/div[1]/div[3]/aside[1]",
+        "aria": "/document[1]/contentinfo[1]/complementary[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"complementary\" landmarks within the same parent region are not distinguished from one another because they have the same \"\" label",
+      "messageArgs": [
+        "complementary",
+        ""
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1189,
+        "top": 3694,
+        "height": 134,
+        "width": 414
+      },
+      "snippet": "<aside class=\"widget widget_text\" id=\"text-9\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_landmark_name_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22complementary%5C%22%20landmarks%20within%20the%20same%20parent%20region%20are%20not%20distinguished%20from%20one%20another%20because%20they%20have%20the%20same%20%5C%22%5C%22%20label%22%2C%22snippet%22%3A%22%3Caside%20class%3D%5C%22widget%20widget_text%5C%22%20id%3D%5C%22text-9%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_landmark_name_unique%22%2C%22msgArgs%22%3A%5B%22complementary%22%2C%22%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_child_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[2]/footer[1]/div[2]/div[1]/div[1]/ul[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_no_child",
+      "message": "The element with role \"list\" does not own any child element with any of the following role(s): \"listitem\"",
+      "messageArgs": [
+        "list",
+        "listitem"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1609,
+        "top": 3903,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<ul class=\"social\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_child_valid.html#%7B%22message%22%3A%22The%20element%20with%20role%20%5C%22list%5C%22%20does%20not%20own%20any%20child%20element%20with%20any%20of%20the%20following%20role(s)%3A%20%5C%22listitem%5C%22%22%2C%22snippet%22%3A%22%3Cul%20class%3D%5C%22social%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_no_child%22%2C%22ruleId%22%3A%22aria_child_valid%22%2C%22msgArgs%22%3A%5B%22list%22%2C%22listitem%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]",
+        "aria": "/document[1]/list[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1870,
+        "top": 540,
+        "height": 180,
+        "width": 200
+      },
+      "snippet": "<ul class=\"ssb-light-hover\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cul%20class%3D%5C%22ssb-light-hover%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]/li[1]/p[1]/a[1]",
+        "aria": "/document[1]/list[2]/listitem[1]/paragraph[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1870,
+        "top": 540,
+        "height": 45,
+        "width": 200
+      },
+      "snippet": "<a tabindex=\"0\" role=\"button\" aria-label=\"Soy Lucia (opens in new window)\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://api.whatsapp.com/send/?phone=%2B573336025150&text&type=phone_number&app_absent=0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22Soy%20Lucia%20(opens%20in%20new%20window)%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%2F%3Fphone%3D%252B573336025150%26text%26type%3Dphone_number%26app_absent%3D0%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]/li[1]/p[1]/a[1]/span[2]",
+        "aria": "/document[1]/list[2]/listitem[1]/paragraph[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.25 with its background is less than the WCAG AA minimum requirements for text of size 15px and weight of 400",
+      "messageArgs": [
+        "2.25",
+        15,
+        400,
+        "#ffffff",
+        "#41c552",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1924,
+        "top": 540,
+        "height": 45,
+        "width": 50
+      },
+      "snippet": "<span class=\"ssb-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.25%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2015px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22ssb-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.25%22%2C15%2C400%2C%22%23ffffff%22%2C%22%2341c552%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]/li[2]/p[1]/a[1]",
+        "aria": "/document[1]/list[2]/listitem[2]/paragraph[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1870,
+        "top": 585,
+        "height": 45,
+        "width": 200
+      },
+      "snippet": "<a tabindex=\"0\" role=\"button\" aria-label=\"Facebook (opens in new window)\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.facebook.com/CooperativaCOHAN\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22Facebook%20(opens%20in%20new%20window)%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FCooperativaCOHAN%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]/li[3]/p[1]/a[1]",
+        "aria": "/document[1]/list[2]/listitem[3]/paragraph[1]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1870,
+        "top": 630,
+        "height": 45,
+        "width": 200
+      },
+      "snippet": "<a tabindex=\"0\" role=\"button\" aria-label=\"X (opens in new window)\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://x.com/cohan_med\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22X%20(opens%20in%20new%20window)%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fx.com%2Fcohan_med%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/ul[1]/li[4]/p[1]/a[1]",
+        "aria": "/document[1]/list[2]/listitem[4]/paragraph[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1870,
+        "top": 675,
+        "height": 45,
+        "width": 200
+      },
+      "snippet": "<a tabindex=\"0\" role=\"button\" aria-label=\"YouTube (opens in new window)\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.youtube.com/@relacionescorporativascoha6849\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22YouTube%20(opens%20in%20new%20window)%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2F%40relacionescorporativascoha6849%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

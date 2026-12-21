@@ -1,0 +1,2037 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://institutodelcorazon.org/",
+  "titulo": "Instituto del Corazón – Conocimiento a su servicio",
+  "elementos_dom": 1453,
+  "fecha": "2026-12-16T10:07:51.330Z",
+  "conteos": {
+    "potentialviolation": 15,
+    "manual": 3,
+    "recommendation": 13,
+    "violation": 27,
+    "potentialrecommendation": 6
+  },
+  "resultados": [
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style data-tippy-stylesheet=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%20data-tippy-stylesheet%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style data-tippy-stylesheet=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20data-tippy-stylesheet%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -180001,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 72,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -180001,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_background",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]",
+        "aria": "/document[1]/banner[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "Manual_1",
+      "message": "Verify important background image information has a text alternative in system high contrast mode",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 342,
+        "width": 1920
+      },
+      "snippet": "<header class=\"site-header \" id=\"masthead\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_background.html#%7B%22message%22%3A%22Verify%20important%20background%20image%20information%20has%20a%20text%20alternative%20in%20system%20high%20contrast%20mode%22%2C%22snippet%22%3A%22%3Cheader%20class%3D%5C%22site-header%20%5C%22%20id%3D%5C%22masthead%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22img_alt_background%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/a[1]/div[1]/div[1]",
+        "aria": "/document[1]/banner[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_graphic_background",
+      "message": "Verify the contrast ratio of the text against the lightest and the darkest colors of the background meets the WCAG AA minimum requirements for text of size 16px and weight of 400",
+      "messageArgs": [
+        "2.09",
+        16,
+        400
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 65,
+        "top": 295,
+        "height": 23,
+        "width": 40
+      },
+      "snippet": "<div class=\"jet-menu-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Verify%20the%20contrast%20ratio%20of%20the%20text%20against%20the%20lightest%20and%20the%20darkest%20colors%20of%20the%20background%20meets%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22jet-menu-title%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_graphic_background%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.09%22%2C16%2C400%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"link\" role does not have a tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 577,
+        "top": 458,
+        "height": 82,
+        "width": 82
+      },
+      "snippet": "<a aria-label=\"Atención Primaria Médica\" tabindex=\"-1\" class=\"elementor-icon\" href=\"https://institutodelcorazon.org/unidad-de-atencion-primaria-medica/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Atenci%C3%B3n%20Primaria%20M%C3%A9dica%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22elementor-icon%5C%22%20href%3D%5C%22https%3A%2F%2Finstitutodelcorazon.org%2Funidad-de-atencion-primaria-medica%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/article[1]/paragraph[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 504,
+        "top": 569,
+        "height": 26,
+        "width": 228
+      },
+      "snippet": "<p class=\"elementor-icon-box-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-title%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"link\" role does not have a tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 805,
+        "top": 458,
+        "height": 82,
+        "width": 82
+      },
+      "snippet": "<a aria-label=\"Atención Primaria Odontológica\" tabindex=\"-1\" class=\"elementor-icon\" href=\"https://institutodelcorazon.org/unidad-de-atencion-primaria-odontologica/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22Atenci%C3%B3n%20Primaria%20Odontol%C3%B3gica%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22elementor-icon%5C%22%20href%3D%5C%22https%3A%2F%2Finstitutodelcorazon.org%2Funidad-de-atencion-primaria-odontologica%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/article[1]/paragraph[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 732,
+        "top": 569,
+        "height": 51,
+        "width": 228
+      },
+      "snippet": "<p class=\"elementor-icon-box-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-title%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"link\" role does not have a tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1033,
+        "top": 458,
+        "height": 82,
+        "width": 82
+      },
+      "snippet": "<a aria-label=\"IPS Especializada\" tabindex=\"-1\" class=\"elementor-icon\" href=\"https://institutodelcorazon.org/ips-especializada/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22IPS%20Especializada%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22elementor-icon%5C%22%20href%3D%5C%22https%3A%2F%2Finstitutodelcorazon.org%2Fips-especializada%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/article[1]/paragraph[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 569,
+        "height": 26,
+        "width": 228
+      },
+      "snippet": "<p class=\"elementor-icon-box-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-title%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"link\" role does not have a tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1261,
+        "top": 458,
+        "height": 82,
+        "width": 82
+      },
+      "snippet": "<a aria-label=\"IPS Hospitalaria\" tabindex=\"-1\" class=\"elementor-icon\" href=\"https://institutodelcorazon.org/ips-hospitalaria/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-label%3D%5C%22IPS%20Hospitalaria%5C%22%20tabindex%3D%5C%22-1%5C%22%20class%3D%5C%22elementor-icon%5C%22%20href%3D%5C%22https%3A%2F%2Finstitutodelcorazon.org%2Fips-hospitalaria%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[2]/p[1]",
+        "aria": "/document[1]/article[1]/paragraph[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1188,
+        "top": 569,
+        "height": 26,
+        "width": 228
+      },
+      "snippet": "<p class=\"elementor-icon-box-title\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cp%20class%3D%5C%22elementor-icon-box-title%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 786,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.09 with its background is less than the WCAG AA minimum requirements for text of size 36px and weight of 400",
+      "messageArgs": [
+        "2.09",
+        36,
+        400,
+        "#4ec1e0",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 786,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.09%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2036px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.09%22%2C36%2C400%2C%22%234ec1e0%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 856,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[2]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.09 with its background is less than the WCAG AA minimum requirements for text of size 36px and weight of 400",
+      "messageArgs": [
+        "2.09",
+        36,
+        400,
+        "#4ec1e0",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 856,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.09%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2036px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.09%22%2C36%2C400%2C%22%234ec1e0%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 783,
+        "top": 934,
+        "height": 68,
+        "width": 356
+      },
+      "snippet": "<a href=\"tel:6043207240\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22tel%3A6043207240%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[4]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 1021,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/section[1]/div[2]/div[1]/div[1]/div[4]/div[1]/h2[1]",
+        "aria": "/document[1]/article[1]/heading[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 2.09 with its background is less than the WCAG AA minimum requirements for text of size 36px and weight of 400",
+      "messageArgs": [
+        "2.09",
+        36,
+        400,
+        "#4ec1e0",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 1021,
+        "height": 51,
+        "width": 1120
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%202.09%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2036px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%222.09%22%2C36%2C400%2C%22%234ec1e0%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/article[1]/div[1]/div[3]/div[1]/div[1]/div[1]/app-widget-root[1]/div[1]/app-container-login[1]/div[1]/app-login[1]/app-trigger-button[1]/div[1]/a[1]",
+        "aria": "/document[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1836,
+        "top": 1004,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<a style=\"background-color: rgb(68, 49, 176);\" class=\"chattigo-widget-trigger test-angular chattigo-widget-trigger--complete ng-star-inserted\" _ngcontent-ng-c432153834=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%20rgb(68%2C%2049%2C%20176)%3B%5C%22%20class%3D%5C%22chattigo-widget-trigger%20test-angular%20chattigo-widget-trigger--complete%20ng-star-inserted%5C%22%20_ngcontent-ng-c432153834%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_misuse",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Element with \"contentinfo\" role is present without an element with \"main\" role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 1286,
+        "height": 904,
+        "width": 1920
+      },
+      "snippet": "<footer class=\"site-footer \" id=\"colophon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_misuse.html#%7B%22message%22%3A%22Element%20with%20%5C%22contentinfo%5C%22%20role%20is%20present%20without%20an%20element%20with%20%5C%22main%5C%22%20role%22%2C%22snippet%22%3A%22%3Cfooter%20class%3D%5C%22site-footer%20%5C%22%20id%3D%5C%22colophon%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_contentinfo_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1386,
+        "height": 81,
+        "width": 264
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://www.supersalud.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fwww.supersalud.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1386,
+        "height": 81,
+        "width": 264
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://www.supersalud.gov.co\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Fwww.supersalud.gov.co%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 800",
+      "messageArgs": [
+        "1.05",
+        20,
+        800,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1520,
+        "height": 30,
+        "width": 440
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C800%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/h2[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 500",
+      "messageArgs": [
+        "1.05",
+        17,
+        500,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1550,
+        "height": 17,
+        "width": 440
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C17%2C500%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[3]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 500",
+      "messageArgs": [
+        "1.05",
+        20,
+        500,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 431,
+        "top": 1570,
+        "height": 26,
+        "width": 145
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C500%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[4]/div[1]/h2[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 17px and weight of 500",
+      "messageArgs": [
+        "1.05",
+        17,
+        500,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1615,
+        "height": 17,
+        "width": 440
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2017px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C17%2C500%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[5]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 500",
+      "messageArgs": [
+        "1.05",
+        20,
+        500,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 431,
+        "top": 1635,
+        "height": 26,
+        "width": 145
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C500%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[6]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 100",
+      "messageArgs": [
+        "1.05",
+        13,
+        100,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1665,
+        "height": 59,
+        "width": 440
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20100%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C100%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/contentinfo[1]/heading[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 800",
+      "messageArgs": [
+        "1.05",
+        20,
+        800,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1753,
+        "height": 30,
+        "width": 440
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C800%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[3]/div[2]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 16px and weight of 500",
+      "messageArgs": [
+        "1.05",
+        16,
+        500,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 431,
+        "top": 1786,
+        "height": 21,
+        "width": 357
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2016px%20and%20weight%20of%20500%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C16%2C500%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 401,
+        "top": 1852,
+        "height": 25,
+        "width": 25
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/institutodelcorazon/\" class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-42083ce\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Finstitutodelcorazon%2F%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-instagram%20elementor-repeater-item-42083ce%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/span[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 455,
+        "top": 1852,
+        "height": 25,
+        "width": 25
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.linkedin.com/in/instituto-del-coraz%C3%B3n-grupo-icor-49a403279/\" class=\"elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-repeater-item-d445a58\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2Fin%2Finstituto-del-coraz%25C3%25B3n-grupo-icor-49a403279%2F%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-linkedin%20elementor-repeater-item-d445a58%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/div[1]/span[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 509,
+        "top": 1852,
+        "height": 25,
+        "width": 25
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/@grupoicor\" class=\"elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-dc7fbf2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2F%40grupoicor%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-youtube%20elementor-repeater-item-dc7fbf2%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Enlaces Rápidos' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Enlaces Rápidos"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 1405,
+        "height": 30,
+        "width": 281
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Enlaces%20R%C3%A1pidos'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Enlaces%20R%C3%A1pidos%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 800",
+      "messageArgs": [
+        "1.05",
+        20,
+        800,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 1405,
+        "height": 30,
+        "width": 281
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C800%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[3]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Nuestro Grupo' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Nuestro Grupo"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 1727,
+        "height": 30,
+        "width": 281
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Nuestro%20Grupo'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Nuestro%20Grupo%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[3]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 800",
+      "messageArgs": [
+        "1.05",
+        20,
+        800,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 860,
+        "top": 1727,
+        "height": 30,
+        "width": 281
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C800%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Puntos de Atención' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Puntos de Atención"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1405,
+        "height": 30,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Puntos%20de%20Atenci%C3%B3n'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Puntos%20de%20Atenci%C3%B3n%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 20px and weight of 800",
+      "messageArgs": [
+        "1.05",
+        20,
+        800,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1405,
+        "height": 30,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2020px%20and%20weight%20of%20800%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C20%2C800%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Medellín Medellín' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Medellín Medellín"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1451,
+        "height": 128,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Medell%C3%ADn%20Medell%C3%ADn'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Medell%C3%ADn%20Medell%C3%ADn%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 100",
+      "messageArgs": [
+        "1.05",
+        13,
+        100,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1451,
+        "height": 128,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20100%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C100%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[1]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[5]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1451,
+        "height": 18,
+        "width": 57
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Oriente Oriente' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Oriente Oriente"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1608,
+        "height": 73,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Oriente%20Oriente'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Oriente%20Oriente%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[2]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 100",
+      "messageArgs": [
+        "1.05",
+        13,
+        100,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1608,
+        "height": 73,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20100%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C100%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[2]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[6]/strong[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1608,
+        "height": 18,
+        "width": 50
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Urabá Urabá' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Urabá Urabá"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1711,
+        "height": 55,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Urab%C3%A1%20Urab%C3%A1'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Urab%C3%A1%20Urab%C3%A1%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[3]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 100",
+      "messageArgs": [
+        "1.05",
+        13,
+        100,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1711,
+        "height": 55,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20100%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C100%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[3]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[7]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1711,
+        "height": 18,
+        "width": 40
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[4]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'Nordeste Nordeste' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "Nordeste Nordeste"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1795,
+        "height": 55,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'Nordeste%20Nordeste'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22Nordeste%20Nordeste%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[4]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[8]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 100",
+      "messageArgs": [
+        "1.05",
+        13,
+        100,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1795,
+        "height": 55,
+        "width": 352
+      },
+      "snippet": "<p>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20100%22%2C%22snippet%22%3A%22%3Cp%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C100%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/div[2]/div[1]/p[4]/strong[1]",
+        "aria": "/document[1]/contentinfo[1]/paragraph[8]/strong[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1151,
+        "top": 1795,
+        "height": 18,
+        "width": 61
+      },
+      "snippet": "<strong>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cstrong%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 400,
+        "top": 2071,
+        "height": 19,
+        "width": 389
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 930,
+        "top": 2071,
+        "height": 19,
+        "width": 146
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://institutodelcorazon.org/wp-content/uploads/2024/10/Politica-de-Tratamiento-de-Datos-Personales.pdf\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Finstitutodelcorazon.org%2Fwp-content%2Fuploads%2F2024%2F10%2FPolitica-de-Tratamiento-de-Datos-Personales.pdf%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "download_keyboard_controllable",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify that the file download mechanism does not cause a keyboard trap",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 930,
+        "top": 2071,
+        "height": 19,
+        "width": 146
+      },
+      "snippet": "<a target=\"_blank\" href=\"http://institutodelcorazon.org/wp-content/uploads/2024/10/Politica-de-Tratamiento-de-Datos-Personales.pdf\" class=\"elementor-button elementor-button-link elementor-size-sm\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/download_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20that%20the%20file%20download%20mechanism%20does%20not%20cause%20a%20keyboard%20trap%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22http%3A%2F%2Finstitutodelcorazon.org%2Fwp-content%2Fuploads%2F2024%2F10%2FPolitica-de-Tratamiento-de-Datos-Personales.pdf%5C%22%20class%3D%5C%22elementor-button%20elementor-button-link%20elementor-size-sm%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22download_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 930,
+        "top": 2071,
+        "height": 19,
+        "width": 146
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[3]/div[1]/div[1]/a[1]/span[1]/span[1]",
+        "aria": "/document[1]/contentinfo[1]/link[7]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 1.05 with its background is less than the WCAG AA minimum requirements for text of size 13px and weight of 700",
+      "messageArgs": [
+        "1.05",
+        13,
+        700,
+        "#ffffff",
+        "#faf9fa",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1154,
+        "top": 2071,
+        "height": 19,
+        "width": 108
+      },
+      "snippet": "<span class=\"elementor-button-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%201.05%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2013px%20and%20weight%20of%20700%22%2C%22snippet%22%3A%22%3Cspan%20class%3D%5C%22elementor-button-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.05%22%2C13%2C700%2C%22%23ffffff%22%2C%22%23faf9fa%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'document' is not a widget role",
+      "messageArgs": [
+        "document"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<div style=\"\" tabindex=\"0\" role=\"document\" aria-modal=\"true\" id=\"elementor-popup-modal-4337\" class=\"dialog-widget dialog-lightbox-widget dialog-type-buttons dialog-type-lightbox elementor-popup-modal\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'document'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20style%3D%5C%22%5C%22%20tabindex%3D%5C%220%5C%22%20role%3D%5C%22document%5C%22%20aria-modal%3D%5C%22true%5C%22%20id%3D%5C%22elementor-popup-modal-4337%5C%22%20class%3D%5C%22dialog-widget%20dialog-lightbox-widget%20dialog-type-buttons%20dialog-type-lightbox%20elementor-popup-modal%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22document%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_no_valid_role",
+      "message": "The tabbable element does not have a valid widget role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1820,
+        "top": 1080,
+        "height": 0,
+        "width": 100
+      },
+      "snippet": "<div tabindex=\"0\" style=\"display: block;\" data-elementor-post-type=\"elementor_library\" data-elementor-settings=\"{\"prevent_close_on_background_click\":\"yes\",\"prevent_close_on_esc_key\":\"yes\",\"entrance_animation\":\"none\",\"entrance_animation_mobile\":\"none\",\"exit_animation\":\"none\",\"exit_animation_mobile\":\"none\",\"entrance_animation_duration\":{\"unit\":\"px\",\"size\":0,\"sizes\":[]},\"a11y_navigation\":\"yes\",\"triggers\":{\"page_load\":\"yes\",\"page_load_delay\":0},\"timing\":[]}\" class=\"elementor elementor-4337 elementor-location-popup\" data-elementor-id=\"4337\" data-elementor-type=\"popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element%20does%20not%20have%20a%20valid%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20style%3D%5C%22display%3A%20block%3B%5C%22%20data-elementor-post-type%3D%5C%22elementor_library%5C%22%20data-elementor-settings%3D%5C%22%7B%5C%22prevent_close_on_background_click%5C%22%3A%5C%22yes%5C%22%2C%5C%22prevent_close_on_esc_key%5C%22%3A%5C%22yes%5C%22%2C%5C%22entrance_animation%5C%22%3A%5C%22none%5C%22%2C%5C%22entrance_animation_mobile%5C%22%3A%5C%22none%5C%22%2C%5C%22exit_animation%5C%22%3A%5C%22none%5C%22%2C%5C%22exit_animation_mobile%5C%22%3A%5C%22none%5C%22%2C%5C%22entrance_animation_duration%5C%22%3A%7B%5C%22unit%5C%22%3A%5C%22px%5C%22%2C%5C%22size%5C%22%3A0%2C%5C%22sizes%5C%22%3A%5B%5D%7D%2C%5C%22a11y_navigation%5C%22%3A%5C%22yes%5C%22%2C%5C%22triggers%5C%22%3A%7B%5C%22page_load%5C%22%3A%5C%22yes%5C%22%2C%5C%22page_load_delay%5C%22%3A0%7D%2C%5C%22timing%5C%22%3A%5B%5D%7D%5C%22%20class%3D%5C%22elementor%20elementor-4337%20elementor-location-popup%5C%22%20data-elementor-id%3D%5C%224337%5C%22%20data-elementor-type%3D%5C%22popup%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_valid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/document[1]"
+      },
+      "ruleTime": 13,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1820,
+        "top": 1080,
+        "height": 0,
+        "width": 100
+      },
+      "snippet": "<div tabindex=\"0\" style=\"display: block;\" data-elementor-post-type=\"elementor_library\" data-elementor-settings=\"{\"prevent_close_on_background_click\":\"yes\",\"prevent_close_on_esc_key\":\"yes\",\"entrance_animation\":\"none\",\"entrance_animation_mobile\":\"none\",\"exit_animation\":\"none\",\"exit_animation_mobile\":\"none\",\"entrance_animation_duration\":{\"unit\":\"px\",\"size\":0,\"sizes\":[]},\"a11y_navigation\":\"yes\",\"triggers\":{\"page_load\":\"yes\",\"page_load_delay\":0},\"timing\":[]}\" class=\"elementor elementor-4337 elementor-location-popup\" data-elementor-id=\"4337\" data-elementor-type=\"popup\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20style%3D%5C%22display%3A%20block%3B%5C%22%20data-elementor-post-type%3D%5C%22elementor_library%5C%22%20data-elementor-settings%3D%5C%22%7B%5C%22prevent_close_on_background_click%5C%22%3A%5C%22yes%5C%22%2C%5C%22prevent_close_on_esc_key%5C%22%3A%5C%22yes%5C%22%2C%5C%22entrance_animation%5C%22%3A%5C%22none%5C%22%2C%5C%22entrance_animation_mobile%5C%22%3A%5C%22none%5C%22%2C%5C%22exit_animation%5C%22%3A%5C%22none%5C%22%2C%5C%22exit_animation_mobile%5C%22%3A%5C%22none%5C%22%2C%5C%22entrance_animation_duration%5C%22%3A%7B%5C%22unit%5C%22%3A%5C%22px%5C%22%2C%5C%22size%5C%22%3A0%2C%5C%22sizes%5C%22%3A%5B%5D%7D%2C%5C%22a11y_navigation%5C%22%3A%5C%22yes%5C%22%2C%5C%22triggers%5C%22%3A%7B%5C%22page_load%5C%22%3A%5C%22yes%5C%22%2C%5C%22page_load_delay%5C%22%3A0%7D%2C%5C%22timing%5C%22%3A%5B%5D%7D%5C%22%20class%3D%5C%22elementor%20elementor-4337%20elementor-location-popup%5C%22%20data-elementor-id%3D%5C%224337%5C%22%20data-elementor-type%3D%5C%22popup%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/document[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 20,
+        "top": 1000,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://api.whatsapp.com/send?phone=573146481873\" class=\"elementor-icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573146481873%5C%22%20class%3D%5C%22elementor-icon%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 20,
+        "top": 1000,
+        "height": 60,
+        "width": 60
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://api.whatsapp.com/send?phone=573146481873\" class=\"elementor-icon\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D573146481873%5C%22%20class%3D%5C%22elementor-icon%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

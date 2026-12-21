@@ -1,0 +1,298 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "Laproff",
+  "url_final": "https://www.laproff.com.co/",
+  "fecha": "2026-12-13T02:58:40.725Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Button.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This button element does not have a name available to an accessibility API. Valid names are: title , element content, aria-label , aria-labelledby .",
+      "context": "<button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\" data-target=\".navbar-collapse\">\n        <span class=\"icon-bar\"...</button>",
+      "selector": "html > body > div:nth-child(1) > div > div:nth-child(1) > button",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a class=\"navbar-brand\" href=\"/\">\n       </a>",
+      "selector": "html > body > div:nth-child(1) > div > div:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a class=\"navbar-brand\" href=\"/\">\n            </a>",
+      "selector": "html > body > div:nth-child(1) > div > div:nth-child(1) > div > a:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"/\"><img src=\"/img/logo.png\" alt=\"\"...</a>",
+      "selector": "html > body > div:nth-child(1) > div > div:nth-child(1) > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H2.EG3",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element inside a link must not use alt text that duplicates the content of a text link beside it.",
+      "context": "<img src=\"/img/logo.png\" alt=\"\">",
+      "selector": "html > body > div:nth-child(1) > div > div:nth-child(1) > div > a:nth-child(2) > img",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+      "context": "<a href=\"/\">\n            <img src=\"/img/log...</a>",
+      "selector": "html > body > header > div > div > div > div:nth-child(1) > div > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.EmptyNoId",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with no link content and no name and/or ID attribute.",
+      "context": "<a href=\"\"><i class=\"fa fa-search\"></i></a>",
+      "selector": "#myslidemenu > ul > li:nth-child(7) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form action=\"/pages/search\" role=\"form\" id=\"PagesSearchForm\" method=\"post\" accept-charset=\"utf-8\"><div style=\"display:none;\"><inp...</form>",
+      "selector": "#PagesSearchForm",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input name=\"data[Pages][search]\" class=\"form-control ui-autocomplete-input\" placeholder=\"Buscar...\" id=\"txtSearch\" required=\"required\" type=\"text\" autocomplete=\"off\">",
+      "selector": "#txtSearch",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input name=\"data[Pages][search]\" class=\"form-control ui-autocomplete-input\" placeholder=\"Buscar...\" id=\"txtSearch\" required=\"required\" type=\"text\" autocomplete=\"off\">",
+      "selector": "#txtSearch",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h1 class=\"title2 s4t2 white animated fadeInRight delay2s\"></h1>",
+      "selector": "#slider > ul > li:nth-child(1) > div > h1",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h1 class=\"title2 s4t2 white\"></h1>",
+      "selector": "#slider > ul > li:nth-child(2) > div > h1:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Heading tag found with no content. Text that is not intended as a heading should not be marked up with heading tags.",
+      "context": "<h1 class=\"title2 s4t2 white\"></h1>",
+      "selector": "#slider > ul > li:nth-child(3) > div > h1",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.facebook.com/laboratorioslaproff\" class=\"facebook\" target=\"_blank\"><i class=\"fa fa-facebook\"></i></a>",
+      "selector": "html > body > ul:nth-child(4) > li:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.instagram.com/laprofflaboratorios\" class=\"twitter\" target=\"_blank\"><i class=\"fa fa-instagram\"></i></a>",
+      "selector": "html > body > ul:nth-child(4) > li:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.youtube.com/channel/UCtTvDSmaFYSx5nbTTZkL5pg \" class=\"youtube\" target=\"_blank\"><i class=\"fa fa-youtube\"></i></a>",
+      "selector": "html > body > ul:nth-child(4) > li:nth-child(3) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/tecnologia-1\" class=\"_link-inspiracion\">                 \n             ...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(2) > div > div:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/tecnologia-1\" class=\"lnk-plus p-right\"><div class=\"icon\"><div class=\"p...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(2) > div > div:nth-child(1) > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/calidad-con-investigacion-2\" class=\"_link-inspiracion\">                 \n             ...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(2) > div > div:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/calidad-con-investigacion-2\" class=\"lnk-plus p-right\"><div class=\"icon\"><div class=\"p...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(2) > div > div:nth-child(2) > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/innovacion-3\" class=\"_link-inspiracion\">                 \n             ...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(3) > div:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/innovacion-3\" class=\"lnk-plus p-left\"><div class=\"icon\"><div class=\"p...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(3) > div:nth-child(1) > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/responsabiliad-social-4\" class=\"_link-inspiracion\">                 \n             ...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(3) > div:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"/inspiracion/responsabiliad-social-4\" class=\"lnk-plus p-left\"><div class=\"icon\"><div class=\"p...</a>",
+      "selector": "html > body > div:nth-child(5) > div:nth-child(4) > div:nth-child(3) > div:nth-child(2) > div > a:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://api.whatsapp.com/send?phone=573175115817\" class=\"float bounce\" target=\"_blank\">\n<i class=\"fa fa-whatsapp my-fl...</a>",
+      "selector": "html > body > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.facebook.com/laboratorioslaproff\" target=\"_blank\" class=\"facebook\"><i class=\"fa fa-facebook\"></i></a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div:nth-child(6) > ul > li:nth-child(1) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.instagram.com/laprofflaboratorios\" target=\"_blank\" class=\"twitter\"><i class=\"fa fa-instagram\"></i></a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div:nth-child(6) > ul > li:nth-child(2) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.NoContent",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with a valid href attribute, but no link content has been supplied.",
+      "context": "<a href=\"https://www.youtube.com/channel/UCtTvDSmaFYSx5nbTTZkL5pg \" target=\"_blank\" class=\"youtube\"><i class=\"fa fa-youtube\"></i></a>",
+      "selector": "html > body > footer > div:nth-child(1) > div > div > div:nth-child(6) > ul > li:nth-child(3) > a",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.82:1. Recommendation:  change background to #2d2d2d.",
+      "context": "<span class=\"tel\">018000111098</span>",
+      "selector": "html > body > footer > div:nth-child(2) > div > div:nth-child(2) > p > span",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

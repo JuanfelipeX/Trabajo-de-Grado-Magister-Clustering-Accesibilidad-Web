@@ -90,8 +90,8 @@ Con la muestra completa, el notebook vuelve a evaluar al azar el 5 % de los siti
 | `estructura.csv` | Conteo de estructura de cada sitio aprobado (entrada de la etapa 2) | Sí |
 | `resumen.csv` | Por sector: aprobados, reemplazos encontrados en internet y descartes por paso | Sí |
 | `estabilidad/estabilidad.csv` | Resultado de la prueba de estabilidad | Sí |
-| `Pa11y/`, `Lighthouse/`, `IBM/` | Reportes de cada herramienta, por sector (entrada de la etapa 2) | No (pesan más de 1 GB) |
-| `log_extraccion.txt` | Registro de la corrida | No |
+| `Pa11y/`, `Lighthouse/`, `IBM/` | Reportes de cada herramienta, por sector (entrada de la etapa 2); los de la prueba de estabilidad están en `estabilidad/` | Sí (unos 1,4 GB) |
+| `log_extraccion.txt` | Registro de la corrida | Sí |
 
 ## Herramientas y costo
 

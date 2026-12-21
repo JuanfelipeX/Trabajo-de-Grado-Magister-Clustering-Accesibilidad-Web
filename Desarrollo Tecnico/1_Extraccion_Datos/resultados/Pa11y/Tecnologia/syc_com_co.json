@@ -1,0 +1,78 @@
+{
+  "herramienta": "Pa11y",
+  "titulo": "SYC",
+  "url_final": "https://www.syc.com.co/",
+  "fecha": "2026-12-05T17:45:05.327Z",
+  "issues": [
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_1.3_1_1.H57.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "The html element should have a lang or xml:lang attribute which describes the language of the document.",
+      "context": "<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>\n\tSYC\n</title><met...</html>",
+      "selector": "html",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle3.Guideline3_2.3_2_2.H32.2",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form does not contain a submit button, which creates issues for those who cannot submit the form using the keyboard. Submit buttons are INPUT elements with type attribute \"submit\" or \"image\", or BUTTON elements with type \"submit\" or omitted/invalid.",
+      "context": "<form name=\"frmsyclogin\" id=\"frmsyclogin\" autocomplete=\"off\"><div class=\"boxInputUser boxInp...</form>",
+      "selector": "#frmsyclogin",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input name=\"_usuce\" class=\"searchLog inputUser\" placeholder=\"Usuario\" type=\"text\" autocomplete=\"off\" maxlength=\"40\">",
+      "selector": "#frmsyclogin > div:nth-child(1) > input:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input name=\"_usuce\" class=\"searchLog inputUser\" placeholder=\"Usuario\" type=\"text\" autocomplete=\"off\" maxlength=\"40\">",
+      "selector": "#frmsyclogin > div:nth-child(1) > input:nth-child(2)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputPassword.Name",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This passwordinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+      "context": "<input name=\"_psce\" class=\"searchLog inputPass\" placeholder=\"Contraseña\" type=\"password\" maxlength=\"32\" autocomplete=\"off\">",
+      "selector": "#frmsyclogin > div:nth-child(2) > input",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+      "type": "error",
+      "typeCode": 1,
+      "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+      "context": "<input name=\"_psce\" class=\"searchLog inputPass\" placeholder=\"Contraseña\" type=\"password\" maxlength=\"32\" autocomplete=\"off\">",
+      "selector": "#frmsyclogin > div:nth-child(2) > input",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    },
+    {
+      "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.EmptyNoId",
+      "type": "error",
+      "typeCode": 1,
+      "message": "Anchor element found with no link content and no name and/or ID attribute.",
+      "context": "<a class=\"btnDo float-left mr-3 textcolor-primary-Edesk mt-2 glyphicon glyphicon-triangle-bottom\"></a>",
+      "selector": "#textUserEdesk > a:nth-child(1)",
+      "runner": "htmlcs",
+      "runnerExtras": {}
+    }
+  ]
+}

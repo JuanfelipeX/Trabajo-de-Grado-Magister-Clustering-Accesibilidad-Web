@@ -1,0 +1,1423 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.whatsapp.com/channel/0029VaeJpxV0gcfHrbJh7K3h",
+  "titulo": "Surtimax - WhatsApp channel",
+  "elementos_dom": 873,
+  "fecha": "2026-12-15T01:10:48.845Z",
+  "conteos": {
+    "manual": 1,
+    "potentialviolation": 14,
+    "potentialrecommendation": 11,
+    "violation": 21,
+    "recommendation": 3
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style nonce=\"\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20nonce%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[3]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link crossorigin=\"anonymous\" data-bootloader-hash=\"vRp9yOm\" href=\"https://static.whatsapp.net/rsrc.php/v5/yf/l/0,cross/kVqnnGSuZMa.css\" rel=\"stylesheet\" type=\"text/css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20crossorigin%3D%5C%22anonymous%5C%22%20data-bootloader-hash%3D%5C%22vRp9yOm%5C%22%20href%3D%5C%22https%3A%2F%2Fstatic.whatsapp.net%2Frsrc.php%2Fv5%2Fyf%2Fl%2F0%2Ccross%2FkVqnnGSuZMa.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%20type%3D%5C%22text%2Fcss%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/button[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 30,
+        "height": 20,
+        "width": 86
+      },
+      "snippet": "<a style=\"color: rgb(28, 30, 33); stroke: rgb(28, 30, 33);\" role=\"button\" data-ms=\"{\"creative\":\"link\",\"navigation_sticky_setting\":\"true\",\"navigation_sticky_shy_behavior\":\"false\",\"navigation_padding_style\":\"compact\"}\" class=\"_aeo8 _av2s _9vcv _9u4o _9sep\" target=\"_blank\" href=\"#\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3A%20rgb(28%2C%2030%2C%2033)%3B%20stroke%3A%20rgb(28%2C%2030%2C%2033)%3B%5C%22%20role%3D%5C%22button%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22navigation_sticky_setting%5C%22%3A%5C%22true%5C%22%2C%5C%22navigation_sticky_shy_behavior%5C%22%3A%5C%22false%5C%22%2C%5C%22navigation_padding_style%5C%22%3A%5C%22compact%5C%22%7D%5C%22%20class%3D%5C%22_aeo8%20_av2s%20_9vcv%20_9u4o%20_9sep%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22%23%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]/span[2]/span[1]/span[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 705,
+        "top": 36,
+        "height": 8,
+        "width": 12
+      },
+      "snippet": "<svg class=\"_a99- _aut3 _aupo _aupr\" fill=\"none\" viewBox=\"0 0 12 8\" height=\"8\" width=\"12\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_a99-%20_aut3%20_aupo%20_aupr%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2012%208%5C%22%20height%3D%5C%228%5C%22%20width%3D%5C%2212%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/a[4]/span[2]/svg[1]",
+        "aria": "/document[1]/banner[1]/link[35]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1094,
+        "top": 35,
+        "height": 10,
+        "width": 29
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" height=\"10\" width=\"10\" class=\"_av07 _agnt _9u4c\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20height%3D%5C%2210%5C%22%20width%3D%5C%2210%5C%22%20class%3D%5C%22_av07%20_agnt%20_9u4c%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/a[5]",
+        "aria": "/document[1]/banner[1]/link[36]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 30,
+        "height": 20,
+        "width": 124
+      },
+      "snippet": "<a style=\"color: rgb(28, 30, 33); stroke: rgb(17, 27, 33);\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"WA_DesktopNav_Business_Link\",\"navigation_sticky_setting\":\"true\",\"navigation_sticky_shy_behavior\":\"false\",\"navigation_padding_style\":\"compact\"}\" role=\"link\" aria-label=\"Business feature on WhatsApp\" class=\"_aeo8 _av3i _9vcv _9u4o _9u4l _9sep\" href=\"https://whatsappbusiness.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3A%20rgb(28%2C%2030%2C%2033)%3B%20stroke%3A%20rgb(17%2C%2027%2C%2033)%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22WA_DesktopNav_Business_Link%5C%22%2C%5C%22navigation_sticky_setting%5C%22%3A%5C%22true%5C%22%2C%5C%22navigation_sticky_shy_behavior%5C%22%3A%5C%22false%5C%22%2C%5C%22navigation_padding_style%5C%22%3A%5C%22compact%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Business%20feature%20on%20WhatsApp%5C%22%20class%3D%5C%22_aeo8%20_av3i%20_9vcv%20_9u4o%20_9u4l%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwhatsappbusiness.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/a[5]",
+        "aria": "/document[1]/banner[1]/link[36]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1163,
+        "top": 30,
+        "height": 20,
+        "width": 124
+      },
+      "snippet": "<a style=\"color: rgb(28, 30, 33); stroke: rgb(17, 27, 33);\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"WA_DesktopNav_Business_Link\",\"navigation_sticky_setting\":\"true\",\"navigation_sticky_shy_behavior\":\"false\",\"navigation_padding_style\":\"compact\"}\" role=\"link\" aria-label=\"Business feature on WhatsApp\" class=\"_aeo8 _av3i _9vcv _9u4o _9u4l _9sep\" href=\"https://whatsappbusiness.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22color%3A%20rgb(28%2C%2030%2C%2033)%3B%20stroke%3A%20rgb(17%2C%2027%2C%2033)%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22WA_DesktopNav_Business_Link%5C%22%2C%5C%22navigation_sticky_setting%5C%22%3A%5C%22true%5C%22%2C%5C%22navigation_sticky_shy_behavior%5C%22%3A%5C%22false%5C%22%2C%5C%22navigation_padding_style%5C%22%3A%5C%22compact%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Business%20feature%20on%20WhatsApp%5C%22%20class%3D%5C%22_aeo8%20_av3i%20_9vcv%20_9u4o%20_9u4l%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwhatsappbusiness.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/a[5]/span[2]/svg[1]",
+        "aria": "/document[1]/banner[1]/link[36]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1258,
+        "top": 35,
+        "height": 10,
+        "width": 29
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" height=\"10\" width=\"10\" class=\"_av07 _agnt _9u4c\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20height%3D%5C%2210%5C%22%20width%3D%5C%2210%5C%22%20class%3D%5C%22_av07%20_agnt%20_9u4c%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[37]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1583,
+        "top": 16,
+        "height": 47,
+        "width": 117
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"button\",\"creative_detail\":\"WA_DesktopNav_LogIn_Button\",\"navigation_sticky_setting\":\"true\",\"navigation_sticky_shy_behavior\":\"false\",\"navigation_padding_style\":\"compact\"}\" role=\"link\" aria-label=\"Log in to the WhatsApp app\" class=\"_aeo8 _9vcv _9u4o _9u4j _9sep\" target=\"_self\" href=\"https://web.whatsapp.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22button%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22WA_DesktopNav_LogIn_Button%5C%22%2C%5C%22navigation_sticky_setting%5C%22%3A%5C%22true%5C%22%2C%5C%22navigation_sticky_shy_behavior%5C%22%3A%5C%22false%5C%22%2C%5C%22navigation_padding_style%5C%22%3A%5C%22compact%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Log%20in%20to%20the%20WhatsApp%20app%5C%22%20class%3D%5C%22_aeo8%20_9vcv%20_9u4o%20_9u4j%20_9sep%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fweb.whatsapp.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[1]/span[2]/svg[1]",
+        "aria": "/document[1]/banner[1]/link[37]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1650,
+        "top": 33,
+        "height": 15,
+        "width": 29
+      },
+      "snippet": "<svg fill=\"none\" viewBox=\"0 0 10 18\" height=\"15\" width=\"10\" class=\"_abjs _agnt _9u4c\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2010%2018%5C%22%20height%3D%5C%2215%5C%22%20width%3D%5C%2210%5C%22%20class%3D%5C%22_abjs%20_agnt%20_9u4c%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[4]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/banner[1]/link[38]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1716,
+        "top": 16,
+        "height": 45,
+        "width": 145
+      },
+      "snippet": "<a rel=\"noreferrer\" data-ms=\"{\"creative\":\"button\",\"creative_detail\":\"WA_DesktopNav_Download_Button\",\"navigation_sticky_setting\":\"true\",\"navigation_sticky_shy_behavior\":\"false\",\"navigation_padding_style\":\"compact\"}\" role=\"link\" aria-label=\"Download the WhatsApp app\" class=\"_aeo8 _9vcv _9u4o _9u4i _9sep\" target=\"_self\" href=\"https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22button%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22WA_DesktopNav_Download_Button%5C%22%2C%5C%22navigation_sticky_setting%5C%22%3A%5C%22true%5C%22%2C%5C%22navigation_sticky_shy_behavior%5C%22%3A%5C%22false%5C%22%2C%5C%22navigation_padding_style%5C%22%3A%5C%22compact%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Download%20the%20WhatsApp%20app%5C%22%20class%3D%5C%22_aeo8%20_9vcv%20_9u4o%20_9u4i%20_9sep%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fget.microsoft.com%2Finstaller%2Fdownload%2F9NKSQGP7F2NH%3Fcid%3Dwebsite_cta_psi%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[4]/div[1]/div[2]/div[1]/a[1]/span[2]/svg[1]",
+        "aria": "/document[1]/banner[1]/link[38]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1810,
+        "top": 29,
+        "height": 16,
+        "width": 29
+      },
+      "snippet": "<svg class=\"_wauiIcon__download-alternative _agnt _9u4c\" fill=\"none\" viewBox=\"0 0 16 16\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_wauiIcon__download-alternative%20_agnt%20_9u4c%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2016%2016%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/a[1]/span[1]/img[1]",
+        "aria": "/document[1]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 893,
+        "top": 168,
+        "height": 135,
+        "width": 135
+      },
+      "snippet": "<img src=\"https://mmg.whatsapp.net/m1/v/t24/AQPVy5jWaiNrEcsJpJW3yTSjpN4yMS0--dohHIQEUsUFZy-31PH-C6gA9RuLHxJZE-yitc9OH2KdZ0KCLIP_XPKgi_3pFgq1DzEiDvzPjI3jFrfy8mJVHkRalqbfLYxQMq6q1U8sMwBetnEuCoohkB_fdI5_KJQ3?_nc_sid=471a72&_nc_ht=mmg.whatsapp.net&ccb=19-1&_nc_gid=2P7HDrHG8newowhBPG1cYg&_nc_zt=3&_nc_enc=U25oaHXZnNKde7LEqK-wXZ5TMlUvcQHicbtIKxQBAhVDma-MNbf4odhuXre2PAE696Ysmb8N0W_6CJztCSNkDTjT-Q&oh=01_Q5Aa6QF9jPoy5LJnhz5F95fYePnm7hEP_pKfdura4lIIKYN9dQ&oe=6B47F0F6\" class=\"_9vx6 _awaf\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Fmmg.whatsapp.net%2Fm1%2Fv%2Ft24%2FAQPVy5jWaiNrEcsJpJW3yTSjpN4yMS0--dohHIQEUsUFZy-31PH-C6gA9RuLHxJZE-yitc9OH2KdZ0KCLIP_XPKgi_3pFgq1DzEiDvzPjI3jFrfy8mJVHkRalqbfLYxQMq6q1U8sMwBetnEuCoohkB_fdI5_KJQ3%3F_nc_sid%3D471a72%26_nc_ht%3Dmmg.whatsapp.net%26ccb%3D19-1%26_nc_gid%3D2P7HDrHG8newowhBPG1cYg%26_nc_zt%3D3%26_nc_enc%3DU25oaHXZnNKde7LEqK-wXZ5TMlUvcQHicbtIKxQBAhVDma-MNbf4odhuXre2PAE696Ysmb8N0W_6CJztCSNkDTjT-Q%26oh%3D01_Q5Aa6QF9jPoy5LJnhz5F95fYePnm7hEP_pKfdura4lIIKYN9dQ%26oe%3D6B47F0F6%5C%22%20class%3D%5C%22_9vx6%20_awaf%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/h1[1]",
+        "aria": "/document[1]/heading[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 866,
+        "top": 324,
+        "height": 44,
+        "width": 190
+      },
+      "snippet": "<h1 style=\"color:#0B141A;\" class=\"_9vd5 _9t2_\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ch1%20style%3D%5C%22color%3A%230B141A%3B%5C%22%20class%3D%5C%22_9vd5%20_9t2_%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/h1[1]/span[2]/span[1]/img[1]",
+        "aria": "/document[1]/heading[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_alt",
+      "message": "The image has neither an accessible name nor is marked as decorative or redundant",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1014,
+        "top": 332,
+        "height": 34,
+        "width": 41
+      },
+      "snippet": "<img src=\"https://static.whatsapp.net/rsrc.php/v4/yM/r/SGDtYg_EYce.png\" class=\"_a93a\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_valid.html#%7B%22message%22%3A%22The%20image%20has%20neither%20an%20accessible%20name%20nor%20is%20marked%20as%20decorative%20or%20redundant%22%2C%22snippet%22%3A%22%3Cimg%20src%3D%5C%22https%3A%2F%2Fstatic.whatsapp.net%2Frsrc.php%2Fv4%2FyM%2Fr%2FSGDtYg_EYce.png%5C%22%20class%3D%5C%22_a93a%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_no_alt%22%2C%22ruleId%22%3A%22img_alt_valid%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/h5[1]/span[1]/br[2]",
+        "aria": "/document[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '#JuntoscaminamosporColombia' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "#JuntoscaminamosporColombia"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 960,
+        "top": 396,
+        "height": 21,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%23JuntoscaminamosporColombia'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%23JuntoscaminamosporColombia%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/h5[1]/span[1]/br[3]",
+        "aria": "/document[1]/heading[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '#GrupoÉxito' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "#GrupoÉxito"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1081,
+        "top": 422,
+        "height": 21,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%23Grupo%C3%89xito'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%23Grupo%C3%89xito%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 866,
+        "top": 514,
+        "height": 50,
+        "width": 189
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\"}\" role=\"link\" class=\"_asnw _9vcv\" href=\"https://web.whatsapp.com/accept?channel_invite_code=0029VaeJpxV0gcfHrbJh7K3h&source_surface=\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_asnw%20_9vcv%5C%22%20href%3D%5C%22https%3A%2F%2Fweb.whatsapp.com%2Faccept%3Fchannel_invite_code%3D0029VaeJpxV0gcfHrbJh7K3h%26source_surface%3D%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 866,
+        "top": 514,
+        "height": 50,
+        "width": 189
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\"}\" role=\"link\" class=\"_asnw _9vcv\" href=\"https://web.whatsapp.com/accept?channel_invite_code=0029VaeJpxV0gcfHrbJh7K3h&source_surface=\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_asnw%20_9vcv%5C%22%20href%3D%5C%22https%3A%2F%2Fweb.whatsapp.com%2Faccept%3Fchannel_invite_code%3D0029VaeJpxV0gcfHrbJh7K3h%26source_surface%3D%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/a[1]/span[1]/button[1]",
+        "aria": "/document[1]/link[2]/button[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 866,
+        "top": 514,
+        "height": 50,
+        "width": 189
+      },
+      "snippet": "<button class=\"_arh-\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22_arh-%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_contentinfo_misuse",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]",
+        "aria": "/document[1]/contentinfo[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Element with \"contentinfo\" role is present without an element with \"main\" role",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 620,
+        "height": 530,
+        "width": 1920
+      },
+      "snippet": "<footer data-testid=\"whatsapp_www_footer\" class=\"_9t2i\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_contentinfo_misuse.html#%7B%22message%22%3A%22Element%20with%20%5C%22contentinfo%5C%22%20role%20is%20present%20without%20an%20element%20with%20%5C%22main%5C%22%20role%22%2C%22snippet%22%3A%22%3Cfooter%20data-testid%3D%5C%22whatsapp_www_footer%5C%22%20class%3D%5C%22_9t2i%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_contentinfo_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[1]/span[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 435,
+        "top": 858,
+        "height": 53,
+        "width": 169
+      },
+      "snippet": "<a rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Download_Button-default\"}\" role=\"link\" aria-label=\"Get WhatsApp from Microsoft\" class=\"_aeo8 _advo _auqi _9vcv _9u4o _9u4i\" href=\"https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Download_Button-default%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Get%20WhatsApp%20from%20Microsoft%5C%22%20class%3D%5C%22_aeo8%20_advo%20_auqi%20_9vcv%20_9u4o%20_9u4i%5C%22%20href%3D%5C%22https%3A%2F%2Fget.microsoft.com%2Finstaller%2Fdownload%2F9NKSQGP7F2NH%3Fcid%3Dwebsite_cta_psi%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[1]/span[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[9]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 435,
+        "top": 858,
+        "height": 53,
+        "width": 169
+      },
+      "snippet": "<a rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Download_Button-default\"}\" role=\"link\" aria-label=\"Get WhatsApp from Microsoft\" class=\"_aeo8 _advo _auqi _9vcv _9u4o _9u4i\" href=\"https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Download_Button-default%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Get%20WhatsApp%20from%20Microsoft%5C%22%20class%3D%5C%22_aeo8%20_advo%20_auqi%20_9vcv%20_9u4o%20_9u4i%5C%22%20href%3D%5C%22https%3A%2F%2Fget.microsoft.com%2Finstaller%2Fdownload%2F9NKSQGP7F2NH%3Fcid%3Dwebsite_cta_psi%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[1]/span[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[9]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 435,
+        "top": 858,
+        "height": 53,
+        "width": 169
+      },
+      "snippet": "<a rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Download_Button-default\"}\" role=\"link\" aria-label=\"Get WhatsApp from Microsoft\" class=\"_aeo8 _advo _auqi _9vcv _9u4o _9u4i\" href=\"https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Download_Button-default%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Get%20WhatsApp%20from%20Microsoft%5C%22%20class%3D%5C%22_aeo8%20_advo%20_auqi%20_9vcv%20_9u4o%20_9u4i%5C%22%20href%3D%5C%22https%3A%2F%2Fget.microsoft.com%2Finstaller%2Fdownload%2F9NKSQGP7F2NH%3Fcid%3Dwebsite_cta_psi%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[1]/span[1]/div[1]/a[1]/span[2]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[9]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 542,
+        "top": 875,
+        "height": 16,
+        "width": 29
+      },
+      "snippet": "<svg class=\"_wauiIcon__download-alternative _agnt _9u4c\" fill=\"none\" viewBox=\"0 0 16 16\" height=\"16\" width=\"16\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_wauiIcon__download-alternative%20_agnt%20_9u4c%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2016%2016%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2216%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[2]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 698,
+        "top": 808,
+        "height": 25,
+        "width": 114
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Blog_WhatWeDo_Link\"}\" role=\"link\" aria-label=\"WhatsApp Blogs for our latest announcements\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://blog.whatsapp.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Blog_WhatWeDo_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22WhatsApp%20Blogs%20for%20our%20latest%20announcements%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fblog.whatsapp.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[2]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 698,
+        "top": 894,
+        "height": 25,
+        "width": 114
+      },
+      "snippet": "<a target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_ForBusiness_WhatWeDo_Link\"}\" role=\"link\" class=\"_asnw _9vcv _9sep\" href=\"https://whatsappbusiness.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_ForBusiness_WhatWeDo_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwhatsappbusiness.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[3]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[1]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 765,
+        "height": 25,
+        "width": 117
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_AboutUs_WhoWeAre_Link\"}\" role=\"link\" aria-label=\"WhatsApp's mission statement\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://www.whatsapp.com/about\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_AboutUs_WhoWeAre_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22WhatsApp's%20mission%20statement%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.whatsapp.com%2Fabout%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[3]/ul[1]/li[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 808,
+        "height": 25,
+        "width": 117
+      },
+      "snippet": "<a target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Careers_WhoWeAre_Link\"}\" role=\"link\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://www.metacareers.com/jobs?divisions[0]=WhatsApp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Careers_WhoWeAre_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.metacareers.com%2Fjobs%3Fdivisions%5B0%5D%3DWhatsApp%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[3]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[2]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 895,
+        "top": 851,
+        "height": 25,
+        "width": 117
+      },
+      "snippet": "<a target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_BrandCenter_WhoWeAre_Link\"}\" role=\"link\" aria-label=\"Visit WhatsApp's brand center\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://www.facebook.com/brand/resources/whatsapp/whatsapp-brand\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_BrandCenter_WhoWeAre_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Visit%20WhatsApp's%20brand%20center%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fbrand%2Fresources%2Fwhatsapp%2Fwhatsapp-brand%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[5]/ul[1]/li[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1289,
+        "top": 765,
+        "height": 25,
+        "width": 168
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_ContactUs_NeedHelp_Link\"}\" role=\"link\" aria-label=\"Get WhatsApp support\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://www.whatsapp.com/contact\" id=\"contact_us_link_footer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_ContactUs_NeedHelp_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Get%20WhatsApp%20support%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.whatsapp.com%2Fcontact%5C%22%20id%3D%5C%22contact_us_link_footer%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[2]/div[1]/div[5]/ul[1]/li[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[4]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1289,
+        "top": 851,
+        "height": 25,
+        "width": 168
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Apps_NeedHelp_Link\"}\" role=\"link\" aria-label=\"Download WhatsApp\" class=\"_asnw _9vcv _9scy _9sep\" href=\"https://www.whatsapp.com/download\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Apps_NeedHelp_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22Download%20WhatsApp%5C%22%20class%3D%5C%22_asnw%20_9vcv%20_9scy%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.whatsapp.com%2Fdownload%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[16]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 606,
+        "top": 1073,
+        "height": 29,
+        "width": 117
+      },
+      "snippet": "<a data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_TermsAndPrivacyPolicy_FinePrint_Link\"}\" role=\"link\" aria-label=\"WhatsApp legal policies\" class=\"_9vcv _9vcx _9sep\" href=\"https://www.whatsapp.com/legal/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_TermsAndPrivacyPolicy_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20aria-label%3D%5C%22WhatsApp%20legal%20policies%5C%22%20class%3D%5C%22_9vcv%20_9vcx%20_9sep%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.whatsapp.com%2Flegal%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[18]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 834,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_X_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://x.com/whatsapp\" aria-label=\"X\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_X_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fx.com%2Fwhatsapp%5C%22%20aria-label%3D%5C%22X%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[18]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 834,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_X_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://x.com/whatsapp\" aria-label=\"X\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_X_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fx.com%2Fwhatsapp%5C%22%20aria-label%3D%5C%22X%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[1]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[18]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 850,
+        "top": 1080,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg class=\"_aghm _adid _arcp _awdg _afbl\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" height=\"48\" width=\"48\" viewBox=\"0 0 1200 1227\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_aghm%20_adid%20_arcp%20_awdg%20_afbl%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20height%3D%5C%2248%5C%22%20width%3D%5C%2248%5C%22%20viewBox%3D%5C%220%200%201200%201227%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/link[19]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_YouTube_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw\" aria-label=\"Youtube\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_YouTube_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCAuerig2N-RZWJT8x75V9yw%5C%22%20aria-label%3D%5C%22Youtube%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[2]",
+        "aria": "/document[1]/contentinfo[1]/link[19]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 906,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" rel=\"noreferrer\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_YouTube_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw\" aria-label=\"Youtube\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_YouTube_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCAuerig2N-RZWJT8x75V9yw%5C%22%20aria-label%3D%5C%22Youtube%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[2]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[19]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 922,
+        "top": 1080,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg class=\"_wauiIcon__youtube _adid _arcp _awdg _afbl\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 23 16\" height=\"16\" width=\"23\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_wauiIcon__youtube%20_adid%20_arcp%20_awdg%20_afbl%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2023%2016%5C%22%20height%3D%5C%2216%5C%22%20width%3D%5C%2223%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/link[20]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 978,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Instagram_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.instagram.com/whatsapp/?hl=en\" aria-label=\"Instagram\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Instagram_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fwhatsapp%2F%3Fhl%3Den%5C%22%20aria-label%3D%5C%22Instagram%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[3]",
+        "aria": "/document[1]/contentinfo[1]/link[20]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 978,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Instagram_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.instagram.com/whatsapp/?hl=en\" aria-label=\"Instagram\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Instagram_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Fwhatsapp%2F%3Fhl%3Den%5C%22%20aria-label%3D%5C%22Instagram%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[3]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[20]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 994,
+        "top": 1080,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg class=\"_wauiIcon__instagram _adid _arcp _awdg _afbl\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 20 21\" height=\"21\" width=\"20\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_wauiIcon__instagram%20_adid%20_arcp%20_awdg%20_afbl%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2020%2021%5C%22%20height%3D%5C%2221%5C%22%20width%3D%5C%2220%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/link[21]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1050,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Facebook_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.facebook.com/profile.php?id=100064758844406\" aria-label=\"Facebook\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Facebook_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100064758844406%5C%22%20aria-label%3D%5C%22Facebook%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[4]",
+        "aria": "/document[1]/contentinfo[1]/link[21]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1050,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Facebook_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.facebook.com/profile.php?id=100064758844406\" aria-label=\"Facebook\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Facebook_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100064758844406%5C%22%20aria-label%3D%5C%22Facebook%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[4]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[21]/graphics-document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1069,
+        "top": 1080,
+        "height": 16,
+        "width": 11
+      },
+      "snippet": "<svg class=\"_wauiIcon__facebook-alt _adid _arcp _awdg _afbl\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 11 21\" height=\"21\" width=\"11\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_wauiIcon__facebook-alt%20_adid%20_arcp%20_awdg%20_afbl%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2011%2021%5C%22%20height%3D%5C%2221%5C%22%20width%3D%5C%2211%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[5]",
+        "aria": "/document[1]/contentinfo[1]/link[22]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1122,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Threads_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.threads.com/@whatsapp\" aria-label=\"Threads\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Threads_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.threads.com%2F%40whatsapp%5C%22%20aria-label%3D%5C%22Threads%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[5]",
+        "aria": "/document[1]/contentinfo[1]/link[22]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1122,
+        "top": 1064,
+        "height": 48,
+        "width": 48
+      },
+      "snippet": "<a style=\"background-color:;border-color:;fill:;stroke:;\" target=\"_blank\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_Threads_FinePrint_Link\"}\" role=\"link\" class=\"_afwh _adig _ao_2 _ad_c\" href=\"https://www.threads.com/@whatsapp\" aria-label=\"Threads\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22background-color%3A%3Bborder-color%3A%3Bfill%3A%3Bstroke%3A%3B%5C%22%20target%3D%5C%22_blank%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_Threads_FinePrint_Link%5C%22%7D%5C%22%20role%3D%5C%22link%5C%22%20class%3D%5C%22_afwh%20_adig%20_ao_2%20_ad_c%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.threads.com%2F%40whatsapp%5C%22%20aria-label%3D%5C%22Threads%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[2]/div[1]/a[5]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/link[22]/graphics-document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1138,
+        "top": 1080,
+        "height": 16,
+        "width": 16
+      },
+      "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192\" fill=\"currentColor\" class=\"_adid _arcp _awdg _afbl\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20viewBox%3D%5C%220%200%20192%20192%5C%22%20fill%3D%5C%22currentColor%5C%22%20class%3D%5C%22_adid%20_arcp%20_awdg%20_afbl%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[3]/div[1]/button[1]",
+        "aria": "/document[1]/contentinfo[1]/button[1]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1298,
+        "top": 1062,
+        "height": 52,
+        "width": 127
+      },
+      "snippet": "<button id=\"u_0_3_/v\" data-ms=\"{\"creative\":\"link\",\"creative_detail\":\"Footer_PopUpLangSelector_Open\"}\" data-ms-clickable=\"true\" role=\"button\" class=\"_avz- _ain3 _9vcv\" aria-controls=\"wauiLanguagePopup_dialog\" aria-expanded=\"false\" aria-haspopup=\"true\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20id%3D%5C%22u_0_3_%2Fv%5C%22%20data-ms%3D%5C%22%7B%5C%22creative%5C%22%3A%5C%22link%5C%22%2C%5C%22creative_detail%5C%22%3A%5C%22Footer_PopUpLangSelector_Open%5C%22%7D%5C%22%20data-ms-clickable%3D%5C%22true%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22_avz-%20_ain3%20_9vcv%5C%22%20aria-controls%3D%5C%22wauiLanguagePopup_dialog%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22true%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[2]/div[1]/footer[1]/div[4]/div[1]/span[3]/div[1]/button[1]/span[1]/svg[1]",
+        "aria": "/document[1]/contentinfo[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1385,
+        "top": 1085,
+        "height": 8,
+        "width": 12
+      },
+      "snippet": "<svg class=\"_a99- _avz_\" fill=\"none\" viewBox=\"0 0 12 8\" height=\"8\" width=\"12\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22_a99-%20_avz_%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2012%208%5C%22%20height%3D%5C%228%5C%22%20width%3D%5C%2212%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

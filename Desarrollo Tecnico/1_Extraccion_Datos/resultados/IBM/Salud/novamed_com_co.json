@@ -1,0 +1,1028 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://novamed.com.co/",
+  "titulo": "Novamed",
+  "elementos_dom": 1987,
+  "fecha": "2026-12-16T10:13:28.248Z",
+  "conteos": {
+    "manual": 2,
+    "potentialviolation": 24,
+    "recommendation": 1,
+    "violation": 4,
+    "potentialrecommendation": 4
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style id=\"wp-img-auto-sizes-contain-inline-css\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Cstyle%20id%3D%5C%22wp-img-auto-sizes-contain-inline-css%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[9]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 9,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link media=\"all\" href=\"https://novamed.com.co/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.12.0\" id=\"astra-theme-css-css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20media%3D%5C%22all%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fwp-content%2Fthemes%2Fastra%2Fassets%2Fcss%2Fminified%2Fmain.min.css%3Fver%3D4.12.0%5C%22%20id%3D%5C%22astra-theme-css-css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 42,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": -1,
+        "top": -1,
+        "height": 1,
+        "width": 1
+      },
+      "snippet": "<a href=\"#content\" class=\"skip-link screen-reader-text\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%23content%5C%22%20class%3D%5C%22skip-link%20screen-reader-text%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[4]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1449,
+        "top": 27,
+        "height": 20,
+        "width": 116
+      },
+      "snippet": "<a aria-controls=\"sm-17974159926529653-2\" aria-haspopup=\"true\" id=\"sm-17974159926529653-1\" class=\"elementor-item menu-link has-submenu\" href=\"https://novamed.com.co/novedades/\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-controls%3D%5C%22sm-17974159926529653-2%5C%22%20aria-haspopup%3D%5C%22true%5C%22%20id%3D%5C%22sm-17974159926529653-1%5C%22%20class%3D%5C%22elementor-item%20menu-link%20has-submenu%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fnovedades%2F%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[4]/a[1]/span[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]/application[1]"
+      },
+      "ruleTime": 6,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1539,
+        "top": 37,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<span aria-haspopup=\"true\" aria-label=\"Alternar menú\" aria-expanded=\"false\" tabindex=\"0\" class=\"dropdown-menu-toggle ast-header-navigation-arrow\" role=\"application\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Cspan%20aria-haspopup%3D%5C%22true%5C%22%20aria-label%3D%5C%22Alternar%20men%C3%BA%5C%22%20aria-expanded%3D%5C%22false%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22dropdown-menu-toggle%20ast-header-navigation-arrow%5C%22%20role%3D%5C%22application%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_application_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[4]/a[1]/span[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[4]/link[1]/application[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"application\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1539,
+        "top": 37,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<span aria-haspopup=\"true\" aria-label=\"Alternar menú\" aria-expanded=\"false\" tabindex=\"0\" class=\"dropdown-menu-toggle ast-header-navigation-arrow\" role=\"application\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_application_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22application%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cspan%20aria-haspopup%3D%5C%22true%5C%22%20aria-label%3D%5C%22Alternar%20men%C3%BA%5C%22%20aria-expanded%3D%5C%22false%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22dropdown-menu-toggle%20ast-header-navigation-arrow%5C%22%20role%3D%5C%22application%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_application_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_single",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[5]/a[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_multiple_tabbable",
+      "message": "Component with \"link\" role has more than one tabbable element",
+      "messageArgs": [
+        "link"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1605,
+        "top": 27,
+        "height": 20,
+        "width": 99
+      },
+      "snippet": "<a aria-controls=\"sm-17974159926529653-4\" aria-haspopup=\"true\" id=\"sm-17974159926529653-3\" class=\"elementor-item menu-link has-submenu\" href=\"https://novamed.com.co/contactenos/\" aria-expanded=\"false\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_single.html#%7B%22message%22%3A%22Component%20with%20%5C%22link%5C%22%20role%20has%20more%20than%20one%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20aria-controls%3D%5C%22sm-17974159926529653-4%5C%22%20aria-haspopup%3D%5C%22true%5C%22%20id%3D%5C%22sm-17974159926529653-3%5C%22%20class%3D%5C%22elementor-item%20menu-link%20has-submenu%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fcontactenos%2F%5C%22%20aria-expanded%3D%5C%22false%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_multiple_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_single%22%2C%22msgArgs%22%3A%5B%22link%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[5]/a[1]/span[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]/application[1]"
+      },
+      "ruleTime": 7,
+      "reasonId": "potential_visible",
+      "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1677,
+        "top": 37,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<span aria-haspopup=\"true\" aria-label=\"Alternar menú\" aria-expanded=\"false\" tabindex=\"0\" class=\"dropdown-menu-toggle ast-header-navigation-arrow\" role=\"application\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_visible.html#%7B%22message%22%3A%22Confirm%20the%20element%20should%20be%20tabbable%20and%20if%20so%2C%20it%20becomes%20visible%20when%20it%20has%20keyboard%20focus%22%2C%22snippet%22%3A%22%3Cspan%20aria-haspopup%3D%5C%22true%5C%22%20aria-label%3D%5C%22Alternar%20men%C3%BA%5C%22%20aria-expanded%3D%5C%22false%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22dropdown-menu-toggle%20ast-header-navigation-arrow%5C%22%20role%3D%5C%22application%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_visible%22%2C%22ruleId%22%3A%22element_tabbable_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_application_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/header[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/ul[1]/li[5]/a[1]/span[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/list[1]/listitem[5]/link[1]/application[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"application\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1677,
+        "top": 37,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<span aria-haspopup=\"true\" aria-label=\"Alternar menú\" aria-expanded=\"false\" tabindex=\"0\" class=\"dropdown-menu-toggle ast-header-navigation-arrow\" role=\"application\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_application_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22application%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Cspan%20aria-haspopup%3D%5C%22true%5C%22%20aria-label%3D%5C%22Alternar%20men%C3%BA%5C%22%20aria-expanded%3D%5C%22false%5C%22%20tabindex%3D%5C%220%5C%22%20class%3D%5C%22dropdown-menu-toggle%20ast-header-navigation-arrow%5C%22%20role%3D%5C%22application%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_application_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "caption_track_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/video[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that captions are available for any meaningful audio or provide a caption track for the <video> element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": -34,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<video style=\"width: 1920px; height: 1080px;\" src=\"https://novamed.com.co/wp-content/uploads/2026/12/BANNER-WEB-HOME.mp4\" loop=\"\" playsinline=\"\" muted=\"\" autoplay=\"\" role=\"presentation\" class=\"elementor-background-video-hosted\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/caption_track_exists.html#%7B%22message%22%3A%22Verify%20that%20captions%20are%20available%20for%20any%20meaningful%20audio%20or%20provide%20a%20caption%20track%20for%20the%20%3Cvideo%3E%20element%22%2C%22snippet%22%3A%22%3Cvideo%20style%3D%5C%22width%3A%201920px%3B%20height%3A%201080px%3B%5C%22%20src%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fwp-content%2Fuploads%2F2026%2F12%2FBANNER-WEB-HOME.mp4%5C%22%20loop%3D%5C%22%5C%22%20playsinline%3D%5C%22%5C%22%20muted%3D%5C%22%5C%22%20autoplay%3D%5C%22%5C%22%20role%3D%5C%22presentation%5C%22%20class%3D%5C%22elementor-background-video-hosted%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22caption_track_exists%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "media_keyboard_controllable",
+      "value": [
+        "VIOLATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/video[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Verify media using <audio> and/or <video> elements have keyboard accessible controls",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": -34,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<video style=\"width: 1920px; height: 1080px;\" src=\"https://novamed.com.co/wp-content/uploads/2026/12/BANNER-WEB-HOME.mp4\" loop=\"\" playsinline=\"\" muted=\"\" autoplay=\"\" role=\"presentation\" class=\"elementor-background-video-hosted\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/media_keyboard_controllable.html#%7B%22message%22%3A%22Verify%20media%20using%20%3Caudio%3E%20and%2For%20%3Cvideo%3E%20elements%20have%20keyboard%20accessible%20controls%22%2C%22snippet%22%3A%22%3Cvideo%20style%3D%5C%22width%3A%201920px%3B%20height%3A%201080px%3B%5C%22%20src%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fwp-content%2Fuploads%2F2026%2F12%2FBANNER-WEB-HOME.mp4%5C%22%20loop%3D%5C%22%5C%22%20playsinline%3D%5C%22%5C%22%20muted%3D%5C%22%5C%22%20autoplay%3D%5C%22%5C%22%20role%3D%5C%22presentation%5C%22%20class%3D%5C%22elementor-background-video-hosted%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22media_keyboard_controllable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_role_valid",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[1]/div[1]/video[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_2",
+      "message": "The ARIA role 'presentation' is not valid for the element <video> and may be ignored by the browser since the element is focusable",
+      "messageArgs": [
+        "presentation",
+        "video"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": -34,
+        "height": 1080,
+        "width": 1920
+      },
+      "snippet": "<video style=\"width: 1920px; height: 1080px;\" src=\"https://novamed.com.co/wp-content/uploads/2026/12/BANNER-WEB-HOME.mp4\" loop=\"\" playsinline=\"\" muted=\"\" autoplay=\"\" role=\"presentation\" class=\"elementor-background-video-hosted\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_role_valid.html#%7B%22message%22%3A%22The%20ARIA%20role%20'presentation'%20is%20not%20valid%20for%20the%20element%20%3Cvideo%3E%20and%20may%20be%20ignored%20by%20the%20browser%20since%20the%20element%20is%20focusable%22%2C%22snippet%22%3A%22%3Cvideo%20style%3D%5C%22width%3A%201920px%3B%20height%3A%201080px%3B%5C%22%20src%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fwp-content%2Fuploads%2F2026%2F12%2FBANNER-WEB-HOME.mp4%5C%22%20loop%3D%5C%22%5C%22%20playsinline%3D%5C%22%5C%22%20muted%3D%5C%22%5C%22%20autoplay%3D%5C%22%5C%22%20role%3D%5C%22presentation%5C%22%20class%3D%5C%22elementor-background-video-hosted%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_2%22%2C%22ruleId%22%3A%22aria_role_valid%22%2C%22msgArgs%22%3A%5B%22presentation%22%2C%22video%22%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/h2[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_same_color",
+      "message": "The foreground text and its background color are both detected as #ffffff. Verify the text meets the WCAG AA requirements for minimum contrast",
+      "messageArgs": [
+        "1.00",
+        48,
+        400,
+        "#ffffff",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 144,
+        "top": 2376,
+        "height": 125,
+        "width": 1632
+      },
+      "snippet": "<h2 class=\"elementor-heading-title elementor-size-default\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22The%20foreground%20text%20and%20its%20background%20color%20are%20both%20detected%20as%20%23ffffff.%20Verify%20the%20text%20meets%20the%20WCAG%20AA%20requirements%20for%20minimum%20contrast%22%2C%22snippet%22%3A%22%3Ch2%20class%3D%5C%22elementor-heading-title%20elementor-size-default%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_same_color%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%221.00%22%2C48%2C400%2C%22%23ffffff%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[1]/h2[1]/br[1]",
+        "aria": "/document[1]/main[1]/article[1]/heading[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text 'hemos asistido' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "hemos asistido"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 831,
+        "top": 2378,
+        "height": 58,
+        "width": 0
+      },
+      "snippet": "<br>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'hemos%20asistido'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cbr%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22hemos%20asistido%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1700,
+        "top": 2491,
+        "height": 32,
+        "width": 32
+      },
+      "snippet": "<a style=\"\" role=\"button\" aria-label=\"Previous\" class=\"carousel-arrow carousel-prev slick-arrow\" data-role=\"none\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22Previous%5C%22%20class%3D%5C%22carousel-arrow%20carousel-prev%20slick-arrow%5C%22%20data-role%3D%5C%22none%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[1]/a[2]",
+        "aria": "/document[1]/main[1]/article[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1744,
+        "top": 2491,
+        "height": 32,
+        "width": 32
+      },
+      "snippet": "<a style=\"\" role=\"button\" aria-label=\"Next\" class=\"carousel-arrow carousel-next slick-arrow\" data-role=\"none\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Ca%20style%3D%5C%22%5C%22%20role%3D%5C%22button%5C%22%20aria-label%3D%5C%22Next%5C%22%20class%3D%5C%22carousel-arrow%20carousel-next%20slick-arrow%5C%22%20data-role%3D%5C%22none%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/generic[7]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 144,
+        "top": 2543,
+        "height": 300,
+        "width": 524
+      },
+      "snippet": "<a tabindex=\"0\" aria-label=\"XL Congreso Nacional de cirugia plastica\" target=\"_self\" href=\"https://novamed.com.co/xl-congreso-nacional-de-cirugia-plastica/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22XL%20Congreso%20Nacional%20de%20cirugia%20plastica%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fxl-congreso-nacional-de-cirugia-plastica%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/generic[8]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 698,
+        "top": 2543,
+        "height": 300,
+        "width": 524
+      },
+      "snippet": "<a tabindex=\"0\" aria-label=\"23° Congreso Nacional Asomeb 2026\" target=\"_self\" href=\"https://novamed.com.co/23-congreso-nacional-asomeb-2026/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%2223%C2%B0%20Congreso%20Nacional%20Asomeb%202026%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2F23-congreso-nacional-asomeb-2026%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[5]/div[1]/div[2]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/generic[9]/link[1]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1252,
+        "top": 2543,
+        "height": 300,
+        "width": 524
+      },
+      "snippet": "<a tabindex=\"0\" aria-label=\"XXIX Congreso Nacional de Medicina Interna 2026\" target=\"_self\" href=\"https://novamed.com.co/xxix-congreso-nacional-de-medicina-interna-2026/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Ca%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22XXIX%20Congreso%20Nacional%20de%20Medicina%20Interna%202026%5C%22%20target%3D%5C%22_self%5C%22%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2Fxxix-congreso-nacional-de-medicina-interna-2026%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[1]",
+        "aria": "/document[1]/main[1]/article[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 912,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-label=\"Ir a la diapositiva 1\" data-bullet-index=\"0\" role=\"button\" class=\"swiper-pagination-bullet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cspan%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%201%5C%22%20data-bullet-index%3D%5C%220%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[2]",
+        "aria": "/document[1]/main[1]/article[1]/button[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 930,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-label=\"Ir a la diapositiva 2\" data-bullet-index=\"1\" role=\"button\" class=\"swiper-pagination-bullet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cspan%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%202%5C%22%20data-bullet-index%3D%5C%221%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[3]",
+        "aria": "/document[1]/main[1]/article[1]/button[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 948,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-label=\"Ir a la diapositiva 3\" data-bullet-index=\"2\" role=\"button\" class=\"swiper-pagination-bullet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cspan%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%203%5C%22%20data-bullet-index%3D%5C%222%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_unobscured",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[4]",
+        "aria": "/document[1]/main[1]/article[1]/button[6]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_obscured",
+      "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 966,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-current=\"true\" tabindex=\"0\" aria-label=\"Ir a la diapositiva 4\" data-bullet-index=\"3\" role=\"button\" class=\"swiper-pagination-bullet swiper-pagination-bullet-active\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_unobscured.html#%7B%22message%22%3A%22Confirm%20that%20when%20the%20element%20receives%20focus%2C%20it%20is%20not%20covered%20or%2C%20if%20covered%20by%20user%20action%2C%20can%20be%20uncovered%20without%20moving%20focus%22%2C%22snippet%22%3A%22%3Cspan%20aria-current%3D%5C%22true%5C%22%20tabindex%3D%5C%220%5C%22%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%204%5C%22%20data-bullet-index%3D%5C%223%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%20swiper-pagination-bullet-active%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_obscured%22%2C%22ruleId%22%3A%22element_tabbable_unobscured%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[5]",
+        "aria": "/document[1]/main[1]/article[1]/button[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 984,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-label=\"Ir a la diapositiva 5\" data-bullet-index=\"4\" role=\"button\" class=\"swiper-pagination-bullet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cspan%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%205%5C%22%20data-bullet-index%3D%5C%224%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "widget_tabbable_exists",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[6]/div[1]/div[1]/div[2]/div[2]/span[6]",
+        "aria": "/document[1]/main[1]/article[1]/button[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_no_tabbable",
+      "message": "Component with \"button\" role does not have a tabbable element",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1002,
+        "top": 3419,
+        "height": 6,
+        "width": 6
+      },
+      "snippet": "<span aria-label=\"Ir a la diapositiva 6\" data-bullet-index=\"5\" role=\"button\" class=\"swiper-pagination-bullet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/widget_tabbable_exists.html#%7B%22message%22%3A%22Component%20with%20%5C%22button%5C%22%20role%20does%20not%20have%20a%20tabbable%20element%22%2C%22snippet%22%3A%22%3Cspan%20aria-label%3D%5C%22Ir%20a%20la%20diapositiva%206%5C%22%20data-bullet-index%3D%5C%225%5C%22%20role%3D%5C%22button%5C%22%20class%3D%5C%22swiper-pagination-bullet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22fail_no_tabbable%22%2C%22ruleId%22%3A%22widget_tabbable_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "style_background_decorative",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[7]/div[1]/div[1]/style[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify the CSS background image does not convey important information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_background_decorative.html#%7B%22message%22%3A%22Verify%20the%20CSS%20background%20image%20does%20not%20convey%20important%20information%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_background_decorative%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[7]/div[1]/div[1]/style[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[9]/div[1]/div[1]/div[1]/style[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/main[1]/article[1]/div[1]/div[1]/div[9]/div[1]/div[2]/div[1]/style[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_text_purpose",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[2]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "Hyperlink has no link text, label or image with a text alternative",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 96,
+        "top": 5712,
+        "height": 56,
+        "width": 300
+      },
+      "snippet": "<a href=\"https://novamed.com.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_text_purpose.html#%7B%22message%22%3A%22Hyperlink%20has%20no%20link%20text%2C%20label%20or%20image%20with%20a%20text%20alternative%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fnovamed.com.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22a_text_purpose%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[3]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[7]/listitem[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1697,
+        "top": 5990,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.facebook.com/Novamedcolombia\" class=\"elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-8f64375\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2FNovamedcolombia%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-facebook%20elementor-repeater-item-8f64375%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[3]/div[1]/div[2]/div[1]/div[1]/span[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[7]/listitem[2]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1730,
+        "top": 5990,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.instagram.com/Novamedcolombia/\" class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-010e570\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2FNovamedcolombia%2F%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-instagram%20elementor-repeater-item-010e570%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[3]/div[1]/div[2]/div[1]/div[1]/span[3]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[7]/listitem[3]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1763,
+        "top": 5990,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.linkedin.com/Novamedcolombia?_l=en_US\" class=\"elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-repeater-item-68c8c7f\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.linkedin.com%2FNovamedcolombia%3F_l%3Den_US%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-linkedin%20elementor-repeater-item-68c8c7f%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/footer[1]/div[3]/div[1]/div[2]/div[1]/div[1]/span[4]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/list[7]/listitem[4]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1796,
+        "top": 5990,
+        "height": 28,
+        "width": 28
+      },
+      "snippet": "<a target=\"_blank\" href=\"https://www.youtube.com/Novamedcolombia\" class=\"elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-1dda372\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.youtube.com%2FNovamedcolombia%5C%22%20class%3D%5C%22elementor-icon%20elementor-social-icon%20elementor-social-icon-youtube%20elementor-repeater-item-1dda372%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}

@@ -1,0 +1,2291 @@
+{
+  "herramienta": "IBM Equal Access",
+  "version_reglas": null,
+  "url_final": "https://www.ilforno.co/",
+  "titulo": "il forno | Disfruta la mejor comida italiana a domicilio",
+  "elementos_dom": 661,
+  "fecha": "2026-12-16T10:48:49.098Z",
+  "conteos": {
+    "manual": 1,
+    "potentialviolation": 38,
+    "violation": 33,
+    "recommendation": 3,
+    "potentialrecommendation": 4
+  },
+  "resultados": [
+    {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+        "RECOMMENDATION",
+        "MANUAL"
+      ],
+      "path": {
+        "dom": "/html[1]/head[1]/link[8]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<link href=\"https://webcdn.getjusto.com/assets/v2/root-CVV9J4eM.css\" rel=\"stylesheet\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "manual",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_highcontrast_visible.html#%7B%22message%22%3A%22Confirm%20Windows%20high%20contrast%20mode%20is%20supported%20when%20using%20CSS%20to%20include%2C%20position%20or%20alter%20non-decorative%20content%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22https%3A%2F%2Fwebcdn.getjusto.com%2Fassets%2Fv2%2Froot-CVV9J4eM.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22MANUAL%22%5D%2C%22reasonId%22%3A%22Manual_1%22%2C%22ruleId%22%3A%22style_highcontrast_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_color_misuse",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/style[1]",
+        "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/nav[1]/button[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/button[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 518,
+        "top": 54,
+        "height": 36,
+        "width": 130
+      },
+      "snippet": "<button data-state=\"closed\" aria-expanded=\"false\" aria-haspopup=\"menu\" id=\"radix-:r0:\" type=\"button\" aria-label=\"Ver categorías\" class=\"items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-transparent shadow-sm hover:bg-unsafe-black/5 h-9 px-4 py-2 hidden md:flex\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20data-state%3D%5C%22closed%5C%22%20aria-expanded%3D%5C%22false%5C%22%20aria-haspopup%3D%5C%22menu%5C%22%20id%3D%5C%22radix-%3Ar0%3A%5C%22%20type%3D%5C%22button%5C%22%20aria-label%3D%5C%22Ver%20categor%C3%ADas%5C%22%20class%3D%5C%22items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20border%20border-input%20bg-transparent%20shadow-sm%20hover%3Abg-unsafe-black%2F5%20h-9%20px-4%20py-2%20hidden%20md%3Aflex%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "svg_graphics_labelled",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/nav[1]/div[1]/button[1]/div[1]/svg[1]",
+        "aria": "/document[1]/banner[1]/navigation[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_acc_name",
+      "message": "The SVG element has no accessible name",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 865,
+        "top": 62,
+        "height": 20,
+        "width": 20
+      },
+      "snippet": "<svg class=\"h-5 w-5\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 15 15\" height=\"15\" width=\"15\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/svg_graphics_labelled.html#%7B%22message%22%3A%22The%20SVG%20element%20has%20no%20accessible%20name%22%2C%22snippet%22%3A%22%3Csvg%20class%3D%5C%22h-5%20w-5%5C%22%20xmlns%3D%5C%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%5C%22%20fill%3D%5C%22none%5C%22%20viewBox%3D%5C%220%200%2015%2015%5C%22%20height%3D%5C%2215%5C%22%20width%3D%5C%2215%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_acc_name%22%2C%22ruleId%22%3A%22svg_graphics_labelled%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/banner[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1411,
+        "top": 54,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button type=\"button\" aria-label=\"Buscar\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 h-9 w-9\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20type%3D%5C%22button%5C%22%20aria-label%3D%5C%22Buscar%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20h-9%20w-9%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_exists",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[3]",
+        "aria": "/document[1]/banner[1]/button[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Form control element <button> has no associated label",
+      "messageArgs": [
+        "button"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1532,
+        "top": 54,
+        "height": 36,
+        "width": 36
+      },
+      "snippet": "<button class=\"items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 h-9 w-9 flex relative\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_exists.html#%7B%22message%22%3A%22Form%20control%20element%20%3Cbutton%3E%20has%20no%20associated%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20h-9%20w-9%20flex%20relative%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22input_label_exists%22%2C%22msgArgs%22%3A%5B%22button%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/link[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 352,
+        "top": 113,
+        "height": 20,
+        "width": 76
+      },
+      "snippet": "<a href=\"/pedir\" data-discover=\"true\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 cursor-pointer active:opacity-50 navbarLink font-bold transition-colors px-2 lg:first:pl-0 lg:last:pr-0\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20whitespace-nowrap%20rounded-md%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20cursor-pointer%20active%3Aopacity-50%20navbarLink%20font-bold%20transition-colors%20px-2%20lg%3Afirst%3Apl-0%20lg%3Alast%3Apr-0%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/main[1]/link[2]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 483,
+        "top": 809,
+        "height": 56,
+        "width": 182
+      },
+      "snippet": "<a href=\"/pedir#cat-tHcCXwCfe87jy3WyQ\" data-discover=\"true\" class=\"ifh-button ifh-secondary\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%23cat-tHcCXwCfe87jy3WyQ%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22ifh-button%20ifh-secondary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[2]/a[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/link[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$58.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$58.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1046,
+        "top": 832,
+        "height": 20,
+        "width": 180
+      },
+      "snippet": "<div class=\"mt-1 flex items-center gap-2\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2458.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22mt-1%20flex%20items-center%20gap-2%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2458.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[4]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1381,
+        "top": 1026,
+        "height": 25,
+        "width": 138
+      },
+      "snippet": "<a href=\"/pedir\" data-discover=\"true\" class=\"if-menu-link bodyFont text-foreground border-b border-primary pb-1 hover:text-primary transition-colors\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22if-menu-link%20bodyFont%20text-foreground%20border-b%20border-primary%20pb-1%20hover%3Atext-primary%20transition-colors%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[2]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1586,
+        "top": 1018,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button class=\"w-10 h-10 rounded-full border border-primary text-primary flex items-center justify-center transition-colors hover:bg-primary hover:text-primary-foreground disabled:opacity-30 disabled:pointer-events-none\" aria-label=\"Siguiente\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22w-10%20h-10%20rounded-full%20border%20border-primary%20text-primary%20flex%20items-center%20justify-center%20transition-colors%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20disabled%3Aopacity-30%20disabled%3Apointer-events-none%5C%22%20aria-label%3D%5C%22Siguiente%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "input_label_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/button[2]",
+        "aria": "/document[1]/main[1]/button[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_no_label",
+      "message": "The input element does not have an associated visible label",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1586,
+        "top": 1018,
+        "height": 40,
+        "width": 40
+      },
+      "snippet": "<button class=\"w-10 h-10 rounded-full border border-primary text-primary flex items-center justify-center transition-colors hover:bg-primary hover:text-primary-foreground disabled:opacity-30 disabled:pointer-events-none\" aria-label=\"Siguiente\" type=\"button\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22w-10%20h-10%20rounded-full%20border%20border-primary%20text-primary%20flex%20items-center%20justify-center%20transition-colors%20hover%3Abg-primary%20hover%3Atext-primary-foreground%20disabled%3Aopacity-30%20disabled%3Apointer-events-none%5C%22%20aria-label%3D%5C%22Siguiente%5C%22%20type%3D%5C%22button%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[1]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[5]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Promociones\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FvQNWD4TufTCreSqKr-Lasa%C3%B1a%20Promo%20Domi%204-08-202616125.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Promociones%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FvQNWD4TufTCreSqKr-Lasa%25C3%25B1a%2520Promo%2520Domi%25204-08-202616125.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[2]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[6]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 463,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Especiales\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FwNa4Nrk8EmxNTHCJs-Pastas%20especiales-Ilforno-23646.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Especiales%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FwNa4Nrk8EmxNTHCJs-Pastas%2520especiales-Ilforno-23646.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[3]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[7]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 632,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Entradas\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FaN2cweDHeRNfQRdzo-Entradas-Ilforno-0813.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Entradas%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FaN2cweDHeRNfQRdzo-Entradas-Ilforno-0813.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[4]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[8]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 801,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Pastas\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FgCfcyZe6agvxq5K3F-Multifoco%20Pastas%20Clasicas%20y%20Calderetes%204-08-202616240.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Pastas%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FgCfcyZe6agvxq5K3F-Multifoco%2520Pastas%2520Clasicas%2520y%2520Calderetes%25204-08-202616240.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[5]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[9]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Combinados\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FgZfeFCTyzBAdodNPZ-Combinados-Ilforno-1011.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Combinados%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FgZfeFCTyzBAdodNPZ-Combinados-Ilforno-1011.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[6]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[10]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1139,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Lasañas\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FhdoWfKGGZo5BNSrMS-Lasa%C3%B1a%20Promo%20Domi%204-08-202616132%20(1).jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Lasa%C3%B1as%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FhdoWfKGGZo5BNSrMS-Lasa%25C3%25B1a%2520Promo%2520Domi%25204-08-202616132%2520(1).jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[7]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[11]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1308,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Canelones\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FCa6QrqPPa2jkH37nG-Canelones%20y%20Lasa%C3%B1as%204-08-202616071.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Canelones%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FCa6QrqPPa2jkH37nG-Canelones%2520y%2520Lasa%25C3%25B1as%25204-08-202616071.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[8]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[12]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1477,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Pizzas\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FCXSNWybETBAj4AmGr-Pizzas-Ilforno-0976.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Pizzas%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FCXSNWybETBAj4AmGr-Pizzas-Ilforno-0976.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[9]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[13]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1646,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Panini\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FQuEDSK7hLNyB3jh8c-Panini%204-08-202615936.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Panini%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FQuEDSK7hLNyB3jh8c-Panini%25204-08-202615936.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[10]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[14]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1815,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Risos y Risottos\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FsZvv34mS3M39tScg3-Combinados-Carta%20Noche-1214.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Risos%20y%20Risottos%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FsZvv34mS3M39tScg3-Combinados-Carta%2520Noche-1214.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[11]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[15]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1984,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Ensaladas y Bowls\" src=\"https://tofuu.getjusto.com/orioneat-prod%2Fv5SXq5hqNH3ETdaCp-Ensalada%20de%20pollo%20apanado%2B28078.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Ensaladas%20y%20Bowls%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252Fv5SXq5hqNH3ETdaCp-Ensalada%2520de%2520pollo%2520apanado%252B28078.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[12]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[16]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2153,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Familiar\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FwhrF2eCFCYRShaLDt-caccioepepe_familiar_ilforno.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Familiar%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FwhrF2eCFCYRShaLDt-caccioepepe_familiar_ilforno.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[13]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[17]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2322,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Postres\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FNBemqn5QRsHMBCJta-Multifoco-Postres-Ilforno-1264.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Postres%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FNBemqn5QRsHMBCJta-Multifoco-Postres-Ilforno-1264.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/div[2]/a[14]/div[1]/img[1]",
+        "aria": "/document[1]/main[1]/link[18]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Link text is repeated in an image 'alt' value within the same link",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 2491,
+        "top": 1086,
+        "height": 199,
+        "width": 149
+      },
+      "snippet": "<img class=\"w-full h-full object-cover\" alt=\"Bebidas\" src=\"https://tofuu.getjusto.com/orioneat-prod%2FEhRwtBr56zQZwmhtR-Bebidas%20no%20alcoholicas%204-08-202616634.jpg\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Link%20text%20is%20repeated%20in%20an%20image%20'alt'%20value%20within%20the%20same%20link%22%2C%22snippet%22%3A%22%3Cimg%20class%3D%5C%22w-full%20h-full%20object-cover%5C%22%20alt%3D%5C%22Bebidas%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-prod%252FEhRwtBr56zQZwmhtR-Bebidas%2520no%2520alcoholicas%25204-08-202616634.jpg%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/link[20]"
+      },
+      "ruleTime": 9,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1559,
+        "top": 1483,
+        "height": 25,
+        "width": 68
+      },
+      "snippet": "<a href=\"/pedir#cat-tHcCXwCfe87jy3WyQ\" data-discover=\"true\" class=\"bodyFont shrink-0 border-b border-current pb-1 text-sm leading-tight text-foreground transition-opacity hover:opacity-65 md:text-base\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%23cat-tHcCXwCfe87jy3WyQ%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22bodyFont%20shrink-0%20border-b%20border-current%20pb-1%20text-sm%20leading-tight%20text-foreground%20transition-opacity%20hover%3Aopacity-65%20md%3Atext-base%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "element_tabbable_role_valid",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]",
+        "aria": "/document[1]/main[1]/region[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_invalid_role",
+      "message": "The tabbable element's role 'region' is not a widget role",
+      "messageArgs": [
+        "region"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 1539,
+        "height": 499,
+        "width": 1332
+      },
+      "snippet": "<div tabindex=\"0\" aria-busy=\"false\" aria-label=\"Promociones\" role=\"region\" class=\"jg-promotions-track\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/element_tabbable_role_valid.html#%7B%22message%22%3A%22The%20tabbable%20element's%20role%20'region'%20is%20not%20a%20widget%20role%22%2C%22snippet%22%3A%22%3Cdiv%20tabindex%3D%5C%220%5C%22%20aria-busy%3D%5C%22false%5C%22%20aria-label%3D%5C%22Promociones%5C%22%20role%3D%5C%22region%5C%22%20class%3D%5C%22jg-promotions-track%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_invalid_role%22%2C%22ruleId%22%3A%22element_tabbable_role_valid%22%2C%22msgArgs%22%3A%5B%22region%22%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 1539,
+        "height": 499,
+        "width": 423
+      },
+      "snippet": "<article class=\"jg-promotions-card flex min-w-0 flex-col\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Carticle%20class%3D%5C%22jg-promotions-card%20flex%20min-w-0%20flex-col%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[1]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/link[1]"
+      },
+      "ruleTime": 2,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 1539,
+        "height": 292,
+        "width": 423
+      },
+      "snippet": "<a href=\"/pedir/hYbBBq9pKrRHv74MG/pasta-bolonesa-jugo\" data-discover=\"true\" aria-label=\"Ver Pasta boloñesa + jugo\" class=\"group relative block overflow-hidden rounded-2xl bg-plain md:rounded-3xl\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FhYbBBq9pKrRHv74MG%2Fpasta-bolonesa-jugo%5C%22%20data-discover%3D%5C%22true%5C%22%20aria-label%3D%5C%22Ver%20Pasta%20bolo%C3%B1esa%20%2B%20jugo%5C%22%20class%3D%5C%22group%20relative%20block%20overflow-hidden%20rounded-2xl%20bg-plain%20md%3Arounded-3xl%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[1]/div[1]/div[1]/div[1]/del[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[1]/deletion[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.35 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.35",
+        14,
+        400,
+        "#8c8c8c",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 394,
+        "top": 2004,
+        "height": 24,
+        "width": 55
+      },
+      "snippet": "<del class=\"text-sm text-foreground/45 md:text-base\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.35%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cdel%20class%3D%5C%22text-sm%20text-foreground%2F45%20md%3Atext-base%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.35%22%2C14%2C400%2C%22%238c8c8c%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[2]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 749,
+        "top": 1539,
+        "height": 499,
+        "width": 423
+      },
+      "snippet": "<article class=\"jg-promotions-card flex min-w-0 flex-col\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Carticle%20class%3D%5C%22jg-promotions-card%20flex%20min-w-0%20flex-col%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[2]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 749,
+        "top": 1539,
+        "height": 292,
+        "width": 423
+      },
+      "snippet": "<a href=\"/pedir/Gv4HordeGHhZcobwB/lasana-mixta-soda-sandia-limon-postre\" data-discover=\"true\" aria-label=\"Ver Lasaña mixta + soda sandía limón + postre\" class=\"group relative block overflow-hidden rounded-2xl bg-plain md:rounded-3xl\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FGv4HordeGHhZcobwB%2Flasana-mixta-soda-sandia-limon-postre%5C%22%20data-discover%3D%5C%22true%5C%22%20aria-label%3D%5C%22Ver%20Lasa%C3%B1a%20mixta%20%2B%20soda%20sand%C3%ADa%20lim%C3%B3n%20%2B%20postre%5C%22%20class%3D%5C%22group%20relative%20block%20overflow-hidden%20rounded-2xl%20bg-plain%20md%3Arounded-3xl%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[2]/div[1]/div[1]/div[1]/del[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[2]/deletion[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.35 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.35",
+        14,
+        400,
+        "#8c8c8c",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 850,
+        "top": 2004,
+        "height": 24,
+        "width": 54
+      },
+      "snippet": "<del class=\"text-sm text-foreground/45 md:text-base\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.35%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cdel%20class%3D%5C%22text-sm%20text-foreground%2F45%20md%3Atext-base%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.35%22%2C14%2C400%2C%22%238c8c8c%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "aria_article_label_unique",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[3]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "fail_label_not_unique",
+      "message": "Multiple elements with \"article\" role do not have unique labels",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1204,
+        "top": 1539,
+        "height": 499,
+        "width": 423
+      },
+      "snippet": "<article class=\"jg-promotions-card flex min-w-0 flex-col\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_article_label_unique.html#%7B%22message%22%3A%22Multiple%20elements%20with%20%5C%22article%5C%22%20role%20do%20not%20have%20unique%20labels%22%2C%22snippet%22%3A%22%3Carticle%20class%3D%5C%22jg-promotions-card%20flex%20min-w-0%20flex-col%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_label_not_unique%22%2C%22ruleId%22%3A%22aria_article_label_unique%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "label_name_visible",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[3]/a[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/link[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_1",
+      "message": "Accessible name does not match or contain the visible label text",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1204,
+        "top": 1539,
+        "height": 292,
+        "width": 423
+      },
+      "snippet": "<a href=\"/pedir/SEfoQBTqn9fJom6Co/bowl-feta-pollo-soda\" data-discover=\"true\" aria-label=\"Ver Bowl feta pollo + soda\" class=\"group relative block overflow-hidden rounded-2xl bg-plain md:rounded-3xl\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/label_name_visible.html#%7B%22message%22%3A%22Accessible%20name%20does%20not%20match%20or%20contain%20the%20visible%20label%20text%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FSEfoQBTqn9fJom6Co%2Fbowl-feta-pollo-soda%5C%22%20data-discover%3D%5C%22true%5C%22%20aria-label%3D%5C%22Ver%20Bowl%20feta%20pollo%20%2B%20soda%5C%22%20class%3D%5C%22group%20relative%20block%20overflow-hidden%20rounded-2xl%20bg-plain%20md%3Arounded-3xl%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22label_name_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_contrast_sufficient",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[3]/div[1]/section[1]/div[1]/div[2]/div[1]/article[3]/div[1]/div[1]/div[1]/del[1]",
+        "aria": "/document[1]/main[1]/region[1]/article[3]/deletion[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "fail_contrast",
+      "message": "Text contrast of 3.35 with its background is less than the WCAG AA minimum requirements for text of size 14px and weight of 400",
+      "messageArgs": [
+        "3.35",
+        14,
+        400,
+        "#8c8c8c",
+        "#ffffff",
+        false,
+        false
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1304,
+        "top": 2004,
+        "height": 24,
+        "width": 56
+      },
+      "snippet": "<del class=\"text-sm text-foreground/45 md:text-base\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_contrast_sufficient.html#%7B%22message%22%3A%22Text%20contrast%20of%203.35%20with%20its%20background%20is%20less%20than%20the%20WCAG%20AA%20minimum%20requirements%20for%20text%20of%20size%2014px%20and%20weight%20of%20400%22%2C%22snippet%22%3A%22%3Cdel%20class%3D%5C%22text-sm%20text-foreground%2F45%20md%3Atext-base%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22fail_contrast%22%2C%22ruleId%22%3A%22text_contrast_sufficient%22%2C%22msgArgs%22%3A%5B%223.35%22%2C14%2C400%2C%22%238c8c8c%22%2C%22%23ffffff%22%2Cfalse%2Cfalse%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[4]/div[1]/style[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/style[1]",
+        "aria": "/document[1]/main[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[1]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 2874,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Pasta Zozzona​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/RoNmnWAofwpqZqhCf-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Pasta%20Zozzona%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2FRoNmnWAofwpqZqhCf-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$43.500' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$43.500"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3277,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2443.500'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2443.500%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[1]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$43.500' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$43.500"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3304,
+        "height": 22,
+        "width": 73
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2443.500'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2443.500%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[1]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[1]/link[3]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 562,
+        "top": 3293,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/sEE3xWSbfkTEHoQSW/pasta-zozzona\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Pasta Zozzona​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FsEE3xWSbfkTEHoQSW%2Fpasta-zozzona%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Pasta%20Zozzona%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[2]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 2874,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Torta de chocolate​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/m7Q3NWE5zqLmW2jm3-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Torta%20de%20chocolate%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2Fm7Q3NWE5zqLmW2jm3-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[2]/div[1]",
+        "aria": "/document[1]/main[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$19.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$19.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 3277,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2419.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2419.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[2]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[2]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$19.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$19.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 3304,
+        "height": 22,
+        "width": 70
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2419.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2419.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[2]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[2]/link[3]"
+      },
+      "ruleTime": 5,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 902,
+        "top": 3293,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/BFPyG6mgM9xE3K6RB/torta-de-chocolate\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Torta de chocolate​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FBFPyG6mgM9xE3K6RB%2Ftorta-de-chocolate%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Torta%20de%20chocolate%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[3]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 2874,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Combinado trucha​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/4jRcfZg44j54cyj8K-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Combinado%20trucha%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2F4jRcfZg44j54cyj8K-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[3]/div[1]",
+        "aria": "/document[1]/main[1]/article[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$52.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$52.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3277,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2452.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2452.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[3]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[3]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$52.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$52.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3304,
+        "height": 22,
+        "width": 72
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2452.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2452.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[3]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[3]/link[3]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1242,
+        "top": 3293,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/qrPGAw547YQcywTNT/combinado-trucha\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Combinado trucha​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FqrPGAw547YQcywTNT%2Fcombinado-trucha%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Combinado%20trucha%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[4]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[4]/link[1]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 2874,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Panino trucha​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/AddMHHEfaZ9CB2szg-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Panino%20trucha%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2FAddMHHEfaZ9CB2szg-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[4]/div[1]",
+        "aria": "/document[1]/main[1]/article[4]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 3277,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[4]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 3304,
+        "height": 22,
+        "width": 73
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[4]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[4]/link[3]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1582,
+        "top": 3293,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/SYgE2ELTzm9FnbzsY/panino-trucha\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Panino trucha​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FSYgE2ELTzm9FnbzsY%2Fpanino-trucha%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Panino%20trucha%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[5]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[5]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3381,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Canelones de salsiccia italiana​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/RxcsXQgdvyq6dFAa9-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Canelones%20de%20salsiccia%20italiana%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2FRxcsXQgdvyq6dFAa9-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[5]/div[1]",
+        "aria": "/document[1]/main[1]/article[5]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3783,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[5]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[5]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 294,
+        "top": 3810,
+        "height": 22,
+        "width": 73
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[5]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[5]/link[3]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 562,
+        "top": 3799,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/mzeo6uuYAaquvZPHF/canelones-de-salsiccia-italiana\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Canelones de salsiccia italiana​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2Fmzeo6uuYAaquvZPHF%2Fcanelones-de-salsiccia-italiana%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Canelones%20de%20salsiccia%20italiana%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[6]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[6]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 3381,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Ensalada pollo apanado​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/dBfQ8Jwdxqs7Cqpq5-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Ensalada%20pollo%20apanado%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2FdBfQ8Jwdxqs7Cqpq5-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[6]/div[1]",
+        "aria": "/document[1]/main[1]/article[6]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.500' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.500"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 3783,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.500'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.500%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[6]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[6]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$42.500' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$42.500"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 634,
+        "top": 3810,
+        "height": 22,
+        "width": 73
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2442.500'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2442.500%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[6]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[6]/link[3]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 902,
+        "top": 3799,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/zDWDStCcFAcAKEPGx/ensalada-pollo-apanado\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Ensalada pollo apanado​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FzDWDStCcFAcAKEPGx%2Fensalada-pollo-apanado%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Ensalada%20pollo%20apanado%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[7]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[7]/link[1]/img[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3381,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Crema de zanahoria​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/9cPbXE27AFKWBZLQ3-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Crema%20de%20zanahoria%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2F9cPbXE27AFKWBZLQ3-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[7]/div[1]",
+        "aria": "/document[1]/main[1]/article[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$16.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$16.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3783,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2416.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2416.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[7]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[7]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$16.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$16.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 974,
+        "top": 3810,
+        "height": 22,
+        "width": 70
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2416.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2416.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[7]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[7]/link[3]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1242,
+        "top": 3799,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/YR9det73YreC6QFX8/crema-de-zanahoria\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Crema de zanahoria​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2FYR9det73YreC6QFX8%2Fcrema-de-zanahoria%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Crema%20de%20zanahoria%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "img_alt_redundant",
+      "value": [
+        "VIOLATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[8]/a[1]/img[1]",
+        "aria": "/document[1]/main[1]/article[8]/link[1]/img[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_3",
+      "message": "Image 'alt' value within a link is repeated in link text of the link after",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 3381,
+        "height": 312,
+        "width": 312
+      },
+      "snippet": "<img loading=\"lazy\" alt=\"Combinado solomito de cerdo​\" src=\"https://tofuu.getjusto.com/orioneat-local/resized2/xqLtj3nqMncz6QGwG-x-992.webp\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "violation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/img_alt_redundant.html#%7B%22message%22%3A%22Image%20'alt'%20value%20within%20a%20link%20is%20repeated%20in%20link%20text%20of%20the%20link%20after%22%2C%22snippet%22%3A%22%3Cimg%20loading%3D%5C%22lazy%5C%22%20alt%3D%5C%22Combinado%20solomito%20de%20cerdo%E2%80%8B%5C%22%20src%3D%5C%22https%3A%2F%2Ftofuu.getjusto.com%2Forioneat-local%2Fresized2%2FxqLtj3nqMncz6QGwG-x-992.webp%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_3%22%2C%22ruleId%22%3A%22img_alt_redundant%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[8]/div[1]",
+        "aria": "/document[1]/main[1]/article[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$50.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$50.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 3783,
+        "height": 60,
+        "width": 312
+      },
+      "snippet": "<div class=\"iff-row\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2450.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-row%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2450.900%22%5D%7D"
+    },
+    {
+      "ruleId": "text_block_heading",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[8]/div[1]/div[1]",
+        "aria": "/document[1]/main[1]/article[8]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_heading",
+      "message": "Confirm this text '$50.900' is used as a heading and if so, modify to use a heading element or role",
+      "messageArgs": [
+        "$50.900"
+      ],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1314,
+        "top": 3810,
+        "height": 22,
+        "width": 72
+      },
+      "snippet": "<div class=\"iff-prices bodyFont\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/text_block_heading.html#%7B%22message%22%3A%22Confirm%20this%20text%20'%2450.900'%20is%20used%20as%20a%20heading%20and%20if%20so%2C%20modify%20to%20use%20a%20heading%20element%20or%20role%22%2C%22snippet%22%3A%22%3Cdiv%20class%3D%5C%22iff-prices%20bodyFont%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_heading%22%2C%22ruleId%22%3A%22text_block_heading%22%2C%22msgArgs%22%3A%5B%22%2450.900%22%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[5]/div[1]/section[1]/div[1]/div[1]/article[8]/div[1]/a[1]",
+        "aria": "/document[1]/main[1]/article[8]/link[3]"
+      },
+      "ruleTime": 3,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1582,
+        "top": 3799,
+        "height": 44,
+        "width": 44
+      },
+      "snippet": "<a href=\"/pedir/sdad46vmBp7nbbwGd/combinado-solomito-de-cerdo\" data-discover=\"true\" class=\"iff-plus bodyFont bg-background text-foreground border border-foreground/20 hover:border-primary hover:text-primary\" aria-label=\"Ver Combinado solomito de cerdo​\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22%2Fpedir%2Fsdad46vmBp7nbbwGd%2Fcombinado-solomito-de-cerdo%5C%22%20data-discover%3D%5C%22true%5C%22%20class%3D%5C%22iff-plus%20bodyFont%20bg-background%20text-foreground%20border%20border-foreground%2F20%20hover%3Aborder-primary%20hover%3Atext-primary%5C%22%20aria-label%3D%5C%22Ver%20Combinado%20solomito%20de%20cerdo%E2%80%8B%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[6]/div[1]/section[1]/style[1]",
+        "aria": "/document[1]/main[1]/region[3]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_viewport_resizable",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[7]/div[1]/section[1]/style[1]",
+        "aria": "/document[1]/main[1]/region[4]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "height": 0,
+        "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Cstyle%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "style_focus_visible",
+      "value": [
+        "VIOLATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[7]/div[1]/section[1]/div[1]/div[1]/div[1]/a[2]",
+        "aria": "/document[1]/main[1]/region[4]/link[2]"
+      },
+      "ruleTime": 4,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 510,
+        "top": 5113,
+        "height": 54,
+        "width": 160
+      },
+      "snippet": "<a href=\"https://www.ilforno.co/reservas\" class=\"ifr-button ifr-secondary bg-background text-foreground\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialviolation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20href%3D%5C%22https%3A%2F%2Fwww.ilforno.co%2Freservas%5C%22%20class%3D%5C%22ifr-button%20ifr-secondary%20bg-background%20text-foreground%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[2]/div[1]/div[17]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[17]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 661,
+        "top": 6153,
+        "height": 17,
+        "width": 275
+      },
+      "snippet": "<a class=\"\" rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://www.sic.gov.co/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22%5C%22%20rel%3D%5C%22noopener%20noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.sic.gov.co%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[20]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 5605,
+        "height": 17,
+        "width": 67
+      },
+      "snippet": "<a rel=\"noreferrer\" href=\"https://www.instagram.com/ilfornocolombia/\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.instagram.com%2Filfornocolombia%2F%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[21]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 970,
+        "top": 5633,
+        "height": 17,
+        "width": 66
+      },
+      "snippet": "<a rel=\"noreferrer\" href=\"https://www.facebook.com/ilfornocolombia\" target=\"_blank\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20rel%3D%5C%22noreferrer%5C%22%20href%3D%5C%22https%3A%2F%2Fwww.facebook.com%2Filfornocolombia%5C%22%20target%3D%5C%22_blank%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "a_target_warning",
+      "value": [
+        "RECOMMENDATION",
+        "POTENTIAL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/a[1]",
+        "aria": "/document[1]/contentinfo[1]/link[23]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_warn",
+      "message": "Inform the user when their input action will open a new window",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 890,
+        "top": 6284,
+        "height": 20,
+        "width": 142
+      },
+      "snippet": "<a class=\"inline-flex items-center justify-center space-x-2 text-sm\" rel=\"noreferrer\" target=\"_blank\" href=\"https://getjusto.com/\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "potentialrecommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/a_target_warning.html#%7B%22message%22%3A%22Inform%20the%20user%20when%20their%20input%20action%20will%20open%20a%20new%20window%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22inline-flex%20items-center%20justify-center%20space-x-2%20text-sm%5C%22%20rel%3D%5C%22noreferrer%5C%22%20target%3D%5C%22_blank%5C%22%20href%3D%5C%22https%3A%2F%2Fgetjusto.com%2F%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warn%22%2C%22ruleId%22%3A%22a_target_warning%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    },
+    {
+      "ruleId": "aria_content_in_landmark",
+      "value": [
+        "RECOMMENDATION",
+        "FAIL"
+      ],
+      "path": {
+        "dom": "/html[1]/body[1]/div[1]/div[1]/button[1]",
+        "aria": "/document[1]/button[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Fail_1",
+      "message": "Content is not within a landmark element",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+        "left": 1850,
+        "top": 1010,
+        "height": 54,
+        "width": 54
+      },
+      "snippet": "<button style=\"bottom: calc(1rem + var(--mobile-cart-bar-offset, 0px));\" class=\"inline-flex items-center justify-center whitespace-nowrap text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-hover:hover:opacity-50 active:opacity-50 fixed right-4 bg-[#25D366] p-3 rounded-full cursor-pointer\">",
+      "source": null,
+      "category": "Accessibility",
+      "level": "recommendation",
+      "ignored": false,
+      "help": "https://able.ibm.com/rules/archives/2026.07.13/doc/en-US/aria_content_in_landmark.html#%7B%22message%22%3A%22Content%20is%20not%20within%20a%20landmark%20element%22%2C%22snippet%22%3A%22%3Cbutton%20style%3D%5C%22bottom%3A%20calc(1rem%20%2B%20var(--mobile-cart-bar-offset%2C%200px))%3B%5C%22%20class%3D%5C%22inline-flex%20items-center%20justify-center%20whitespace-nowrap%20text-sm%20transition-colors%20focus-visible%3Aoutline-none%20focus-visible%3Aring-1%20focus-visible%3Aring-ring%20disabled%3Apointer-events-none%20disabled%3Aopacity-50%20hover-hover%3Ahover%3Aopacity-50%20active%3Aopacity-50%20fixed%20right-4%20bg-%5B%2325D366%5D%20p-3%20rounded-full%20cursor-pointer%5C%22%3E%22%2C%22value%22%3A%5B%22RECOMMENDATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_content_in_landmark%22%2C%22msgArgs%22%3A%5B%5D%7D"
+    }
+  ]
+}
